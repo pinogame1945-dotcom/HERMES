@@ -1,8 +1,8 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 2054,
-  "original_bytes": 174741751,
-  "csv_rows": 143536,
+  "original_files": 2081,
+  "original_bytes": 175939478,
+  "csv_rows": 144776,
   "regional_originals": 662,
   "regional_counts": {
     "01": 1,
@@ -307,7 +307,7 @@
   "kcloud_csv_rows": 21776,
   "kcloud_municipalities": 393,
   "kcloud_prefectures": 47,
-  "municipal_batch_originals": 467,
-  "municipal_batch_original_bytes": 19584160,
-  "municipal_batch_csv_rows": 50463
+  "municipal_batch_originals": 494,
+  "municipal_batch_original_bytes": 20781887,
+  "municipal_batch_csv_rows": 51703
 }
