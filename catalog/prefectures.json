@@ -1,0 +1,1135 @@
+{
+  "title": "全国観光データ・写真素材 情報源台帳",
+  "as_of": "2026-12-30",
+  "stage": "一次総点検（候補の発見・公開情報確認）",
+  "limitations": [
+    "47都道府県を検索したが、全市区町村・全データセット・全写真の確認は未実施。",
+    "各リソースの原本、利用規約の保存、API実行、収録レコード数、フィールド完全性、ファイル別許諾は未検証。",
+    "写真の無料・観光PR目的の記載は広告付きサイトへの包括的許諾を意味しない。"
+  ],
+  "national_sources": [
+    {
+      "title": "自治体標準ODS",
+      "url": "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
+      "role": "標準項目・CSVテンプレート。観光施設一覧、文化財、イベント、公衆トイレ、Wi-Fi、駐車場等。個別自治体のデータは別途取得。",
+      "status": "優先"
+    },
+    {
+      "title": "公共データ利用規約 PDL1.0",
+      "url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "role": "別ルール適用コンテンツ・第三者権利等に留意して商用利用可能。個々のデータに適用される規約を確認。",
+      "status": "ライセンス参照"
+    },
+    {
+      "title": "e-Govデータポータル",
+      "url": "https://data.e-gov.go.jp/",
+      "role": "自治体データセット探索。原典とリソースの取得に利用。",
+      "status": "優先"
+    },
+    {
+      "title": "データカタログ横断検索",
+      "url": "https://search.ckan.jp/",
+      "role": "横断探索とデータ配布メタデータ。CKAN原典へ辿る。",
+      "status": "優先"
+    },
+    {
+      "title": "BODIK ODCS",
+      "url": "https://data.bodik.jp/",
+      "role": "自治体のデータセット・CKAN。個別リソースのライセンス確認。",
+      "status": "優先"
+    },
+    {
+      "title": "DATA-N",
+      "url": "https://data-n.jp/data/",
+      "role": "全国自治体のカテゴリ別公開状況を探索。観光施設334市区町村、観光ポイント85市区町村、イベント256市区町村、文化財421市区町村の表示を確認。時点で変動。一次ソースを優先。",
+      "status": "探索補助"
+    },
+    {
+      "title": "国土数値情報 整備データ一覧",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/gml_datalist.html",
+      "role": "最新一覧で観光資源・指定文化財・世界遺産・道の駅などは非商用。鉄道・バス停・行政界等はCC BY 4.0。自然公園は一部制限あり。版別の条件確認。",
+      "status": "分離・条件付き"
+    },
+    {
+      "title": "全国観光情報DB",
+      "url": "https://kankou-data.nihon-kankou-dx.info/",
+      "role": "約12万件（静態約11万、動態約1万）。API仕様・CSVサンプル公開。API導入費用資料・問い合わせあり。無償全件取得の可否未確認。",
+      "status": "商用契約調査"
+    },
+    {
+      "title": "JAPAN 47 GO",
+      "url": "https://www.japan47go.travel/ja/about",
+      "role": "自治体共同の観光情報。サイトの転載条件は別途確認。",
+      "status": "参照"
+    },
+    {
+      "title": "国指定文化財等DB",
+      "url": "https://kunishitei.bunka.go.jp/bsys/about",
+      "role": "国指定・登録等の文化財の検索、文化遺産オンライン等との連携。データ・API利用条件要確認。",
+      "status": "条件調査"
+    },
+    {
+      "title": "JNTO Japan Photo & Video Library",
+      "url": "https://business.jnto.go.jp/en/japan-photo-and-video-library/",
+      "role": "各自治体・団体の素材庫へのポータル。素材ごとに提供元の条件を適用。",
+      "status": "写真探索"
+    },
+    {
+      "title": "Wikidata SPARQL",
+      "url": "https://query.wikidata.org/",
+      "role": "公的データ欠損の英語名、座標、外部ID、画像リンク等の補完候補。大規模取得はダンプ検討。公式データではない。",
+      "status": "補助"
+    },
+    {
+      "title": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia/en",
+      "role": "実写素材の補完。ファイル単位のライセンス・作者・継承・第三者権利を確認。",
+      "status": "補助"
+    },
+    {
+      "title": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "role": "ODbL。POIや地理データの補完。派生DBの条件を考慮して別レイヤー管理。",
+      "status": "補助"
+    }
+  ],
+  "prefectures": [
+    {
+      "prefecture_code": "01",
+      "prefecture": "北海道",
+      "data_source": {
+        "name": "観光施設一覧〖苫小牧市〗 - 北海道オープンデータポータルサイト",
+        "url": "https://www.harp.lg.jp/opendata/dataset/1678.html",
+        "scope": "市町村",
+        "format_hint": "CSV, WEBAPI",
+        "license_hint": "CC BY（版要確認）",
+        "note": "苫小牧市。函館・富良野等も同じ道のカタログに掲載。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "北海道観光写真ダウンロード｜HOKKAIDO LOVEフォトライブラリー",
+        "url": "https://travel-navi.visit-hokkaido.jp/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://travel-navi.visit-hokkaido.jp/?word=%E5%87%BD%E9%A4%A8%E5%B1%B1",
+        "conditions": "北海道観光PR目的。Web・広告宣伝の用途例あり。画像ごとの第三者権利と規約確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "02",
+      "prefecture": "青森県",
+      "data_source": {
+        "name": "観光施設一覧（オープンデータ） │ 青森市",
+        "url": "https://www.city.aomori.aomori.jp/shisei/jouhokoukai/opendata/1006273/1006277.html",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "青森市。十和田市や県内博物館一覧も青い森カタログで入手候補。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトギャラリー（無料写真ダウンロード）｜〖公式〗青森県観光情報サイト Amazing AOMORI",
+        "url": "https://aomori-tourism.com/photos/index.html",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://aomori-tourism.com/photos/detail_80.html",
+        "conditions": "個別画像ページに写真規約あり。写真と動画の規約は別。商用サイトの範囲は要確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "03",
+      "prefecture": "岩手県",
+      "data_source": {
+        "name": "観光施設一覧／奥州市公式ホームページ",
+        "url": "https://www.city.oshu.iwate.jp/opendata/3/3099.html",
+        "scope": "市町村",
+        "format_hint": "CSV, PDF",
+        "license_hint": "CC BY（版要確認）",
+        "note": "奥州市の観光施設。県・盛岡市カタログも追跡対象。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "観光写真ダウンロード | 岩手県公式観光サイト「いわての旅」",
+        "url": "https://iwatetabi.jp/downloadimage/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://iwatetabi.jp/usage/",
+        "conditions": "観光振興目的に限定。登録フォーム経由。加工やクレジット条件を適用。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "04",
+      "prefecture": "宮城県",
+      "data_source": {
+        "name": "〖宮城県〗観光施設一覧 | データカタログ | 宮城県及び市町村共同オープンデータポータルサイト",
+        "url": "https://miyagi.dataeye.jp/datasets/301",
+        "scope": "県単位",
+        "format_hint": "CSV",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "県の一覧。仙台市ほか参加市町村のデータと統合対象。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "みやぎデジタルフォトライブラリー｜宮城県公式サイト",
+        "url": "https://digi-photo.pref.miyagi.jp/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://digi-photo.pref.miyagi.jp/privacypolicy/",
+        "conditions": "観光PR目的に限定、規約同意で無料。加工は県に確認が必要。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "05",
+      "prefecture": "秋田県",
+      "data_source": {
+        "name": "鹿角市 観光施設一覧（BODIK横断検索）",
+        "url": "https://search.ckan.jp/datasets/data.bodik.jp__dataset%3A052094_p_9425_9425",
+        "scope": "市町村",
+        "format_hint": "CSV, JSON, XML, RDF",
+        "license_hint": "リソース別要確認",
+        "note": "鹿角市。自治体標準ODSに準拠。2025年3月時点。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "秋田県観光写真素材 | アキタファン",
+        "url": "https://akita-fun.jp/photo_gallery",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf#page=1",
+        "conditions": "観光関係者・報道向けPR素材。利用者・加工条件を規約で確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "06",
+      "prefecture": "山形県",
+      "data_source": {
+        "name": "観光施設一覧（オープンデータ）｜山形市公式ホームページ",
+        "url": "https://www.city.yamagata-yamagata.lg.jp/opendata/category/1007067/1002595.html",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "山形市。県のカタログは観光ポータルを紹介。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真ダウンロード｜やまがたへの旅 - 山形県の公式観光・旅行情報サイト",
+        "url": "https://yamagatakanko.com/photos/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://yamagatakanko.com/photos/detail_1732.html",
+        "conditions": "観光宣伝・販売促進・観光出版物は利用例。画像そのものの営業利用は禁止。対象素材限定。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "07",
+      "prefecture": "福島県",
+      "data_source": {
+        "name": "観光施設一覧(自治体標準オープンデータセット)／須賀川市公式ホームページ",
+        "url": "https://www.city.sukagawa.fukushima.jp/shisei/gaiyo/opendata/1004900/1015944.html",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "須賀川市。県の観光・文化・教育ライブラリも調査対象。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "福島県観光フォトライブラリ - 法人・教育・団体・メディアの皆様向け「ふくしまの旅」",
+        "url": "https://www.tif.ne.jp/houjin/photo/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.tif.ne.jp/houjin/photo/use.html",
+        "conditions": "観光振興目的。申請の上でWebサイト等に利用可能な例あり。1申請につき最大5点、検索時の表示件数5101点。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "08",
+      "prefecture": "茨城県",
+      "data_source": {
+        "name": "観光施設一覧（オープンデータ） - 　 - 水戸市ホームページ",
+        "url": "https://www.city.mito.lg.jp/site/opendata-portal/135957.html",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "水戸市。日立市の観光施設も別途公開。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトライブラリ | 観光いばらき公式ホームページ",
+        "url": "https://www.ibarakiguide.jp/photo_library.php",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.ibarakiguide.jp/photolibrary/kiyaku.html",
+        "conditions": "個人向けフォトライブラリーと事業者向け素材を区別。事業者向け用途制限あり。広告付き観光メディアの適否は要確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "09",
+      "prefecture": "栃木県",
+      "data_source": {
+        "name": "オープンデータ　観光・温泉施設一覧 | さくら市公式ホームページ",
+        "url": "https://www.city.tochigi-sakura.lg.jp/government/000052/000307/000476/p000109.html",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "さくら市の観光・温泉施設。矢板市・真岡市なども対象。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトライブラリー | とちぎ旅ネット〜栃木の観光旅行情報サイト",
+        "url": "https://www.tochigiji.or.jp/image/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.tochigiji.or.jp/image/",
+        "conditions": "サイト説明では無料・著作権フリーとされる。包括的商用許諾と個別条件を確かめるまで保留。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "10",
+      "prefecture": "群馬県",
+      "data_source": {
+        "name": "観光施設一覧 - データセット - BODIK ODM",
+        "url": "https://odm.bodik.jp/ja/dataset/104213_104213-11",
+        "scope": "市町村",
+        "format_hint": "CSV, XLSX",
+        "license_hint": "cc-by-40-intl",
+        "note": "中之条町管理分。県内全施設ではない。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "ダウンロード素材 | 心にググっと観光ぐんま",
+        "url": "https://gunma-kanko.jp/material",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://gunma-kanko.jp/sitepolicy",
+        "conditions": "公式の素材ダウンロードページを発見。写真の特別利用条件は未確定。前橋市は別規約あり。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "11",
+      "prefecture": "埼玉県",
+      "data_source": {
+        "name": "〖川口市〗観光施設一覧 - データセット - BODIK ODM",
+        "url": "https://odm.bodik.jp/ja/dataset/112038_427_pdl",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "pdl",
+        "note": "川口市。ふじみ野市・志木市等も公開。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真ダウンロード申請フォーム | 〖公式〗事業者向け埼玉県観光情報 - ちょこたび埼玉",
+        "url": "https://chocotabi-saitama.jp/business/form/gallery/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://chocotabi-saitama.jp/business/form/gallery/",
+        "conditions": "観光振興に資する出版物・Web等で有償無償を問わず利用可の説明あり。申請フォーム必須。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "12",
+      "prefecture": "千葉県",
+      "data_source": {
+        "name": "観光施設一覧(オープンデータ) | 富里市",
+        "url": "https://www.city.tomisato.lg.jp/0000011898.html",
+        "scope": "市町村",
+        "format_hint": "CSV, XLSX",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "富里市。銚子市などの公開カタログも対象。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトダウンロード　｜　千葉県公式観光サイト ちば観光ナビ",
+        "url": "https://maruchiba.jp/photo/index.html",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://maruchiba.jp/corporate/topics/detail_100.html",
+        "conditions": "フォトダウンロードから申請する運用。写真ごとに利用条件と申請範囲を確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "13",
+      "prefecture": "東京都",
+      "data_source": {
+        "name": "観光施設の分布と一覧 - 東京都オープンデータカタログサイトホームページ",
+        "url": "https://portal.data.metro.tokyo.lg.jp/visualization/distribution-and-list-of-tourist-facilities/",
+        "scope": "都内集約",
+        "format_hint": "CSV",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "東京都の施設分布・一覧の可視化。区市町村別CSV/APIを優先取得。 江東区のCC BY CSV/API: https://spec.api.metro.tokyo.lg.jp/spec/t131083d0000000016-d95a5f09b4b2c5c5fefcc3b6e97d286c-0",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真素材集／東京の観光公式サイトSTOCK PHOTOS",
+        "url": "https://www.gotokyo.org/photo/ja/index",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.gotokyo.org/photo/ja/cart/agree",
+        "conditions": "東京観光PR目的限定の貸出。用途の制約・承認手続きを確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "14",
+      "prefecture": "神奈川県",
+      "data_source": {
+        "name": "運輸・観光 - カテゴリ - 神奈川県オープンデータカタログサイト",
+        "url": "https://catalog.opendata.pref.kanagawa.jp/group/gr010",
+        "scope": "カタログ",
+        "format_hint": "CSV, XLSX, PDF",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "県の運輸・観光カテゴリ。観光地点別統計や公園等。統一POI未確認。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真素材ダウンロード　｜〖公式〗神奈川県のお出かけ・観光・旅行サイト「観光かながわNOW」",
+        "url": "https://www.kanagawa-kankou.or.jp/photo?sort=access",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.kanagawa-kankou.or.jp/photo?page=2&sort=access",
+        "conditions": "神奈川観光振興目的の広報。無料貸出。写真個別条件や申請の確認が必要。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "15",
+      "prefecture": "新潟県",
+      "data_source": {
+        "name": "観光施設一覧／五泉市公式ホームページ",
+        "url": "https://www.city.gosen.lg.jp/organization/3/opendata/6403.html",
+        "scope": "市町村",
+        "format_hint": "CSV, PDF",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "五泉市。長岡市・新潟市GISも対象。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真ライブラリー（無料画像ダウンロード）｜新潟県観光協会 法人・事業者向けポータル",
+        "url": "https://niigata-kankou.or.jp/photo/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://niigata-kankou.or.jp/photo/guide.html",
+        "conditions": "観光振興目的、利用目的ごとに申請。同一目的内でWeb等の複数媒体使用可の記載あり。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "16",
+      "prefecture": "富山県",
+      "data_source": {
+        "name": "インフォマップとやま＿観光情報マップ＿観光施設情報 - データセット - 富山市オープンデータ",
+        "url": "https://opdt.city.toyama.lg.jp/dataset/infomap-toyama10",
+        "scope": "市町村",
+        "format_hint": "CSV, XLSX",
+        "license_hint": "Creative Commons Attribution",
+        "note": "富山市観光施設情報。県の滝などテーマ別GISも対象。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "利用規約 | フォトライブラリー | 事業者の皆さまへ | 〖公式〗富山県の観光/旅行サイト「とやま観光ナビ」",
+        "url": "https://www.info-toyama.com/business/images/guide",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.info-toyama.com/business/images/guide",
+        "conditions": "フォト素材利用ガイドあり。出典表示に努める。申請方式と個別制約を確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "17",
+      "prefecture": "石川県",
+      "data_source": {
+        "name": "観光施設一覧 - Dataset - BODIK ODM",
+        "url": "https://odm.bodik.jp/en_GB/dataset/170003_tourism",
+        "scope": "県単位",
+        "format_hint": "CSV, XLSX",
+        "license_hint": "Creative Commons Attribution",
+        "note": "石川県の観光施設一覧。金沢市・石川中央都市圏も公開。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真ダウンロード | 〖公式〗石川県の観光/旅行サイト「ほっと石川旅ねっと」",
+        "url": "https://www.hot-ishikawa.jp/photo/list.html",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.hot-ishikawa.jp/photo/detail_1111111282.html",
+        "conditions": "石川PR用途限定。申込確認・クレジット表記が必要な例を確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "18",
+      "prefecture": "福井県",
+      "data_source": {
+        "name": "観光地一覧｜福井県オープンデータ",
+        "url": "https://steam.fukui.jp/opendata/pref-fukui/datasets/kanko-gourmet-268a09a8/",
+        "scope": "県単位",
+        "format_hint": "CSV, RDF",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "県の観光地一覧。観光情報の別データセットも確認。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真ダウンロード ｜ 〖公式〗福井県 観光/旅行サイト ｜ ふくいドットコム",
+        "url": "https://www.fuku-e.com/photo/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.fuku-e.com/photo/detail_3452.html",
+        "conditions": "写真そのものの営利利用は禁止とする条項あり。広告付き観光記事への利用可否は確認する。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "19",
+      "prefecture": "山梨県",
+      "data_source": {
+        "name": "山中湖村役場 山中湖村役場山中湖村オープンデータライブラリ",
+        "url": "https://www.vill.yamanakako.lg.jp/link/itemlist/161",
+        "scope": "市町村",
+        "format_hint": "CSV, XLSX",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "山中湖村。県の全域データは要追加調査。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトギャラリー／富士の国やまなし観光ネット 山梨県公式観光情報",
+        "url": "https://www.yamanashi-kankou.jp/search/gallery.php",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.yamanashi-kankou.jp/gallery/use.html",
+        "conditions": "使用許諾ページあり。画像種別により条件が異なる可能性があるため要確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "20",
+      "prefecture": "長野県",
+      "data_source": {
+        "name": "長野県の観光情報(総務省公共クラウド) - データセット - オープンデータプラットフォーム | データカタログサイト",
+        "url": "https://ckan.odp.jig.jp/dataset/jp-go-soumu-kcloud-kanko-20-odp",
+        "scope": "過去の広域データ",
+        "format_hint": "CSV, RDF",
+        "license_hint": "CC-BY-2.1",
+        "note": "総務省公共クラウド由来の松本市など。古いため自治体現行版と照合。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "長野県観光素材貸出ギャラリー | 一般社団法人 長野県観光機構",
+        "url": "https://www.nagano-tabi.net/support/support-1046/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.nagano-tabi.net/support/support-1046/",
+        "conditions": "県の観光素材貸出ギャラリー。貸出条件と利用者要件の確認が必要。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "21",
+      "prefecture": "岐阜県",
+      "data_source": {
+        "name": "運輸・観光 - グループ - 岐阜県オープンデータカタログサイト",
+        "url": "https://gifu-opendata.pref.gifu.lg.jp/group/gr1000?res_format=CSV",
+        "scope": "カタログ",
+        "format_hint": "CSV",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "県の運輸・観光カテゴリ。県内共通データもあるが観光POI一括収録は未確認。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真ダウンロード｜岐阜県観光公式サイト 「岐阜の旅ガイド」",
+        "url": "https://www.kankou-gifu.jp/photo/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.kankou-gifu.jp/photo/detail_2140.html",
+        "conditions": "写真ごとのクレジット指定例あり。全体規約と営利用途範囲は要確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "22",
+      "prefecture": "静岡県",
+      "data_source": {
+        "name": "観光施設一覧 - 静岡県オープンデータ",
+        "url": "https://opendata.pref.shizuoka.jp/dataset/10451.html",
+        "scope": "県単位",
+        "format_hint": "CSV, WEBAPI",
+        "license_hint": "CC BY（版要確認）",
+        "note": "県内の県作成一覧。袋井・浜松など市町村別データあり。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトライブラリー | 〖公式〗静岡県観光ガイド Hello Navi",
+        "url": "https://hellonavi.jp/photo",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://hellonavi.jp/photo/guide",
+        "conditions": "静岡県観光振興目的。ガイドに基づく申請・貸出条件を確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "23",
+      "prefecture": "愛知県",
+      "data_source": {
+        "name": "観光情報／長久手市",
+        "url": "https://www.city.nagakute.lg.jp/soshiki/shichokoshitsu/johoka/2/2/opendata/ichiran/18072.html",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "長久手市。みよし市等も別途取得候補。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトギャラリー | 【公式】愛知県の観光サイトAichi Now",
+        "url": "https://www.aichinow.pref.aichi.jp/photogallery",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.aichinow.pref.aichi.jp/photogallery/",
+        "conditions": "公式ギャラリーあり。写真ごとの利用条件・申請要否は要確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "24",
+      "prefecture": "三重県",
+      "data_source": {
+        "name": "〖三重県東員町〗観光施設一覧 - データセット - CKAN",
+        "url": "https://data.bodik.jp/dataset/243248_tourism",
+        "scope": "市町村",
+        "format_hint": "CSV, XLSX",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "東員町。松阪市などもBODIK公開。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "ご利用ガイド | 観光三重(かんこうみえ) | 三重県の観光・旅行情報公式サイト",
+        "url": "https://www.kankomie.or.jp/media/guide",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.kankomie.or.jp/media/guide",
+        "conditions": "観光振興に資するWeb・広報等に限定。無料申請方式。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "25",
+      "prefecture": "滋賀県",
+      "data_source": {
+        "name": "観光施設一覧 - データセット - BODIK ODM",
+        "url": "https://odm.bodik.jp/ja/dataset/252034_touristfacilties",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "cc-by-40-intl",
+        "note": "長浜市。ほかの市町の追加取得が必要。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "SHIGA Photo Library 滋賀フォトライブラリー",
+        "url": "https://www.biwako-visitors.jp/photo/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.biwako-visitors.jp/photo/about/",
+        "conditions": "観光・物産振興目的。登録と申請内容の確認を経て無料利用。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "26",
+      "prefecture": "京都府",
+      "data_source": {
+        "name": "〖京都府〗観光施設一覧 - データセット - CKAN",
+        "url": "https://data.bodik.jp/dataset/260002_kankou_shisetsu",
+        "scope": "府単位",
+        "format_hint": "CSV, XLSX, RDF",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "京都府県域の観光施設一覧。京都市個別データも調査対象。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "もうひとつの京都メディアライブラリー",
+        "url": "https://media.kyototourism.org/ja/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://media.kyototourism.org/ja/terms/",
+        "conditions": "府域メディア素材。個別写真に肖像権・施設等の追加許可が生じる。規約を精査。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "27",
+      "prefecture": "大阪府",
+      "data_source": {
+        "name": "観光施設一覧 - データセット - CKAN",
+        "url": "https://data.bodik.jp/dataset/270008_tourism",
+        "scope": "府単位",
+        "format_hint": "CSV",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "大阪府の観光施設一覧。京都府と同様に域内全POIを保証しない。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "大阪観光フォトライブラリー｜無料の写真・動画素材ダウンロード",
+        "url": "https://osaka-info.jp/photo_library/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://osaka-info.jp/photo_library/",
+        "conditions": "大阪の地域振興・集客・PR目的限定。申請フォーム記入・同梱規約確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "28",
+      "prefecture": "兵庫県",
+      "data_source": {
+        "name": "観光施設一覧〖シティプロモーション室〗 - データセット - BODIK ODM",
+        "url": "https://odm.bodik.jp/ja/dataset/tourist",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "CC-BY-4.0",
+        "note": "高砂市観光施設一覧。県や其他市町の追加取得が必要。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真・動画ライブラリ｜兵庫県公式観光サイト 兵庫観光ナビ",
+        "url": "https://www.hyogo-tourism.jp/photo/index.html",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.hyogo-tourism.jp/photo/terms.html",
+        "conditions": "県の魅力発信・観光振興目的。禁止用途を確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "29",
+      "prefecture": "奈良県",
+      "data_source": {
+        "name": "公共施設等一覧 / 奈良県",
+        "url": "https://www.pref.nara.lg.jp/n026/48697.html",
+        "scope": "公共施設",
+        "format_hint": "CSV",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "奈良県公共施設等一覧。観光データポータルは主に人流・統計であり、一般観光地点の一括データは未確認。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "大和路ストックフォトライブラリー｜奈良県観光[公式サイト] あをによし なら旅ネット",
+        "url": "https://yamatoji.nara-kankou.or.jp/018img_delivery_user/info.html",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://yamatoji.nara-kankou.or.jp/018img_delivery_user/info.html",
+        "conditions": "大和路ストックフォトの利用案内を確認。商用適否・申請・権利範囲は精査。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "30",
+      "prefecture": "和歌山県",
+      "data_source": {
+        "name": "和歌山県紀の川市_観光施設一覧 - データセット - CKAN",
+        "url": "https://data.bodik.jp/dataset/302082_tourism",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "紀の川市観光施設一覧。県のオープンデータ一覧も対象。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトライブラリー｜和歌山県公式観光サイト",
+        "url": "https://www.wakayama-kanko.or.jp/business/photos/index.html",
+        "coverage": "都道府県・地域",
+        "terms_url": null,
+        "conditions": "県観光サイトのフォトライブラリーあり。写真の利用規約・申請条件は未特定。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "31",
+      "prefecture": "鳥取県",
+      "data_source": {
+        "name": "観光施設一覧 - 鳥取県オープンデータ",
+        "url": "https://odp-pref-tottori.tori-info.co.jp/dataset/1857.html",
+        "scope": "市町村",
+        "format_hint": "CSV, WEBAPI",
+        "license_hint": "CC BY（版要確認）",
+        "note": "鳥取市。県共同ポータルに登録されたCSV/API。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真ライブラリー/とりネット/鳥取県公式サイト",
+        "url": "https://www.pref.tottori.lg.jp/1443.htm",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.pref.tottori.lg.jp/9314.htm",
+        "conditions": "県公式写真ライブラリー。県ウェブサイトの著作権条件と画像ごとの利用条件を確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "32",
+      "prefecture": "島根県",
+      "data_source": {
+        "name": "〖江津市〗観光施設一覧_20200324 | 〖江津市〗観光施設一覧 | データカタログ | 島根県",
+        "url": "https://shimane-opendata.jp/resources/1480",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "江津市。県カタログで雲南市レジャー施設も確認。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真ギャラリー | しまね観光ナビ｜島根県公式観光情報サイト",
+        "url": "https://www.kankou-shimane.com/gallery",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.kankou-shimane.com/loca/media_supply",
+        "conditions": "県観光連盟のギャラリーとフィルムコミッションの素材提供あり。観光振興目的・クレジット・個別許諾が必要な場合あり。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "33",
+      "prefecture": "岡山県",
+      "data_source": {
+        "name": "津山市_観光施設等位置情報 - データセット - BODIK ODM",
+        "url": "https://odm.bodik.jp/ja/dataset/332038_187_pdl",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "pdl",
+        "note": "津山市の観光施設等位置情報。全県統合型GISの別データも候補。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "観光写真ダウンロード・動画ライブラリー｜旅行会社 | 岡山観光WEB〖公式〗- 岡山県の観光・旅行情報ならココ！",
+        "url": "https://www.okayama-kanko.jp/business/photos/index.html",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.okayama-kanko.jp/business/photos/terms.html",
+        "conditions": "観光PR・誘客目的。旅行社等の観光誘客広告や販売促進を認める記載。利用者条件と媒体範囲を確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "34",
+      "prefecture": "広島県",
+      "data_source": {
+        "name": "広島県_観光地点等名簿 | データカタログ | 広島広域都市圏・広島県オープンデータポータルサイト",
+        "url": "https://hiroshima-opendata.dataeye.jp/datasets/1974",
+        "scope": "県単位",
+        "format_hint": "CSV, XLSX",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "県観光地点等名簿。地点別統計や収録時点を確認。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトダウンロード | 〖公式〗広島の観光・旅行情報サイト Dive! Hiroshima",
+        "url": "https://dive-hiroshima.com/media/photo/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://dive-hiroshima.com/en/media/photo/",
+        "conditions": "公式の素材ダウンロードあり。個別条件と商用範囲の確認が必要。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "35",
+      "prefecture": "山口県",
+      "data_source": {
+        "name": "〖山口県〗観光施設一覧 - データセット - CKAN",
+        "url": "https://yamaguchi-opendata.jp/ckan/dataset/tourism",
+        "scope": "県単位",
+        "format_hint": "CSV, XLSX",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "県観光施設一覧。CSV/XLSXあり。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "無料フォトダウンロード｜〖公式〗山口県観光/旅行サイト おいでませ山口へ",
+        "url": "https://yamaguchi-tourism.jp/photo/index_1__1.html",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://yamaguchi-tourism.jp/photo/index_1________%E5%85%83%E4%B9%83%E9%9A%85%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE.html",
+        "conditions": "山口県の観光PR目的のみ。写真規約に従う。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "36",
+      "prefecture": "徳島県",
+      "data_source": {
+        "name": "観光・文化 - Our Open Data",
+        "url": "https://opendata.pref.tokushima.lg.jp/dataset/bunya/kanko/",
+        "scope": "カタログ",
+        "format_hint": "CSV, XLSX, KML",
+        "license_hint": "CC BY（版要確認）",
+        "note": "県の観光・文化カテゴリ。徳島市の観光施設ページも確認、機械可読の観光地点一覧は要追加調査。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "とくしまフォトギャラリー | 徳島県観光情報サイト阿波ナビ",
+        "url": "https://www.awanavi.jp/gallery",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.awanavi.jp/gallery",
+        "conditions": "観光振興目的。報道・インターネット掲載などの利用例。使用規程に同意。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "37",
+      "prefecture": "香川県",
+      "data_source": {
+        "name": "観光施設 - データセット - オープンデータたかまつ｜高松市",
+        "url": "https://opendata.smartcity-takamatsu.jp/ckan/dataset/tourist_facilities",
+        "scope": "市町村",
+        "format_hint": "CSV, GeoJSON",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "高松市観光施設。三豊市も別途公開。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトダウンロード｜香川県観光協会公式サイト - うどん県旅ネット",
+        "url": "https://www.my-kagawa.jp/photo",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.my-kagawa.jp/photo/guide",
+        "conditions": "利用ガイドあり。金刀比羅宮は事前の個別承認が必要と明示。他素材も条件確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "38",
+      "prefecture": "愛媛県",
+      "data_source": {
+        "name": "観光施設一覧 - 愛媛県オープンデータ",
+        "url": "https://www.pref.ehime.jp/opendata-catalog/dataset/3640.html",
+        "scope": "市町村",
+        "format_hint": "CSV, WEBAPI, PDF",
+        "license_hint": "CC BY（版要確認）",
+        "note": "松山市。県共同カタログにほかの市町村分も掲載。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトギャラリー（無料写真ダウンロード）｜愛媛県の公式観光サイト〖いよ観ネット〗",
+        "url": "https://www.iyokannet.jp/photo",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.iyokannet.jp/photo/3403",
+        "conditions": "無料素材、画像によって要申請の表示。各画像の手続きに従う。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "39",
+      "prefecture": "高知県",
+      "data_source": {
+        "name": "観光施設一覧(高知市オープンデータ) - 高知市ホームページ（観光企画課）",
+        "url": "https://www.city.kochi.kochi.jp/soshiki/39/tourism-opendata.html",
+        "scope": "市町村",
+        "format_hint": "CSV, PDF",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "高知市観光施設一覧。四万十市等を追加。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "申し込みフォーム | フォトライブラリー | 高知県観光コンベンション協会",
+        "url": "https://kochi-tabi.jp/corp/photo_library_form.html",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://kochi-tabi.jp/corp/photo_library_form.html",
+        "conditions": "事前申請、許可した使用は1回。転用時の再申請が必要。自動大量取得の優先度は低い。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "40",
+      "prefecture": "福岡県",
+      "data_source": {
+        "name": "福岡市　公共施設一覧（福岡都市圏共通フォーマット） - データセット - CKAN",
+        "url": "https://data.bodik.jp/dataset/401307_ftoshiken_public_facility",
+        "scope": "公共施設",
+        "format_hint": "CSV, PDF",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "福岡都市圏の公共施設一覧。別途、公共クラウド2015年ごろの観光情報も確認。現行観光POIの追加調査が必要。 旧公共クラウドの福岡市データ（CC BY 2.1、2015年）: https://ckan.odp.jig.jp/dataset/jp-go-soumu-kcloud-kanko-40-odp/resource/7946da35-ff45-4593-87aa-0f121fd64233",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "ご利用ガイド | フォトダウンロード | 法人のみなさまへ | 〖公式〗福岡県の観光/旅行情報サイト「クロスロードふくおか」",
+        "url": "https://www.crossroadfukuoka.jp/business/photo/guide",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.crossroadfukuoka.jp/business/photo/guide",
+        "conditions": "法人向け無料ダウンロード。対象用途・クレジット・禁止事項の確認が必要。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "41",
+      "prefecture": "佐賀県",
+      "data_source": {
+        "name": "さがすたいる登録施設オープンデータ",
+        "url": "https://data.bodik.jp/dataset/410004_sagasutairu",
+        "scope": "関連施設・店舗",
+        "format_hint": "要確認",
+        "license_hint": "出典表示条件あり（公開案内）",
+        "note": "県の登録情報。観光地のみの全件台帳ではないがバリアフリー等の補完候補。現行観光施設CSVは未特定。公開案内 https://saga-style.jp/topics/information/post-46.php",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォト・動画ギャラリー | 〖公式〗佐賀県観光サイト あそぼーさが",
+        "url": "https://www.asobo-saga.jp/galleries/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.asobo-saga.jp/galleries/guide/",
+        "conditions": "営利目的の広告物・その他営利利用を禁止する記載あり。商用サイトは原則保留し許諾確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "42",
+      "prefecture": "長崎県",
+      "data_source": {
+        "name": "ながさき旅ネット　観光スポット情報 - データセット - CKAN",
+        "url": "https://data.bodik.jp/dataset/420000_nagasakitabinet",
+        "scope": "県単位",
+        "format_hint": "CSV",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "県観光サイトながさき旅ネットのスポット情報。県域データの有力候補。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真ダウンロード | 長崎県の法人・団体向けサイト | 〖公式〗長崎観光/旅行ポータルサイト ながさき旅ネット",
+        "url": "https://www.nagasaki-tabinet.com/houjin/photo",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.nagasaki-tabinet.com/houjin/photo/guide",
+        "conditions": "法人・団体向け写真ダウンロード利用規約を確認。目的・出典の条件は要精査。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "43",
+      "prefecture": "熊本県",
+      "data_source": {
+        "name": "熊本県観光施設一覧 - データセット - CKAN",
+        "url": "https://data.bodik.jp/dataset/430005_04",
+        "scope": "県単位",
+        "format_hint": "CSV, XLSX",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "県観光施設一覧。熊本県観光連盟の別カタログも確認。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "写真ダウンロードサイトを公開しました – 阿蘇市写真・動画ダウンロードサイト",
+        "url": "https://photo.city.aso.kumamoto.jp/%E5%86%99%E7%9C%9F%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+        "coverage": "阿蘇市中心",
+        "terms_url": "https://photo.city.aso.kumamoto.jp/%E5%86%99%E7%9C%9F%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E5%85%AC%E9%96%8B%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+        "conditions": "阿蘇市は観光振興目的で規約同意により利用可。県域の一括素材庫は未特定。八代市・天草等も別素材庫。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得",
+        "note": "八代市の素材規約 https://www.kinasse-yatsushiro.jp/galleries/guide 、天草の画像借用申請 https://www.t-island.jp/download-image-tos"
+      }
+    },
+    {
+      "prefecture_code": "44",
+      "prefecture": "大分県",
+      "data_source": {
+        "name": "おおいたマップ | オープンデータ一覧",
+        "url": "https://www2.wagmap.jp/oitacity/OpenData",
+        "scope": "GISカタログ",
+        "format_hint": "CSV",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "大分市GISオープンデータ一覧。県の観光データカタログは観光動態・満足度中心。個票は要追加調査。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "おおいた風景写真集 | 日本一の「おんせん県」大分県の観光情報公式サイト",
+        "url": "https://www.visit-oita.jp/libraries/index/",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.visit-oita.jp/libraries/album_directions.html",
+        "conditions": "大分観光振興に資する媒体掲載は無料、連絡不要の説明あり。施設画像は事前確認を要する。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "45",
+      "prefecture": "宮崎県",
+      "data_source": {
+        "name": "日向市 観光施設一覧（e-Gov）",
+        "url": "https://data.e-gov.go.jp/data/dataset/902a0616-bc21-4801-b95e-907f36d0d52d",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "リソース別要確認",
+        "note": "年1回更新。BODIKの原典 https://data.bodik.jp/dataset/452068_kankou_2201_002_sisetu",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトダウンロード | 法人のみなさまへ | 宮崎県公式観光サイト「みやざき観光ナビ」",
+        "url": "https://www.kanko-miyazaki.jp/business/photo",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.kanko-miyazaki.jp/business/photo/guide",
+        "conditions": "無料ダウンロード。写真素材そのものを商品として販売する行為は禁止。クレジットと用途の範囲確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "46",
+      "prefecture": "鹿児島県",
+      "data_source": {
+        "name": "志布志市　観光施設一覧 - データセット - CKAN",
+        "url": "https://data.bodik.jp/dataset/462217_tourist_facilities",
+        "scope": "市町村",
+        "format_hint": "CSV",
+        "license_hint": "CC BY 4.0（ページ記載）",
+        "note": "志布志市の観光施設一覧。垂水市など複数市のデータあり。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "フォトライブラリー | フォトダウンロード | 鹿児島県の学校・旅行会社向けサイト | 〖公式〗鹿児島県観光サイト かごしまの旅",
+        "url": "https://www.kagoshima-kankou.com/houjin/photo/photolibrary",
+        "coverage": "都道府県・地域",
+        "terms_url": "https://www.kagoshima-kankou.com/houjin/photo/guide",
+        "conditions": "旅行会社・学校向け素材。提供条件、用途・媒体範囲を確認。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得"
+      }
+    },
+    {
+      "prefecture_code": "47",
+      "prefecture": "沖縄県",
+      "data_source": {
+        "name": "美ら島観光施設協会 - データセット - CKAN",
+        "url": "https://data.bodik.jp/dataset/churashisetu_okinawa-dpf_",
+        "scope": "団体提供",
+        "format_hint": "CSV",
+        "license_hint": "未確認・要リソース別確認",
+        "note": "県データプラットフォーム掲載・美ら島観光施設協会の2024年2月時点施設一覧。県内全施設ではない、利用条件要確認。",
+        "status": "候補・原本未取得"
+      },
+      "photo_source": {
+        "name": "画像素材ダウンロード | うるま市観光物産協会公式サイト「うるまいろ」",
+        "url": "https://uruma-ru.jp/photo/downloadimg/",
+        "coverage": "うるま市中心",
+        "terms_url": "https://uruma-ru.jp/photo/downloadimg/",
+        "conditions": "うるま市PR目的。画像ごとの申請フォームからダウンロード。県域の沖縄メディアライブラリーも存在（FAQで確認）、詳細規約は要調査。",
+        "commercial_status": "未確定・利用条件の精査が必要",
+        "status": "候補・原本未取得",
+        "note": "沖縄県域のメディアライブラリーについての公式FAQ https://filmoffice.ocvb.or.jp/faq_category/other"
+      }
+    }
+  ]
+}
+
