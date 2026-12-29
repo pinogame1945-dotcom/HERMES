@@ -170,6 +170,27 @@ def collect(out, r):
         return dict(r,status="failed",error=str(e))
 
 
+def pack_archives(out, published, target_bytes=1_200_000):
+    """Pack unchanged originals in bounded regional archives, preserving exact member names."""
+    for pref in sorted({r["prefecture_code"] for r in published}):
+        records=[r for r in published if r["prefecture_code"]==pref]
+        batches=[]; batch=[]; n=0
+        for r in records:
+            if batch and n+r["bytes"]>target_bytes:
+                batches.append(batch);batch=[];n=0
+            batch.append(r);n+=r["bytes"]
+        if batch:batches.append(batch)
+        for i,batch in enumerate(batches,1):
+            archive=pathlib.Path("data/archives/regional")/(pref+(".zip" if len(batches)==1 else f"-{i:03d}.zip"))
+            dest=out/archive;dest.parent.mkdir(parents=True,exist_ok=True)
+            with zipfile.ZipFile(dest,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+                for r in batch:
+                    z.write(out/r["path"],r["path"]);r["archive"]=archive.as_posix();r["archive_member"]=r["path"]
+            with zipfile.ZipFile(dest) as z:
+                for r in batch:
+                    assert hashlib.sha256(z.read(r["archive_member"])).hexdigest()==r["sha256"]
+
+
 def main():
     ap=argparse.ArgumentParser();ap.add_argument("--out",type=pathlib.Path,default=pathlib.Path("."));ap.add_argument("--workers",type=int,default=6);args=ap.parse_args()
     out=args.out; records=list(direct());errors={}
@@ -187,19 +208,8 @@ def main():
         for r in pool.map(lambda r:collect(out,r),records):
             results.append(r)
             if r["status"] in {"downloaded","failed"}:print(r["status"],r["prefecture_code"],r["publisher"],r["title"],r.get("rows",r.get("bytes",r.get("error"))),flush=True)
-    # Pack unmodified originals in per-prefecture archives; manifest gives exact member and checksum.
     published=[r for r in results if r["status"]=="downloaded"]
-    for pref in sorted({r["prefecture_code"] for r in published}):
-        archive=pathlib.Path("data/archives/regional")/(pref+".zip")
-        dest=out/archive;dest.parent.mkdir(parents=True,exist_ok=True)
-        with zipfile.ZipFile(dest,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
-            for r in published:
-                if r["prefecture_code"]==pref:
-                    z.write(out/r["path"],r["path"]);r["archive"]=archive.as_posix();r["archive_member"]=r["path"]
-        with zipfile.ZipFile(dest) as z:
-            for r in published:
-                if r["prefecture_code"]==pref:
-                    assert hashlib.sha256(z.read(r["archive_member"])).hexdigest()==r["sha256"]
+    pack_archives(out,published)
     m={"retrieved_at":now(),"search_errors":errors,"status_counts":dict(Counter(r["status"] for r in results)),
        "downloaded_rows":sum(r.get("rows",0) for r in published),"downloaded_bytes":sum(r["bytes"] for r in published),"resources":results}
     json_write(out/"data/manifests/regional.json",m)

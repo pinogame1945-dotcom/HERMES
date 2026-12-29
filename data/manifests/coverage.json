@@ -1,0 +1,295 @@
+{
+  "coverage_prefectures": 47,
+  "original_files": 1150,
+  "original_bytes": 108935898,
+  "csv_rows": 71297,
+  "regional_originals": 662,
+  "regional_counts": {
+    "01": 1,
+    "02": 1,
+    "03": 1,
+    "04": 7,
+    "06": 1,
+    "08": 1,
+    "09": 2,
+    "11": 1,
+    "13": 240,
+    "14": 2,
+    "15": 1,
+    "16": 5,
+    "17": 3,
+    "18": 3,
+    "19": 2,
+    "21": 325,
+    "22": 1,
+    "31": 1,
+    "33": 3,
+    "34": 1,
+    "35": 54,
+    "36": 1,
+    "37": 4,
+    "39": 1
+  },
+  "bodik_counts": {
+    "05": 3,
+    "07": 4,
+    "10": 1,
+    "12": 1,
+    "20": 3,
+    "23": 3,
+    "24": 8,
+    "25": 9,
+    "26": 3,
+    "27": 124,
+    "28": 5,
+    "29": 2,
+    "30": 2,
+    "32": 2,
+    "38": 3,
+    "40": 26,
+    "41": 5,
+    "42": 47,
+    "43": 60,
+    "44": 6,
+    "45": 6,
+    "46": 20,
+    "47": 32
+  },
+  "per_prefecture": [
+    {
+      "code": "01",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "02",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "03",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "04",
+      "bodik": 0,
+      "regional": 7
+    },
+    {
+      "code": "05",
+      "bodik": 3,
+      "regional": 0
+    },
+    {
+      "code": "06",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "07",
+      "bodik": 4,
+      "regional": 0
+    },
+    {
+      "code": "08",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "09",
+      "bodik": 0,
+      "regional": 2
+    },
+    {
+      "code": "10",
+      "bodik": 1,
+      "regional": 0
+    },
+    {
+      "code": "11",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "12",
+      "bodik": 1,
+      "regional": 0
+    },
+    {
+      "code": "13",
+      "bodik": 0,
+      "regional": 240
+    },
+    {
+      "code": "14",
+      "bodik": 0,
+      "regional": 2
+    },
+    {
+      "code": "15",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "16",
+      "bodik": 0,
+      "regional": 5
+    },
+    {
+      "code": "17",
+      "bodik": 0,
+      "regional": 3
+    },
+    {
+      "code": "18",
+      "bodik": 0,
+      "regional": 3
+    },
+    {
+      "code": "19",
+      "bodik": 0,
+      "regional": 2
+    },
+    {
+      "code": "20",
+      "bodik": 3,
+      "regional": 0
+    },
+    {
+      "code": "21",
+      "bodik": 0,
+      "regional": 325
+    },
+    {
+      "code": "22",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "23",
+      "bodik": 3,
+      "regional": 0
+    },
+    {
+      "code": "24",
+      "bodik": 8,
+      "regional": 0
+    },
+    {
+      "code": "25",
+      "bodik": 9,
+      "regional": 0
+    },
+    {
+      "code": "26",
+      "bodik": 3,
+      "regional": 0
+    },
+    {
+      "code": "27",
+      "bodik": 124,
+      "regional": 0
+    },
+    {
+      "code": "28",
+      "bodik": 5,
+      "regional": 0
+    },
+    {
+      "code": "29",
+      "bodik": 2,
+      "regional": 0
+    },
+    {
+      "code": "30",
+      "bodik": 2,
+      "regional": 0
+    },
+    {
+      "code": "31",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "32",
+      "bodik": 2,
+      "regional": 0
+    },
+    {
+      "code": "33",
+      "bodik": 0,
+      "regional": 3
+    },
+    {
+      "code": "34",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "35",
+      "bodik": 0,
+      "regional": 54
+    },
+    {
+      "code": "36",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "37",
+      "bodik": 0,
+      "regional": 4
+    },
+    {
+      "code": "38",
+      "bodik": 3,
+      "regional": 0
+    },
+    {
+      "code": "39",
+      "bodik": 0,
+      "regional": 1
+    },
+    {
+      "code": "40",
+      "bodik": 26,
+      "regional": 0
+    },
+    {
+      "code": "41",
+      "bodik": 5,
+      "regional": 0
+    },
+    {
+      "code": "42",
+      "bodik": 47,
+      "regional": 0
+    },
+    {
+      "code": "43",
+      "bodik": 60,
+      "regional": 0
+    },
+    {
+      "code": "44",
+      "bodik": 6,
+      "regional": 0
+    },
+    {
+      "code": "45",
+      "bodik": 6,
+      "regional": 0
+    },
+    {
+      "code": "46",
+      "bodik": 20,
+      "regional": 0
+    },
+    {
+      "code": "47",
+      "bodik": 32,
+      "regional": 0
+    }
+  ]
+}
