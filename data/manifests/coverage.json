@@ -1,7 +1,7 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 1150,
-  "original_bytes": 108935898,
+  "original_files": 1194,
+  "original_bytes": 140946264,
   "csv_rows": 71297,
   "regional_originals": 662,
   "regional_counts": {
@@ -291,5 +291,12 @@
       "bodik": 32,
       "regional": 0
     }
-  ]
+  ],
+  "national_originals": 44,
+  "national_original_bytes": 32010366,
+  "national_gis_features": {
+    "RailroadSection": 21933,
+    "Station": 10234,
+    "BusStop": 278515
+  }
 }
