@@ -12,10 +12,11 @@
 - `data/archives/kcloud/` — 総務省公共クラウドの観光情報（2016～2017年頃の旧カタログ、CC BY 2.1 JP）。現在の施設・営業情報としては未検証。
 - `catalog/municipal_cross_discovery.zip` — 横断検索で発見した2,937候補（利用条件は原典で再確認）
 - `data/archives/municipal_batch/` — 現行自治体カタログの観光施設・文化財等の原本。全リソース単位の取得結果と出典は `data/manifests/municipal_batch_records.zip` を参照。
+- `data/archives/candidate_round/` — DATA-N等で発見した公式データカタログの文化財・観光施設等の原本、国際観光ホテル整備法の登録施設（2018年版日英CSV、現行の公式PDF）。取得結果・出典・利用条件は `data/manifests/candidate_round_records.zip` を参照。
 - `data/raw/jta/` — 観光庁集計表の公式Excel原本
 - `data/archives/regional/` — 地域別ZIPに梱包した公式原本（原本自体は変更なし）
 - `data/manifests/` — 原典URL、提供者、ライセンス、取得日時、原本SHA-256、取得結果。地域別ZIP内のパスは `archive_member` を参照。
-- `scripts/` — 収集・検証用ツール（Python標準ライブラリのみ）
+- `scripts/` — 収集・検証用ツール（原則Python標準ライブラリ。candidate_round系収集は lxml を使用）
 
 公開原本は再配布可能と確認できた範囲に限定。その他の候補・取得失敗・追加確認対象も台帳に記録する。各データの出典、ライセンス、第三者権利・個別条件をマニフェストおよび提供元で確認すること。写真の原本・契約を必要とする原本はこの公開リポジトリに混在させない。
 
@@ -30,6 +31,9 @@ python3 scripts/discover_municipal_cross.py --out .
 python3 scripts/collect_municipal.py --out .
 python3 scripts/collect_shirasagi.py --out .
 python3 scripts/finalize_municipal_batch.py --out . --snapshots municipal,shirasagi
+python3 scripts/collect_candidate_round.py --out .
+python3 scripts/collect_hotel_reference.py --out .
+python3 scripts/finalize_candidate_round.py --out .
 python3 scripts/collect_japansearch.py --out .
 python3 scripts/collect_regional.py --out .
 python3 scripts/collect_regional_supplement.py --out .
