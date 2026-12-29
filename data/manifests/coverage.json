@@ -298,5 +298,8 @@
     "RailroadSection": 21933,
     "Station": 10234,
     "BusStop": 278515
-  }
+  },
+  "japansearch_metadata_records": 3688,
+  "japansearch_api_response_pages": 4,
+  "japansearch_api_original_bytes": 23437663
 }

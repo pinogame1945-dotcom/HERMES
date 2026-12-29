@@ -1,0 +1,68 @@
+{
+  "complete": true,
+  "retrieved_at": "2026-12-29T22:01:30.067148+00:00",
+  "publisher": "文化庁",
+  "service": "ジャパンサーチ",
+  "database_id": "cb1",
+  "source_url": "https://jpsearch.go.jp/csearch/jps-cross?csid=jps-cross&f-db=cb1",
+  "database_api_url": "https://jpsearch.go.jp/api/database/cb1",
+  "scroll_api_url": "https://jpsearch.go.jp/api/item/scroll/jps-cross",
+  "metadata_license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "contents_terms_url": "https://cb.bunka.go.jp/ja/pages/terms-of-use",
+  "media_files_downloaded": 0,
+  "source_reported_records": 3688,
+  "unique_metadata_records": 3688,
+  "api_response_pages": 4,
+  "original_bytes": 23437663,
+  "files": [
+    {
+      "path": "data/raw/japansearch/cb1/metadata-responses.zip",
+      "bytes": 3926732,
+      "sha256": "0a7f4ed7896d6c15d6e3dfc19a9529f5e5a3babed099010f319f2ab831de384f"
+    }
+  ],
+  "members": [
+    {
+      "archive_member": "database.json",
+      "path": "data/raw/japansearch/cb1/metadata-responses.zip",
+      "bytes": 2328,
+      "sha256": "d568be30fb7c4070cb0898b50415ae6efe1d4515f76da7553a5a2edeeef8ff7a",
+      "records": 0,
+      "role": "license_evidence"
+    },
+    {
+      "archive_member": "page-0001.json",
+      "path": "data/raw/japansearch/cb1/metadata-responses.zip",
+      "bytes": 6352967,
+      "sha256": "91c93a135bfadb0de638983999932665d992d2c9dd92d07028b7729e1df9c497",
+      "records": 1000,
+      "role": "api_response"
+    },
+    {
+      "archive_member": "page-0002.json",
+      "path": "data/raw/japansearch/cb1/metadata-responses.zip",
+      "bytes": 6360258,
+      "sha256": "67d912ed66bb5efd01591a16e7e8e1b0f5a2d31d64b48a199d696d4b4f62349b",
+      "records": 1000,
+      "role": "api_response"
+    },
+    {
+      "archive_member": "page-0003.json",
+      "path": "data/raw/japansearch/cb1/metadata-responses.zip",
+      "bytes": 6384717,
+      "sha256": "529d279034f8d9e376a1d5cf66bf22c0ae05a1488657e7b47000ae4f8d45db94",
+      "records": 1000,
+      "role": "api_response"
+    },
+    {
+      "archive_member": "page-0004.json",
+      "path": "data/raw/japansearch/cb1/metadata-responses.zip",
+      "bytes": 4339721,
+      "sha256": "d63f8b0179d09dc3dd28d9aef2159f7abb73fb16c0c8c69a373af05e1938da13",
+      "records": 688,
+      "role": "api_response"
+    }
+  ],
+  "notes": "Original API response bytes, including source text/coordinates and links (not the linked media). Item metadata count is not a count of distinct cultural sites. Content and thumbnail use have separate conditions."
+}
