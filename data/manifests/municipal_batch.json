@@ -1,6 +1,6 @@
 {
   "complete": true,
-  "retrieved_at": "2026-12-29T22:22:45.828740+00:00",
+  "retrieved_at": "2026-12-29T22:27:53.474816+00:00",
   "scope": "Current catalog snapshots; source data may be historical. Exact duplicate bytes and obvious non-POI/statistical material deferred; embedded spreadsheet media held for separate rights evaluation.",
   "source_discovery": {
     "municipal": {
@@ -52,30 +52,65 @@
           "errors": []
         }
       }
+    },
+    "shirasagi3": {
+      "complete": true,
+      "retrieved_at": "2026-12-29T22:27:41.330196+00:00",
+      "portals": {
+        "aomori": {
+          "discovered_datasets": 3,
+          "search_page_cap": 2,
+          "truncated_terms": [
+            "観光施設"
+          ],
+          "errors": []
+        },
+        "shizuoka": {
+          "discovered_datasets": 48,
+          "search_page_cap": 2,
+          "truncated_terms": [
+            "観光施設",
+            "文化財一覧"
+          ],
+          "errors": []
+        },
+        "tottori": {
+          "discovered_datasets": 8,
+          "search_page_cap": 2,
+          "truncated_terms": [],
+          "errors": []
+        },
+        "tokushima": {
+          "discovered_datasets": 12,
+          "search_page_cap": 2,
+          "truncated_terms": [],
+          "errors": []
+        }
+      }
     }
   },
   "status_counts": {
     "scope_deferred": 29,
-    "prior_resource": 511,
-    "downloaded": 494,
-    "license_review": 256,
-    "failed": 171,
-    "duplicate_exact_bytes": 7,
+    "prior_resource": 513,
+    "downloaded": 570,
+    "license_review": 257,
+    "failed": 172,
+    "duplicate_exact_bytes": 13,
     "link_review": 4
   },
-  "original_files": 494,
-  "original_bytes": 20781887,
-  "csv_rows": 51703,
+  "original_files": 570,
+  "original_bytes": 25776833,
+  "csv_rows": 57291,
   "formats": {
     "JSON": 14,
-    "CSV": 282,
-    "XLSX": 134,
+    "CSV": 344,
+    "XLSX": 148,
     "GEOJSON": 35,
     "KML": 29
   },
-  "publishers": 165,
+  "publishers": 202,
   "records_archive": "data/manifests/municipal_batch_records.zip",
   "records_member": "municipal_batch_records.json",
-  "records_sha256": "a0befa4ca5a91c24152b23c2bb74b0237fd112429c2fde0aa635a83fe76d0100",
-  "record_count": 1472
+  "records_sha256": "b8122decf3d7c2120e0c5ebc0f073e6f71b8dfb6e9f928b079735383fd9e6fe2",
+  "record_count": 1558
 }
