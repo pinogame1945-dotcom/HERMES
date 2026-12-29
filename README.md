@@ -9,6 +9,7 @@
 - `data/raw/bodik/` — BODIK公式CSV原本
 - `data/raw/national/` — 省庁の全国交通・自然公園・温泉・文化財の原本と利用条件の証跡
 - `data/raw/japansearch/cb1/` — ジャパンサーチの文化財コンテンツバンクCC0メタデータ（APIレスポンス原本、画像・動画なし）
+- `data/archives/kcloud/` — 総務省公共クラウドの観光情報（2016～2017年頃の旧カタログ、CC BY 2.1 JP）。現在の施設・営業情報としては未検証。
 - `data/raw/jta/` — 観光庁集計表の公式Excel原本
 - `data/archives/regional/` — 地域別ZIPに梱包した公式原本（原本自体は変更なし）
 - `data/manifests/` — 原典URL、提供者、ライセンス、取得日時、原本SHA-256、取得結果。地域別ZIP内のパスは `archive_member` を参照。
@@ -22,6 +23,7 @@
 python3 scripts/collect_bodik.py --out .
 python3 scripts/collect_jta.py --out .
 python3 scripts/collect_national.py --out .
+python3 scripts/collect_kcloud.py --out .
 python3 scripts/collect_japansearch.py --out .
 python3 scripts/collect_regional.py --out .
 python3 scripts/collect_regional_supplement.py --out .
