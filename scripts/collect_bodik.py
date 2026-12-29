@@ -10,6 +10,7 @@ import pathlib
 import re
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 
 API = "https://data.bodik.jp/api/3/action/"
@@ -44,7 +45,9 @@ def get(url, max_bytes=MAX_BYTES):
                 if len(data) > max_bytes:
                     raise ValueError("file too large")
                 return data, response.url
-        except (OSError, TimeoutError):
+        except (OSError, TimeoutError) as e:
+            if isinstance(e, urllib.error.HTTPError) and e.code in {401, 403, 404, 410}:
+                raise
             if attempt == 2:
                 raise
             time.sleep(1 + attempt * 2)
@@ -176,12 +179,32 @@ def main():
     })
     pairs = [(p, r) for p in entries for r in p["resources"]]
     print(f"Discovered {len(entries)} datasets, {len(pairs)} resources; search errors: {search_errors}", flush=True)
+    previous = {}
+    manifest_path = args.out / "data/manifests/bodik.json"
+    if manifest_path.exists():
+        prior = json.loads(manifest_path.read_text(encoding="utf-8"))
+        previous = {r["resource_id"]: r for r in prior["resources"] if r["status"] == "downloaded"}
     records = []
+    seen = set()
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(args.workers, 8))) as pool:
         for record in pool.map(lambda pair: download(args.out, *pair), pairs):
+            seen.add(record["resource_id"])
+            old = previous.get(record["resource_id"])
+            # A temporary fetch failure must not erase a previously verified original.
+            if record["status"] == "failed" and old and record["license_id"] == old["license_id"]:
+                path = args.out / old["path"]
+                if path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == old["sha256"]:
+                    record = dict(old, latest_attempt_status="failed", latest_attempt_error=record["error"],
+                                  latest_attempt_at=now())
             records.append(record)
             if record["status"] in {"downloaded", "failed"}:
                 print(record["status"], record["publisher"], record["resource_name"], record.get("rows", record.get("error")), flush=True)
+    # Keep older originals that were no longer returned by the catalog, clearly marked.
+    for rid, old in previous.items():
+        if rid not in seen:
+            path = args.out / old["path"]
+            if path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == old["sha256"]:
+                records.append(dict(old, latest_attempt_status="not_listed", latest_attempt_at=now()))
     from collections import Counter
     json_write(args.out / "data/manifests/bodik.json", {
         "retrieved_at": now(), "search_errors": search_errors,

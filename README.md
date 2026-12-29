@@ -5,13 +5,24 @@
 ## 現在の段階: 原本収集
 
 - `catalog/prefectures.json` — 47都道府県の一次調査台帳（全自治体を網羅したものではない）
-- `catalog/bodik_discovery.json` — BODIK APIで発見したデータセットとリソース、利用条件
-- `data/raw/bodik/` — 再配布可能と判断した原本（未加工）
-- `data/manifests/bodik.json` — 収集結果、原典、ライセンス、取得日時、SHA-256、行数
-- `scripts/collect_bodik.py` — 収集・検証用ツール（Python標準ライブラリのみ）
+- `catalog/*_discovery.json` — 各公式カタログのデータセット・リソース・利用条件
+- `data/raw/bodik/` — BODIK公式CSV原本
+- `data/raw/jta/` — 観光庁集計表の公式Excel原本
+- `data/archives/regional/` — 地域別ZIPに梱包した公式原本（原本自体は変更なし）
+- `data/manifests/` — 原典URL、提供者、ライセンス、取得日時、原本SHA-256、取得結果。地域別ZIP内のパスは `archive_member` を参照。
+- `scripts/` — 収集・検証用ツール（Python標準ライブラリのみ）
 
-初回収集対象は観光施設、観光ポイント、文化財、イベント、観光入込客統計。候補はライセンスの種類によらず記録する。公開原本の収集は自治体提供・CC BY 4.0明示のCSVを優先し、その他は別途個別確認。写真の原本・契約を要するデータ・制限付き原本を公開リポジトリに混在させない。各データの出典とライセンスはマニフェスト参照。
+公開原本は再配布可能と確認できた範囲に限定。その他の候補・取得失敗・追加確認対象も台帳に記録する。各データの出典、ライセンス、第三者権利・個別条件をマニフェストおよび提供元で確認すること。写真の原本・契約を必要とする原本はこの公開リポジトリに混在させない。
 
-実行例: `python3 scripts/collect_bodik.py --out .`
+実行例:
 
-行数はCSVの正常なデータ行数であり、ユニーク観光地数ではない。サイト構築・翻訳・正規化は後工程。
+```sh
+python3 scripts/collect_bodik.py --out .
+python3 scripts/collect_jta.py --out .
+python3 scripts/collect_regional.py --out .
+python3 scripts/collect_regional_supplement.py --out .
+```
+
+GitHub Actionsとローカルの取得可否が異なる場合がある。原本を失わないようハッシュを確認し、取得済みデータを保持する。
+
+行数はCSVのデータ行数であり、ユニーク観光地数ではない。サイト構築・翻訳・正規化は後工程。
