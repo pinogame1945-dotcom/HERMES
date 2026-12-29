@@ -1,0 +1,30 @@
+{
+  "retrieved_at": "2026-12-29T23:33:38.059829+00:00",
+  "scope": "Official historical natural-resource GIS, forest and spring list HTML, mountain CSV. No images or site normalization. GIS features and HTML table rows are not counts of unique tourist destinations.",
+  "original_files": 80,
+  "original_bytes": 3826517,
+  "csv_rows": 1059,
+  "gis_features": 37875,
+  "giant_tree_point_features": 36830,
+  "giant_tree_area_features": 1045,
+  "source_counts": {
+    "biodic": 47,
+    "forest": 30,
+    "gsi": 1,
+    "env": 2
+  },
+  "status_counts": {
+    "downloaded": 80,
+    "license_review": 2,
+    "scope_deferred": 1
+  },
+  "formats": {
+    "SHAPE_ZIP": 47,
+    "HTML": 32,
+    "CSV": 1
+  },
+  "records_archive": "data/manifests/nature_round_records.zip",
+  "records_member": "nature_round_records.json",
+  "records_sha256": "6ce5e48dfe761bdb351527390016890ff4abc9770b11063d640ff37c136af7b4",
+  "record_count": 83
+}

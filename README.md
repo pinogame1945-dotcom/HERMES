@@ -14,6 +14,7 @@
 - `catalog/candidate_round_audit.json` — DATA-Nの発見台帳、候補の形式・タイトルによる絞り込み、および到達できなかったカタログの試行記録。
 - `data/archives/municipal_batch/` — 現行自治体カタログの観光施設・文化財等の原本。全リソース単位の取得結果と出典は `data/manifests/municipal_batch_records.zip` を参照。
 - `data/archives/candidate_round/` — DATA-N等で発見した公式データカタログの文化財・観光施設等の原本、国際観光ホテル整備法の登録施設（2018年版日英CSV、現行の公式PDF）。取得結果・出典・利用条件は `data/manifests/candidate_round_records.zip` を参照。
+- `data/archives/nature_round/` — 環境省の第6回巨樹・巨木林調査の都道府県別GIS原本、林野庁の森林一覧と環境省の名水一覧（HTML原本・画像ファイルなし）、国土地理院の山岳標高CSV。調査年代・出典・地物数・取得結果は `data/manifests/nature_round_records.zip` を参照。古い自然資源調査の位置は現状・立入可否を保証しない。
 - `data/raw/jta/` — 観光庁集計表の公式Excel原本
 - `data/archives/regional/` — 地域別ZIPに梱包した公式原本（原本自体は変更なし）
 - `data/manifests/` — 原典URL、提供者、ライセンス、取得日時、原本SHA-256、取得結果。地域別ZIP内のパスは `archive_member` を参照。
@@ -36,6 +37,7 @@ python3 scripts/collect_candidate_round.py --out .
 python3 scripts/collect_east_mikawa.py --out .
 python3 scripts/collect_hotel_reference.py --out .
 python3 scripts/finalize_candidate_round.py --out .
+python3 scripts/collect_nature_round.py
 python3 scripts/collect_japansearch.py --out .
 python3 scripts/collect_regional.py --out .
 python3 scripts/collect_regional_supplement.py --out .
