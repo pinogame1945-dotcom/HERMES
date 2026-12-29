@@ -1,8 +1,8 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 2317,
-  "original_bytes": 199299573,
-  "csv_rows": 169878,
+  "original_files": 2399,
+  "original_bytes": 203828003,
+  "csv_rows": 176275,
   "regional_originals": 662,
   "regional_counts": {
     "01": 1,
@@ -310,7 +310,7 @@
   "municipal_batch_originals": 570,
   "municipal_batch_original_bytes": 25776833,
   "municipal_batch_csv_rows": 57291,
-  "candidate_round_original_files": 160,
-  "candidate_round_original_bytes": 18365149,
-  "candidate_round_csv_rows": 19514
+  "candidate_round_original_files": 242,
+  "candidate_round_original_bytes": 22893579,
+  "candidate_round_csv_rows": 25911
 }

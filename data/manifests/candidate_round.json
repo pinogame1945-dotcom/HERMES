@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-29T23:10:25.516758+00:00",
+  "retrieved_at": "2026-12-29T23:15:53.661062+00:00",
   "scope": "Direct original-source catalogues and official lodging registers; DATA-N is a locator only, not the original data source. Files can be historical, duplicate places are not normalized. Some portal searches capped. Only rows of CSV are counted; XLSX/PDF/GeoJSON not included in CSV record count.",
   "sources": {
     "east_mikawa": {
@@ -42,8 +42,16 @@
       "candidate_datasets": 2,
       "errors": []
     },
+    "miyagi": {
+      "candidate_datasets": 40,
+      "errors": []
+    },
     "odp": {
       "candidate_datasets": 17,
+      "errors": []
+    },
+    "okayama": {
+      "candidate_datasets": 28,
       "errors": []
     },
     "shimane": {
@@ -56,19 +64,20 @@
     }
   },
   "status_counts": {
-    "downloaded": 160,
-    "prior_exact_bytes": 13,
+    "downloaded": 242,
+    "prior_exact_bytes": 16,
     "link_review": 2,
-    "prior_resource": 3,
-    "failed": 5,
-    "license_review": 22
+    "prior_resource": 13,
+    "failed": 9,
+    "license_review": 23,
+    "scope_deferred": 9
   },
-  "original_files": 160,
-  "original_bytes": 18365149,
-  "csv_rows": 19514,
+  "original_files": 242,
+  "original_bytes": 22893579,
+  "csv_rows": 25911,
   "formats": {
-    "CSV": 125,
-    "XLSX": 29,
+    "CSV": 205,
+    "XLSX": 31,
     "JSON": 2,
     "KML": 2,
     "PDF": 2
@@ -84,12 +93,14 @@
     "lodging2018": 4,
     "lodging_current": 2,
     "machida": 2,
+    "miyagi": 36,
     "odp": 15,
+    "okayama": 46,
     "shimane": 14
   },
-  "publisher_labels": 66,
+  "publisher_labels": 97,
   "records_archive": "data/manifests/candidate_round_records.zip",
   "records_member": "candidate_round_records.json",
-  "records_sha256": "5a1d20ed378d8488c7a07d3bae2293c039ed185f85ebf40189b546486e87d80b",
-  "record_count": 205
+  "records_sha256": "3d3349cab164be3bee6326f6183124cdbc7b108ca4c7a704f0e23cab2c8479ce",
+  "record_count": 314
 }

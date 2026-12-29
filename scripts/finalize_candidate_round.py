@@ -1,13 +1,21 @@
 """Archive verified originals from completed source snapshots, preserve earlier archive counts.
 Use a public manifest with all decisions and an attribution/policy evidence archive.
 """
-import argparse,collections,hashlib,json,pathlib,zipfile
+import argparse,collections,hashlib,json,pathlib,re,zipfile
 from collect_bodik import now,json_write
 from finalize_municipal_batch import stable_write
 def sha(b):return hashlib.sha256(b).hexdigest()
 def main():
     p=argparse.ArgumentParser();p.add_argument("--out",default=".");a=p.parse_args();root=pathlib.Path(a.out)
     stage=root/"data/candidate_round_stage";md=root/"data/manifests";target=root/"data/archives/candidate_round";target.mkdir(parents=True,exist_ok=True)
+    # Refuse to replace a published snapshot with incomplete local state.
+    existing=md/"candidate_round_records.zip"
+    old_hashes=set()
+    if existing.exists():
+        with zipfile.ZipFile(existing) as z:old=json.loads(z.read("candidate_round_records.json"))["resources"]
+        old_hashes={r["sha256"] for r in old if r["status"]=="downloaded"}
+        stage_hashes={r["sha256"] for f in stage.glob("source-*.json") for r in json.loads(f.read_text())["resources"] if r["status"]=="downloaded"}
+        if not old_hashes<=stage_hashes:raise RuntimeError("Existing archived originals are absent from local staging; preserve current archive and use a new round.")
     pri=[]
     for name in ["bodik","regional","regional_supplement","kcloud","national","jta"]:
         path=md/(name+".json")
@@ -27,6 +35,9 @@ def main():
             if r["status"]!="downloaded":continue
             file=root/r.pop("raw_local");b=file.read_bytes()
             if sha(b)!=r["sha256"] or len(b)!=r["bytes"]:raise ValueError("digest mismatch")
+            if r["sha256"] not in old_hashes and re.search(r"修学旅行|学校数|目的別利用状況|施設利用状況|入館者数|来館者数|利用人数|観光客数|観光統計",r["dataset_title"]+" "+str(r.get("resource_name") or "")):
+                r["status"]="scope_deferred"
+                continue
             if r["sha256"] in seen:
                 r["status"]="prior_exact_bytes" if r["sha256"] in prior else "duplicate_exact_bytes"
                 continue

@@ -11,6 +11,7 @@
 - `data/raw/japansearch/cb1/` — ジャパンサーチの文化財コンテンツバンクCC0メタデータ（APIレスポンス原本、画像・動画なし）
 - `data/archives/kcloud/` — 総務省公共クラウドの観光情報（2016～2017年頃の旧カタログ、CC BY 2.1 JP）。現在の施設・営業情報としては未検証。
 - `catalog/municipal_cross_discovery.zip` — 横断検索で発見した2,937候補（利用条件は原典で再確認）
+- `catalog/candidate_round_audit.json` — DATA-Nの発見台帳、候補の形式・タイトルによる絞り込み、および到達できなかったカタログの試行記録。
 - `data/archives/municipal_batch/` — 現行自治体カタログの観光施設・文化財等の原本。全リソース単位の取得結果と出典は `data/manifests/municipal_batch_records.zip` を参照。
 - `data/archives/candidate_round/` — DATA-N等で発見した公式データカタログの文化財・観光施設等の原本、国際観光ホテル整備法の登録施設（2018年版日英CSV、現行の公式PDF）。取得結果・出典・利用条件は `data/manifests/candidate_round_records.zip` を参照。
 - `data/raw/jta/` — 観光庁集計表の公式Excel原本
@@ -32,6 +33,7 @@ python3 scripts/collect_municipal.py --out .
 python3 scripts/collect_shirasagi.py --out .
 python3 scripts/finalize_municipal_batch.py --out . --snapshots municipal,shirasagi
 python3 scripts/collect_candidate_round.py --out .
+python3 scripts/collect_east_mikawa.py --out .
 python3 scripts/collect_hotel_reference.py --out .
 python3 scripts/finalize_candidate_round.py --out .
 python3 scripts/collect_japansearch.py --out .
