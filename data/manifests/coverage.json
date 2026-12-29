@@ -1,8 +1,8 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 1194,
-  "original_bytes": 140946264,
-  "csv_rows": 71297,
+  "original_files": 1587,
+  "original_bytes": 155157591,
+  "csv_rows": 93073,
   "regional_originals": 662,
   "regional_counts": {
     "01": 1,
@@ -301,5 +301,10 @@
   },
   "japansearch_metadata_records": 3688,
   "japansearch_api_response_pages": 4,
-  "japansearch_api_original_bytes": 23437663
+  "japansearch_api_original_bytes": 23437663,
+  "kcloud_originals": 393,
+  "kcloud_original_bytes": 14211327,
+  "kcloud_csv_rows": 21776,
+  "kcloud_municipalities": 393,
+  "kcloud_prefectures": 47
 }
