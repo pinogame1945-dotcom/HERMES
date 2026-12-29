@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "retrieved_at": "2026-12-29T22:21:54.905428+00:00",
+  "scope": "Current catalog snapshots; source data may be historical. Exact duplicate bytes and obvious non-POI/statistical material deferred; embedded spreadsheet media held for separate rights evaluation.",
+  "source_discovery": {
+    "municipal": {
+      "complete": true,
+      "retrieved_at": "2026-12-29T22:20:22.449668+00:00",
+      "source_errors": {
+        "shizuoka": "HTTP Error 503: Service Unavailable",
+        "niigata": "HTTP Error 503: Service Unavailable"
+      },
+      "publishers": 153
+    }
+  },
+  "status_counts": {
+    "scope_deferred": 29,
+    "prior_resource": 510,
+    "downloaded": 467,
+    "license_review": 252,
+    "failed": 169,
+    "duplicate_exact_bytes": 7,
+    "link_review": 4
+  },
+  "original_files": 467,
+  "original_bytes": 19584160,
+  "csv_rows": 50463,
+  "formats": {
+    "JSON": 14,
+    "CSV": 262,
+    "XLSX": 127,
+    "GEOJSON": 35,
+    "KML": 29
+  },
+  "publishers": 152,
+  "records_archive": "data/manifests/municipal_batch_records.zip",
+  "records_member": "municipal_batch_records.json",
+  "records_sha256": "a55a8e5f438fa3fdc6ae6b85e0226aca9192e66760fd2120313af501f453d56c",
+  "record_count": 1438
+}
