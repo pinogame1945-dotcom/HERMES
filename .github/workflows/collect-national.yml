@@ -1,0 +1,28 @@
+name: Archive nationwide official tourism resources
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/collect-national.yml'
+permissions:
+  contents: write
+concurrency:
+  group: hermes-national-collection
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire and validate original files
+        run: python3 scripts/collect_national.py --out .
+      - name: Archive originals and manifest
+        run: |
+          git config user.name "hermes-archive[bot]"
+          git config user.email "hermes-archive[bot]@users.noreply.github.com"
+          git add data/raw/national data/manifests/national.json data/manifests/coverage.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive nationwide official tourism and transportation originals"
+            git push
+          fi
