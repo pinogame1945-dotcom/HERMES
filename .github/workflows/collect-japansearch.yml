@@ -1,0 +1,26 @@
+name: Archive Japan Search cultural metadata
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/collect-japansearch.yml'
+permissions:
+  contents: write
+concurrency:
+  group: hermes-japansearch
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/collect_japansearch.py --out .
+      - run: |
+          git config user.name "hermes-archive[bot]"
+          git config user.email "hermes-archive[bot]@users.noreply.github.com"
+          git add data/raw/japansearch data/manifests/japansearch.json data/manifests/coverage.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive complete Japan Search CB1 CC0 metadata snapshot"
+            git push
+          fi
