@@ -1,0 +1,117 @@
+{
+  "checked_at": "2026-12-29T23:10:16.400324+00:00",
+  "locator_sources": [
+    {
+      "url": "https://data-n.jp/data/culture/providers.json",
+      "provider_count": 296,
+      "purpose": "Discover primary catalog pages; not used as original content."
+    },
+    {
+      "url": "https://data-n.jp/guide/developers/",
+      "purpose": "Documented locator file."
+    },
+    {
+      "path": "catalog/municipal_cross_discovery.zip",
+      "indexed_candidate_count": 2937,
+      "point_data_format_and_title_filter_candidates": 1353
+    }
+  ],
+  "cross_catalog_filtered_host_counts": {
+    "catalog-data.city.kanazawa.ishikawa.jp": 17,
+    "catalog.city.utsunomiya.tochigi.jp": 3,
+    "catalog.data.metro.tokyo.lg.jp": 148,
+    "ckan.odp.jig.jp": 62,
+    "ckan.pf-sapporo.jp": 6,
+    "ckan.pref.shizuoka.jp": 80,
+    "ckan.sena-opendata.jp": 4,
+    "data.bodik.jp": 360,
+    "data.city.tendo.yamagata.jp": 1,
+    "data.city.yokohama.lg.jp": 1,
+    "data.data4citizen.jp": 17,
+    "dataset.city.shizuoka.jp": 2,
+    "gifu-opendata.pref.gifu.lg.jp": 180,
+    "od.city.otsu.lg.jp": 1,
+    "odp-pref-tottori.tori-info.co.jp": 9,
+    "opendata-api-kakogawa.jp": 2,
+    "opendata-east-mikawa.jp": 8,
+    "opendata-nasu.opendatastack.jp": 34,
+    "opendata.city.kazuno.akita.jp": 3,
+    "opendata.city.machida.tokyo.jp": 2,
+    "opendata.city.minato.tokyo.jp": 4,
+    "opendata.city.niigata.lg.jp": 17,
+    "opendata.city.nisshin.lg.jp": 4,
+    "opendata.city.sagamihara.kanagawa.jp": 1,
+    "opendata.city.tokushima.tokushima.jp": 1,
+    "opendata.pref.aomori.lg.jp": 9,
+    "opendata.pref.tokushima.lg.jp": 15,
+    "opendata.town.aichi-higashiura.lg.jp": 1,
+    "www.data.go.jp": 13,
+    "www.geospatial.jp": 309,
+    "yamaguchi-opendata.jp": 39
+  },
+  "probe_errors": [
+    {
+      "host": "www.geospatial.jp",
+      "status": "HTTP 503",
+      "tested_operation": "CKAN package_show/status_show",
+      "filtered_indexed_candidates": 309,
+      "interpretation": "Only this request failed; dataset availability not determined. Do not treat as absent or bypass access controls."
+    },
+    {
+      "host": "ckan.sena-opendata.jp",
+      "status": "HTTP 503",
+      "tested_operation": "CKAN status_show",
+      "filtered_indexed_candidates": 4,
+      "interpretation": "Only this request failed; dataset availability not determined. Do not treat as absent or bypass access controls."
+    },
+    {
+      "host": "opendata-api-kakogawa.jp",
+      "status": "HTTP 503",
+      "tested_operation": "CKAN status_show",
+      "filtered_indexed_candidates": 2,
+      "interpretation": "Only this request failed; dataset availability not determined. Do not treat as absent or bypass access controls."
+    },
+    {
+      "host": "opendata.city.nisshin.lg.jp",
+      "status": "HTTP 503",
+      "tested_operation": "CKAN status_show",
+      "filtered_indexed_candidates": 4,
+      "interpretation": "Only this request failed; dataset availability not determined. Do not treat as absent or bypass access controls."
+    },
+    {
+      "host": "opendata.city.kazuno.akita.jp",
+      "status": "HTTP 503",
+      "tested_operation": "CKAN status_show",
+      "filtered_indexed_candidates": 3,
+      "interpretation": "Only this request failed; dataset availability not determined. Do not treat as absent or bypass access controls."
+    },
+    {
+      "host": "data.city.tendo.yamagata.jp",
+      "status": "HTTP 503",
+      "tested_operation": "CKAN status_show",
+      "filtered_indexed_candidates": 1,
+      "interpretation": "Only this request failed; dataset availability not determined. Do not treat as absent or bypass access controls."
+    },
+    {
+      "host": "od.city.otsu.lg.jp",
+      "status": "HTTP 503",
+      "tested_operation": "CKAN status_show",
+      "filtered_indexed_candidates": 1,
+      "interpretation": "Only this request failed; dataset availability not determined. Do not treat as absent or bypass access controls."
+    },
+    {
+      "host": "opendata.city.niigata.lg.jp",
+      "status": "HTTP 503",
+      "tested_operation": "CKAN status_show",
+      "filtered_indexed_candidates": 17,
+      "interpretation": "Only this request failed; dataset availability not determined. Do not treat as absent or bypass access controls."
+    },
+    {
+      "host": "opendata.city.sagamihara.kanagawa.jp",
+      "status": "HTTP 403",
+      "tested_operation": "CKAN status_show",
+      "filtered_indexed_candidates": 1,
+      "interpretation": "Only this request failed; dataset availability not determined. Do not treat as absent or bypass access controls."
+    }
+  ]
+}

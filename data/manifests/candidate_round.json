@@ -1,13 +1,29 @@
 {
-  "retrieved_at": "2026-12-29T23:07:32.268346+00:00",
+  "retrieved_at": "2026-12-29T23:10:25.516758+00:00",
   "scope": "Direct original-source catalogues and official lodging registers; DATA-N is a locator only, not the original data source. Files can be historical, duplicate places are not normalized. Some portal searches capped. Only rows of CSV are counted; XLSX/PDF/GeoJSON not included in CSV record count.",
   "sources": {
+    "east_mikawa": {
+      "candidate_datasets": 7,
+      "errors": []
+    },
+    "hiroshima": {
+      "candidate_datasets": 36,
+      "errors": []
+    },
     "hoda": {
       "candidate_datasets": 4,
       "errors": []
     },
     "imizu": {
       "candidate_datasets": 6,
+      "errors": []
+    },
+    "ishikawa": {
+      "candidate_datasets": 51,
+      "errors": []
+    },
+    "iwate": {
+      "candidate_datasets": 7,
       "errors": []
     },
     "kagawa": {
@@ -40,23 +56,30 @@
     }
   },
   "status_counts": {
-    "downloaded": 55,
-    "prior_resource": 1,
-    "prior_exact_bytes": 3,
-    "license_review": 14
+    "downloaded": 160,
+    "prior_exact_bytes": 13,
+    "link_review": 2,
+    "prior_resource": 3,
+    "failed": 5,
+    "license_review": 22
   },
-  "original_files": 55,
-  "original_bytes": 5683608,
-  "csv_rows": 9138,
+  "original_files": 160,
+  "original_bytes": 18365149,
+  "csv_rows": 19514,
   "formats": {
-    "CSV": 38,
-    "XLSX": 13,
+    "CSV": 125,
+    "XLSX": 29,
+    "JSON": 2,
     "KML": 2,
     "PDF": 2
   },
   "source_counts": {
+    "east_mikawa": 7,
+    "hiroshima": 17,
     "hoda": 4,
     "imizu": 5,
+    "ishikawa": 76,
+    "iwate": 5,
     "kagawa": 9,
     "lodging2018": 4,
     "lodging_current": 2,
@@ -64,9 +87,9 @@
     "odp": 15,
     "shimane": 14
   },
-  "publisher_labels": 23,
+  "publisher_labels": 66,
   "records_archive": "data/manifests/candidate_round_records.zip",
   "records_member": "candidate_round_records.json",
-  "records_sha256": "a97431902ec17341cd0691e3e4c077f4e2907cb99c5ae5724d16bb35c44c2a1f",
-  "record_count": 73
+  "records_sha256": "5a1d20ed378d8488c7a07d3bae2293c039ed185f85ebf40189b546486e87d80b",
+  "record_count": 205
 }
