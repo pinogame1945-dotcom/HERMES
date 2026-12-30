@@ -1,0 +1,46 @@
+{
+  "retrieved_at": "2026-12-30T03:30:27.513116+00:00",
+  "scope": "産業観光補完：インフラ施設・明治期公共土木施設、かんがい施設、水土里の足跡、農村活性化事例、伝統工芸GIS。原本と利用条件を保持。",
+  "original_files": 194,
+  "original_bytes": 11996902,
+  "csv_rows": 0,
+  "formats": {
+    "HTML": 190,
+    "PDF": 1,
+    "ZIP": 3
+  },
+  "status_counts": {
+    "downloaded": 194,
+    "license_review": 69,
+    "scope_deferred": 368
+  },
+  "series_counts": {
+    "infra_tour_listing": 1,
+    "infra_facility_listing": 1,
+    "meiji_civil_works_index": 1,
+    "infra_facility_detail": 108,
+    "irrigation_heritage": 3,
+    "water_history_index": 1,
+    "water_history_detail": 64,
+    "rural_landscape_index": 1,
+    "rural_treasure": 10,
+    "prefectural_craft": 1,
+    "craft_gis": 3
+  },
+  "infra_tour_listings": 491,
+  "infra_tour_distinct_pref_title_subtitle": 482,
+  "infra_tour_prefecture_tags": 46,
+  "infra_facility_listings": 108,
+  "infra_facility_detail_files": 108,
+  "meiji_civil_works_listings": 292,
+  "irrigation_recognized_japan_facilities": 60,
+  "irrigation_facility_index_links": 60,
+  "water_history_index_links": 65,
+  "water_history_details": 64,
+  "rural_treasure_13th_national_rows": 30,
+  "okinawa_craft_gis_features": 116,
+  "records_archive": "data/manifests/industry_supplement_records.zip",
+  "records_member": "industry_supplement_records.json",
+  "records_sha256": "f19ff153172204af25a72acdd2841add83f89d8c98cc78a7ca22187290496ae7",
+  "record_count": 631
+}

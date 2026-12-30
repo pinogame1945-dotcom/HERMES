@@ -1,7 +1,7 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 3527,
-  "original_bytes": 359159019,
+  "original_files": 3721,
+  "original_bytes": 371155921,
   "csv_rows": 182820,
   "regional_originals": 662,
   "regional_counts": {
@@ -381,5 +381,20 @@
     "関東": 134
   },
   "industry_round_liquor_gi_designations": 36,
-  "industry_round_brewery_company_table_rows": 351
+  "industry_round_brewery_company_table_rows": 351,
+  "industry_supplement_original_files": 194,
+  "industry_supplement_original_bytes": 11996902,
+  "industry_supplement_csv_rows": 0,
+  "industry_supplement_infra_tour_listings": 491,
+  "industry_supplement_infra_tour_distinct_pref_title_subtitle": 482,
+  "industry_supplement_infra_tour_prefecture_tags": 46,
+  "industry_supplement_infra_facility_listings": 108,
+  "industry_supplement_infra_facility_detail_files": 108,
+  "industry_supplement_meiji_civil_works_listings": 292,
+  "industry_supplement_irrigation_recognized_japan_facilities": 60,
+  "industry_supplement_irrigation_facility_index_links": 60,
+  "industry_supplement_water_history_index_links": 65,
+  "industry_supplement_water_history_details": 64,
+  "industry_supplement_rural_treasure_13th_national_rows": 30,
+  "industry_supplement_okinawa_craft_gis_features": 116
 }

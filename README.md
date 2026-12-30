@@ -4,6 +4,8 @@
 
 ## 現在の段階: 原本収集
 
+累計（2026-12-30、`data/manifests/coverage.json`）：原本 3,721 ファイル、371,155,921 バイト、CSVデータ行 182,820 行。
+
 - `catalog/prefectures.json` — 47都道府県の一次調査台帳（全自治体を網羅したものではない）
 - `catalog/*_discovery.json` — 各公式カタログのデータセット・リソース・利用条件
 - `data/raw/bodik/` — BODIK公式CSV原本
@@ -21,6 +23,7 @@
 - `data/archives/marine_round/` — 環境省の水浴場水質調査（2022–2026年）、水産庁の全国漁港一覧（2026年、2,768港）、国土交通省の離島振興対策実施地域一覧（2026年）・指定地域GIS（2017年、旧約款の商用可）・みなと一覧、東京湾・伊勢湾の藻場・干潟GIS。原典・利用条件・除外理由は `data/manifests/marine_round_records.zip`。漁港登録・GIS地物は一般の立入や利用、現在の航路を保証しない。
 - `data/archives/marine_tourism/` — 国土交通省の旅客船・フェリー事業者・航路案内とみなとオアシスの公開索引、環境省の有明海・八代海GIS（同一SHAの配布物は重複保存しない）。出典は `data/manifests/marine_tourism_records.zip`。
 - `data/archives/industry_round/` — 農林水産省GI登録一覧と全183登録番号の詳細（消除3件を含む）、農泊地域別一覧（8地域ブロック、666掲載行。沖縄は未取得）、国税庁の酒類GI指定一覧・生産基準、地域別酒蔵マップのHTML索引・一部法人番号／施設一覧、三重県・栃木県等の工芸・農業体験CSV。画像・地図PDF・ボトルラベル等は取得対象外。全国の酒蔵・観光施設数ではない。原本単位の証跡は `data/manifests/industry_round_records.zip`、未取得候補は `catalog/industry_round_sources.json` を参照。
+- `data/archives/industry_supplement/`、`data/raw/regional/okinawa_crafts/` — 国交省のインフラツーリズム一覧（491掲載、都道府県タグ・タイトル・サブタイトルの組合せ482）と全国インフラ施設108掲載・全108詳細HTML、明治期公共土木施設292掲載、農水省の世界かんがい施設遺産60施設索引・水土里の足跡65リンク中64詳細、農村活性化事例、岡山県工芸品索引、沖縄県の工芸品GIS3原本・116地物（旧指定情報、主要生産地域の参考データ）。原本別証跡は `data/manifests/industry_supplement_records.zip`、権利確認待ち・取得不能・画像混在懸念の候補は `catalog/industry_supplement_sources.json` とマニフェストを参照。掲載件数・地物数は固有観光地数や現在の見学可能数ではない。
 - `data/raw/jta/` — 観光庁集計表の公式Excel原本
 - `data/archives/regional/` — 地域別ZIPに梱包した公式原本（原本自体は変更なし）
 - `data/manifests/` — 原典URL、提供者、ライセンス、取得日時、原本SHA-256、取得結果。地域別ZIP内のパスは `archive_member` を参照。
@@ -52,6 +55,7 @@ python3 scripts/collect_marine_round.py
 python3 scripts/review_marine_round.py
 python3 scripts/collect_marine_tourism.py
 python3 scripts/collect_industry_round.py
+python3 scripts/collect_industry_supplement.py
 python3 scripts/append_dam_xlsx.py
 python3 scripts/append_ksj_lake.py
 python3 scripts/collect_japansearch.py --out .
