@@ -1,0 +1,500 @@
+{
+  "artifacts": [
+    {
+      "bytes": 3553,
+      "member": "records.jsonl",
+      "path": "botanical_specimens-records-001.zip",
+      "records": 57,
+      "sha256": "73ac53bfbdaf8fb0dc39fe68787696988154d6e3d1593687360405ede855dae7"
+    },
+    {
+      "bytes": 1971,
+      "member": "records.jsonl",
+      "path": "craft_experience_supplement-records-001.zip",
+      "records": 20,
+      "sha256": "f082f486e1e05ad5845ad4007c3060b8bcde06ef2bf37d4ef48149614e8a9b7c"
+    },
+    {
+      "bytes": 3336,
+      "member": "records.jsonl",
+      "path": "craft_workshops-records-001.zip",
+      "records": 48,
+      "sha256": "3ed47b8da56ef3d00c31019090efeb395098b1ccb4d164b799fbf205a47a5f3c"
+    },
+    {
+      "bytes": 120924,
+      "member": "records.jsonl",
+      "path": "dam_card_distribution-records-001.zip",
+      "records": 866,
+      "sha256": "0a3eb1e08ead4060410f3d1bbe31754609cdb5c29570e4758106ded5ea6926ba"
+    },
+    {
+      "bytes": 2887,
+      "member": "records.jsonl",
+      "path": "farm_experience_supplement-records-001.zip",
+      "records": 32,
+      "sha256": "97951a2f958e206ab8c12d37445ec245d89aea214d1f279f0d9070bd5c965f03"
+    },
+    {
+      "bytes": 2202,
+      "member": "records.jsonl",
+      "path": "historic_document_places-records-001.zip",
+      "records": 32,
+      "sha256": "65f86e451af34984f6a03521e5f7ae20cccd839639d1a7329d23743ac55f44b4"
+    },
+    {
+      "bytes": 164956,
+      "member": "records.jsonl",
+      "path": "historic_hotel_registry_en-records-001.zip",
+      "records": 2394,
+      "sha256": "ce9815b3ef7853f12345dfd0e2187de7d4e676f773f7edb4d39cc2e57c3bd488"
+    },
+    {
+      "bytes": 75890,
+      "member": "records.jsonl",
+      "path": "historic_hotel_registry_ja-records-001.zip",
+      "records": 944,
+      "sha256": "18866423049941f13fcc2c6df62e9d487d99e3fde1ffbe7f437cbf992ecdaba4"
+    },
+    {
+      "bytes": 331759,
+      "member": "records.jsonl",
+      "path": "historic_road_segments-records-001.zip",
+      "records": 545,
+      "sha256": "6a33ee065ffbbb5044e634ad8584c7e54a54ae95936de862a647f0604959f2e5"
+    },
+    {
+      "bytes": 1221,
+      "member": "records.jsonl",
+      "path": "hot_spring_sources-records-001.zip",
+      "records": 16,
+      "sha256": "f295252cf13ebe1dbcefdd05a404323fbe30ced600d75a08643a493273b0c4e4"
+    },
+    {
+      "bytes": 3553,
+      "member": "records.jsonl",
+      "path": "kumamoto_tour_courses-records-001.zip",
+      "records": 79,
+      "sha256": "a27da86e57a1f29ebe42f6f10cc9ab2c798c55865695bbb193beacc8926d96cc"
+    },
+    {
+      "bytes": 12773,
+      "member": "records.jsonl",
+      "path": "lighthouse_card_locations-records-001.zip",
+      "records": 161,
+      "sha256": "8fc6aa88a6209fd41fae90b10c1a1360dafcb4069619ab203ebdabffb24bb0d7"
+    },
+    {
+      "bytes": 5809,
+      "member": "records.jsonl",
+      "path": "lighthouse_designations-records-001.zip",
+      "records": 103,
+      "sha256": "3035d96fa51c2f3bec253b45d2f0bb29382c7a443a768f6ff4f0339d0d45fedc"
+    },
+    {
+      "bytes": 112193,
+      "member": "records.jsonl",
+      "path": "local_food_supplement-records-001.zip",
+      "records": 1460,
+      "sha256": "df4ecabf94dc160d01a86b1ce65e48aa3cd818e853d30e70b72d0cf6ad7bccf8"
+    },
+    {
+      "bytes": 73404,
+      "member": "records.jsonl",
+      "path": "mountain_summits-records-001.zip",
+      "records": 1059,
+      "sha256": "5e0510d7089db5c5f3c82ca8aa1d931bb381cd2678034cae3a9093344cd2a807"
+    },
+    {
+      "bytes": 5670,
+      "member": "records.jsonl",
+      "path": "municipal_event_supplement-records-001.zip",
+      "records": 69,
+      "sha256": "c73641287429eeb0fdd9cd447d48fac98039845985f7d35b182f51b23c127056"
+    },
+    {
+      "bytes": 109739,
+      "member": "records.jsonl",
+      "path": "municipal_heritage_supplement-records-001.zip",
+      "records": 1827,
+      "sha256": "df6e3afe8174f217ebd768bfc018bdb16746a6b1c0a86dbcdccc2e90bc8fd911"
+    },
+    {
+      "bytes": 2449,
+      "member": "records.jsonl",
+      "path": "municipal_museum_supplement-records-001.zip",
+      "records": 30,
+      "sha256": "24db09acc3d43ebaef3ffaaf55227e5f817f8c6d87edf306474391de6a155a27"
+    },
+    {
+      "bytes": 269593,
+      "member": "records.jsonl",
+      "path": "municipal_park_supplement-records-001.zip",
+      "records": 5000,
+      "sha256": "3e3cf97007cb1af6f722aa66b7f9a97a3017afd19618f811378045f5e91505f2"
+    },
+    {
+      "bytes": 244736,
+      "member": "records.jsonl",
+      "path": "municipal_park_supplement-records-002.zip",
+      "records": 4678,
+      "sha256": "d27fa72fc32d1ae09a681d3a7adb036dcd2d3d1f3f91ebfb93172d0dfbbc472b"
+    },
+    {
+      "bytes": 81570,
+      "member": "records.jsonl",
+      "path": "municipal_tourism_supplement-records-001.zip",
+      "records": 1007,
+      "sha256": "642cdc8779a69720cff49a2e77c94b6254975efa4f228273a1b3c4e356fedb80"
+    },
+    {
+      "bytes": 3519,
+      "member": "records.jsonl",
+      "path": "ramsar_wetlands-records-001.zip",
+      "records": 54,
+      "sha256": "c1c94c16ce86777b5fae0307b682cb94952150701c577743b9fb421907da6e9b"
+    },
+    {
+      "bytes": 4862,
+      "member": "records.jsonl",
+      "path": "roadside_stations_supplement-records-001.zip",
+      "records": 53,
+      "sha256": "15e7be52a0b6fe1f56f8ae78327e4ab27e491793616a7eb2b03b6e963d7a059f"
+    },
+    {
+      "bytes": 4980,
+      "member": "records.jsonl",
+      "path": "selected_bathing_beaches-records-001.zip",
+      "records": 100,
+      "sha256": "08a9c3a55ab1d1058e6b6888a17cdecbce8e4a9a272afeb6be9cad60e4ff91a7"
+    },
+    {
+      "bytes": 5886,
+      "member": "records.jsonl",
+      "path": "selected_irrigation_ponds-records-001.zip",
+      "records": 100,
+      "sha256": "8ab21db56a0e90872dab4df2493342b1ffa2402818661151345a88d021af4010"
+    },
+    {
+      "bytes": 13335,
+      "member": "records.jsonl",
+      "path": "terraced_rice_field_heritage-records-001.zip",
+      "records": 246,
+      "sha256": "b36313eccb7b314f8acf54da91b4c7d696a68774c58b67f9c2e66eaebcf2850f"
+    },
+    {
+      "bytes": 3167,
+      "member": "records.jsonl",
+      "path": "traditional_craft_products-records-001.zip",
+      "records": 69,
+      "sha256": "961717a0dcff18ab4c98b5460902d83f17d75bf70713a98b4f74b07f8d01f708"
+    },
+    {
+      "bytes": 2707,
+      "member": "records.jsonl",
+      "path": "world_heritage_properties-records-001.zip",
+      "records": 27,
+      "sha256": "1f99822367fa271d95dcbe0e582b90efb029c28aaadea332f47aa8469e8ac617"
+    },
+    {
+      "bytes": 82442,
+      "member": "audit.jsonl",
+      "path": "residual-audit.zip",
+      "records": 780,
+      "sha256": "389b632f08801b6c11817e22240b83b331908efa21884c619c6c6bb9890cdfcc"
+    },
+    {
+      "bytes": 114745,
+      "member": "sources.jsonl",
+      "path": "source-register.zip",
+      "records": 780,
+      "sha256": "b79515f47ffc35687765fde6ce2d07db8c9ff6d81cbb070e2d2979f2cd876003"
+    }
+  ],
+  "automatic_cross_source_merges": 0,
+  "base_layers": [
+    "v1",
+    "v2",
+    "v3",
+    "v4"
+  ],
+  "base_records": 728004,
+  "combined_records": 749080,
+  "datasets": {
+    "botanical_specimens": {
+      "named_records": 57,
+      "records": 57,
+      "with_address": 0,
+      "with_coordinates": 54,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 57
+    },
+    "craft_experience_supplement": {
+      "named_records": 20,
+      "records": 20,
+      "with_address": 20,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 20
+    },
+    "craft_workshops": {
+      "named_records": 48,
+      "records": 48,
+      "with_address": 0,
+      "with_coordinates": 46,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 48
+    },
+    "dam_card_distribution": {
+      "named_records": 866,
+      "records": 866,
+      "with_address": 865,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 866
+    },
+    "farm_experience_supplement": {
+      "named_records": 32,
+      "records": 32,
+      "with_address": 32,
+      "with_coordinates": 32,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 31
+    },
+    "historic_document_places": {
+      "named_records": 32,
+      "records": 32,
+      "with_address": 0,
+      "with_coordinates": 31,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 32
+    },
+    "historic_hotel_registry_en": {
+      "named_records": 2394,
+      "records": 2394,
+      "with_address": 2394,
+      "with_coordinates": 2353,
+      "with_english_name": 2394,
+      "with_geometry": 0,
+      "with_prefecture": 2374
+    },
+    "historic_hotel_registry_ja": {
+      "named_records": 944,
+      "records": 944,
+      "with_address": 944,
+      "with_coordinates": 944,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 940
+    },
+    "historic_road_segments": {
+      "named_records": 545,
+      "records": 545,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 545,
+      "with_prefecture": 545
+    },
+    "hot_spring_sources": {
+      "named_records": 16,
+      "records": 16,
+      "with_address": 16,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 16
+    },
+    "kumamoto_tour_courses": {
+      "named_records": 79,
+      "records": 79,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 79
+    },
+    "lighthouse_card_locations": {
+      "named_records": 161,
+      "records": 161,
+      "with_address": 161,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 161
+    },
+    "lighthouse_designations": {
+      "named_records": 103,
+      "records": 103,
+      "with_address": 103,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 103
+    },
+    "local_food_supplement": {
+      "named_records": 1460,
+      "records": 1460,
+      "with_address": 1460,
+      "with_coordinates": 1228,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 1460
+    },
+    "mountain_summits": {
+      "named_records": 1059,
+      "records": 1059,
+      "with_address": 0,
+      "with_coordinates": 1059,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 1059
+    },
+    "municipal_event_supplement": {
+      "named_records": 69,
+      "records": 69,
+      "with_address": 68,
+      "with_coordinates": 26,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 69
+    },
+    "municipal_heritage_supplement": {
+      "named_records": 1827,
+      "records": 1827,
+      "with_address": 1658,
+      "with_coordinates": 334,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 1827
+    },
+    "municipal_museum_supplement": {
+      "named_records": 30,
+      "records": 30,
+      "with_address": 9,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 30
+    },
+    "municipal_park_supplement": {
+      "named_records": 9678,
+      "records": 9678,
+      "with_address": 9675,
+      "with_coordinates": 280,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 9678
+    },
+    "municipal_tourism_supplement": {
+      "named_records": 1007,
+      "records": 1007,
+      "with_address": 1005,
+      "with_coordinates": 522,
+      "with_english_name": 1,
+      "with_geometry": 0,
+      "with_prefecture": 1007
+    },
+    "ramsar_wetlands": {
+      "named_records": 54,
+      "records": 54,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "roadside_stations_supplement": {
+      "named_records": 53,
+      "records": 53,
+      "with_address": 53,
+      "with_coordinates": 36,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 53
+    },
+    "selected_bathing_beaches": {
+      "named_records": 100,
+      "records": 100,
+      "with_address": 100,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 100
+    },
+    "selected_irrigation_ponds": {
+      "named_records": 100,
+      "records": 100,
+      "with_address": 100,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 100
+    },
+    "terraced_rice_field_heritage": {
+      "named_records": 246,
+      "records": 246,
+      "with_address": 246,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 246
+    },
+    "traditional_craft_products": {
+      "named_records": 69,
+      "records": 69,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 69
+    },
+    "world_heritage_properties": {
+      "named_records": 27,
+      "records": 27,
+      "with_address": 27,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 27
+    }
+  },
+  "new_records": 21076,
+  "raw_members_sha256_verified": 780,
+  "residual_audit_rows": 780,
+  "residual_status": {
+    "historical_edition_review": 4,
+    "manual_semantic_adapter_pending": 379,
+    "matching_parallel_listing": 2,
+    "reference_index_or_policy_review": 212,
+    "reference_schema_document": 2,
+    "statistics_or_non_tourism": 97,
+    "v5_records_normalized": 84
+  },
+  "schema_version": "5.0-incremental",
+  "source_register_records": 780,
+  "type_counts": {
+    "business_listing": 1422,
+    "designated_area": 273,
+    "designated_natural_area": 54,
+    "distribution_listing": 1027,
+    "event_listing": 69,
+    "experience_listing": 90,
+    "heritage_listing": 1827,
+    "historical_listing": 3370,
+    "land_parcel_listing": 398,
+    "natural_feature": 1132,
+    "organization_listing": 48,
+    "park_listing": 9280,
+    "place": 1393,
+    "regional_product": 69,
+    "route": 624
+  },
+  "used_source_keys": 86
+}

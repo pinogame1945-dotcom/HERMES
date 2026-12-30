@@ -1036,5 +1036,25 @@
     },
     "automatic_cross_source_merges": 0,
     "note": "Additive source listing, metadata, administrative plan, and relationship data. Relationship rows excluded from combined record count. Remaining semantic conversion and reference review listed. Raw counters unchanged."
+  },
+  "normalization_v5": {
+    "schema_version": "5.0-incremental",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/v5/summary.json",
+    "new_records": 21076,
+    "combined_records": 749080,
+    "datasets": 27,
+    "raw_members_sha256_verified": 780,
+    "residual_status": {
+      "historical_edition_review": 4,
+      "manual_semantic_adapter_pending": 379,
+      "matching_parallel_listing": 2,
+      "reference_index_or_policy_review": 212,
+      "reference_schema_document": 2,
+      "statistics_or_non_tourism": 97,
+      "v5_records_normalized": 84
+    },
+    "automatic_cross_source_merges": 0,
+    "note": "Additive source listing/geometry records, not unique destinations. Exact projected parallel listings retain both references. Remaining sources and historical editions not fully converted; raw counters unchanged."
   }
 }
