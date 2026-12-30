@@ -1,0 +1,46 @@
+{
+  "retrieved_at": "2026-12-30T02:25:05.380083+00:00",
+  "scope": "Official bathing-water surveys, fishing-port registry, island designation and tourist indexes, major ports, commercially redistributable 2017 island GIS, modern coastal survey summaries/GIS where verified. No photos or normalization. Not a navigation or public access guarantee.",
+  "original_files": 80,
+  "original_bytes": 41703988,
+  "csv_rows": 0,
+  "fishing_port_source_reported_total": 2768,
+  "fishing_port_unique_ids": 2768,
+  "fishing_port_duplicate_ids": [],
+  "fishing_prefectures": 40,
+  "beach_2026_source_reported_count": 731,
+  "island_2026_source_reported_count": 255,
+  "gis_features": 61510,
+  "gis_by_series": {
+    "island_gis": 264,
+    "tidal_gis": 61246
+  },
+  "formats": {
+    "PDF": 49,
+    "HTML": 2,
+    "SHAPE_ZIP": 27,
+    "XLSX": 2
+  },
+  "series_counts": {
+    "beach_survey": 5,
+    "beach_high_quality": 1,
+    "fishing_summary": 2,
+    "fishing_pref": 40,
+    "island_registry": 1,
+    "island_tourism": 1,
+    "major_ports": 1,
+    "island_gis": 25,
+    "tidal_area": 2,
+    "tidal_gis": 2
+  },
+  "status_counts": {
+    "downloaded": 80,
+    "license_review": 6,
+    "scope_deferred": 1
+  },
+  "fishing_port_complete": true,
+  "records_archive": "data/manifests/marine_round_records.zip",
+  "records_member": "marine_round_records.json",
+  "records_sha256": "a85cb1367aa1665c218e820e3eaa9d461772c73b3b9d59d6ae73849829d4a344",
+  "record_count": 87
+}

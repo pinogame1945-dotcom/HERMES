@@ -18,6 +18,8 @@
 - `data/archives/water_heritage/` — 国土数値情報の全国湖沼GIS（2005年版、原本は `data/raw/national/mlit/W09-05_GML.zip`）、重要湿地の都道府県別一覧・景観選定一覧、棚田・ため池・ダムカード一覧、日本遺産のストーリーおよび構成文化財の公式検索結果（段階取得）、文化庁の認定変更一覧。出典・利用条件・取得結果は `data/manifests/water_heritage_records.zip`。GIS地物や文化財レコードは一意な観光地数ではない。
 - `data/archives/heritage_catalog/` — 日本遺産の構成文化財検索結果の続き。全ページの到達・ID重複・件数を検証した結果は `data/manifests/heritage_catalog.json`、原本別証跡は `data/manifests/heritage_catalog_records.zip`。写真と詳細ページは対象外。
 - `data/archives/culture_supplement/` — 農林水産省の郷土料理の都道府県別索引と公式一覧、文化庁の食文化関連一覧（各取得状況は `data/manifests/culture_supplement_records.zip`）。博物館の全国CSVと、画像を含む歴史的風致維持向上計画の認定都市一覧PDFは確認待ち。
+- `data/archives/marine_round/` — 環境省の水浴場水質調査（2022–2026年）、水産庁の全国漁港一覧（2026年、2,768港）、国土交通省の離島振興対策実施地域一覧（2026年）・指定地域GIS（2017年、旧約款の商用可）・みなと一覧、東京湾・伊勢湾の藻場・干潟GIS。原典・利用条件・除外理由は `data/manifests/marine_round_records.zip`。漁港登録・GIS地物は一般の立入や利用、現在の航路を保証しない。
+- `data/archives/marine_tourism/` — 国土交通省の旅客船・フェリー事業者・航路案内とみなとオアシスの公開索引、環境省の有明海・八代海GIS（同一SHAの配布物は重複保存しない）。出典は `data/manifests/marine_tourism_records.zip`。
 - `data/raw/jta/` — 観光庁集計表の公式Excel原本
 - `data/archives/regional/` — 地域別ZIPに梱包した公式原本（原本自体は変更なし）
 - `data/manifests/` — 原典URL、提供者、ライセンス、取得日時、原本SHA-256、取得結果。地域別ZIP内のパスは `archive_member` を参照。
@@ -45,6 +47,9 @@ python3 scripts/collect_water_heritage.py
 python3 scripts/collect_heritage_catalog.py
 python3 scripts/collect_culture_supplement.py
 python3 scripts/collect_culture_supplement.py --apply-coverage
+python3 scripts/collect_marine_round.py
+python3 scripts/review_marine_round.py
+python3 scripts/collect_marine_tourism.py
 python3 scripts/append_dam_xlsx.py
 python3 scripts/append_ksj_lake.py
 python3 scripts/collect_japansearch.py --out .

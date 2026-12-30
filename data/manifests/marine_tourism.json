@@ -1,0 +1,18 @@
+{
+  "retrieved_at": "2026-12-30T02:25:33.414047+00:00",
+  "scope": "Government public trade/ferry route links, registered port tourism centers, and official Ariake/Yatsushiro marine survey GIS. No photos, route schedules or normalization.",
+  "original_files": 3,
+  "original_bytes": 7003771,
+  "csv_rows": 0,
+  "oasis_catalog_items": 160,
+  "ferry_operator_external_links": 196,
+  "gis_features": 71578,
+  "status_counts": {
+    "downloaded": 3,
+    "prior_exact_bytes": 1
+  },
+  "records_archive": "data/manifests/marine_tourism_records.zip",
+  "records_member": "marine_tourism_records.json",
+  "records_sha256": "fb95be9071d14c5777a467bd87c4b9f9cbc7c861c17afb29ebb386bca8b1d150",
+  "record_count": 4
+}

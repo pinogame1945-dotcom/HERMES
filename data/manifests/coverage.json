@@ -1,7 +1,7 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 3144,
-  "original_bytes": 300889072,
+  "original_files": 3227,
+  "original_bytes": 349596831,
   "csv_rows": 182712,
   "regional_originals": 662,
   "regional_counts": {
@@ -341,5 +341,25 @@
   "culture_supplement_original_bytes": 4402244,
   "culture_supplement_csv_rows": 0,
   "culture_supplement_cuisine_catalog_items": 1365,
-  "culture_supplement_cuisine_prefectures": 47
+  "culture_supplement_cuisine_prefectures": 47,
+  "marine_round_original_files": 80,
+  "marine_round_original_bytes": 41703988,
+  "marine_round_csv_rows": 0,
+  "marine_round_gis_features": 61510,
+  "marine_round_gis_by_series": {
+    "island_gis": 264,
+    "tidal_gis": 61246
+  },
+  "marine_round_fishing_port_unique_ids": 2768,
+  "marine_round_fishing_port_source_reported_total": 2768,
+  "marine_round_fishing_prefectures": 40,
+  "marine_round_beach_2026_source_reported_count": 731,
+  "marine_round_island_2026_source_reported_count": 255,
+  "marine_tourism_original_files": 3,
+  "marine_tourism_original_bytes": 7003771,
+  "marine_tourism_csv_rows": 0,
+  "marine_tourism_gis_features": 71578,
+  "marine_tourism_oasis_catalog_items": 160,
+  "marine_tourism_ferry_operator_external_links": 196,
+  "marine_round_fishing_port_complete": true
 }
