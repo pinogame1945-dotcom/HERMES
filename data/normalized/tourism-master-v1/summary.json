@@ -1,0 +1,307 @@
+{
+  "actual_publication_status": "not_published_to_website",
+  "additional_quality_group_holds": 0,
+  "artifacts": [
+    {
+      "bytes": 90131,
+      "member": "resources.jsonl",
+      "path": "visitor-experience-candidates-001.zip",
+      "records": 971,
+      "sha256": "b84308babc29783c6e473a7efd6e9e03b48d974dabcac8d361a8487d2bfb60aa"
+    },
+    {
+      "bytes": 221463,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-001.zip",
+      "records": 2000,
+      "sha256": "b8b44460724b1ba763b1f5e67133b64b4df2ffb621635ad5b100222fef78dff9"
+    },
+    {
+      "bytes": 186537,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-002.zip",
+      "records": 2000,
+      "sha256": "f0cc2f3aec6eed96751cffd1b18edcdd241334d41ea494c07611dc52c17ec132"
+    },
+    {
+      "bytes": 154744,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-003.zip",
+      "records": 2000,
+      "sha256": "416e8ccac9dd2a3db0ed264fbb52ea74a4f04922ef21b740c4650976623a942d"
+    },
+    {
+      "bytes": 132936,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-004.zip",
+      "records": 2000,
+      "sha256": "6660b16fecf7d7bd6bc70ed1cacf4bf0f2b1fa2bb698934bafd78c55e95cac08"
+    },
+    {
+      "bytes": 142882,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-005.zip",
+      "records": 2000,
+      "sha256": "437c761b9a27aa1cacb8f96e30df5f38cad23c11c15c5c78ddf3ba0961acd610"
+    },
+    {
+      "bytes": 170292,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-006.zip",
+      "records": 2000,
+      "sha256": "7363acd78b89850893d1ac3dea5cb7d7eeb9fdd0a0f1816efb37551f7f3acdd9"
+    },
+    {
+      "bytes": 141947,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-007.zip",
+      "records": 2000,
+      "sha256": "aa6a7d62b4c2c64dcf6e7cd7fb95471a5de26674334df82b274874db20a45448"
+    },
+    {
+      "bytes": 155534,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-008.zip",
+      "records": 2000,
+      "sha256": "a067bb73677a666e36aee1ddcdc400f50e45fd486e2ddef75ccbe6f495709e71"
+    },
+    {
+      "bytes": 160881,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-009.zip",
+      "records": 2000,
+      "sha256": "72b84306b385c24cf3c4dffec5572feb105dee6c67d1facda66406dc73e24038"
+    },
+    {
+      "bytes": 137935,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-010.zip",
+      "records": 2000,
+      "sha256": "8e5743df6428208ab2cea15682eb87e10981ebe7b138f70ec884fa791ec75f41"
+    },
+    {
+      "bytes": 133679,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-011.zip",
+      "records": 2000,
+      "sha256": "d957ae6e668c287be13ad38851dd06c8ff982b4d74d8921095427cdaf7e12ff1"
+    },
+    {
+      "bytes": 129151,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-012.zip",
+      "records": 2000,
+      "sha256": "01215c22b547e5196ad5d5a23c9b1c71e879afcc4e494d24fb3823bfc224543d"
+    },
+    {
+      "bytes": 128269,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-013.zip",
+      "records": 2000,
+      "sha256": "7532c29aa577208dcd5be012c3cc072bf39ff28ec9bb5b862b393970d06878b3"
+    },
+    {
+      "bytes": 110961,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-014.zip",
+      "records": 2000,
+      "sha256": "07a0811613dc148aa1b44e40728811b544f71c517c05407cfca4527d4c428ec4"
+    },
+    {
+      "bytes": 122051,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-015.zip",
+      "records": 2000,
+      "sha256": "c836dc5f1f85ce0eb1a81311191d6018db97fd84eec0fa97d0abb9a6bd5dc3b0"
+    },
+    {
+      "bytes": 152242,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-016.zip",
+      "records": 2000,
+      "sha256": "8626ada798562d7ae8098acad36071438e4624fa65ba5a96ed4016fa2d656b2a"
+    },
+    {
+      "bytes": 187266,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-017.zip",
+      "records": 2000,
+      "sha256": "b67c5fc3059d8b6d98cd0f3ef651a8e2ef1df5f4c9457f759d5182ba1b1b8365"
+    },
+    {
+      "bytes": 190816,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-018.zip",
+      "records": 2000,
+      "sha256": "ce784f5a33f6718d3ffde3030d934d88299eca13acd05b4ce8626a1b0abe2099"
+    },
+    {
+      "bytes": 190001,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-019.zip",
+      "records": 2000,
+      "sha256": "eb19807ded7e707ba56aa97bb99d309f91769bb77c6c63b0fce7c00e50503d49"
+    },
+    {
+      "bytes": 190499,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-020.zip",
+      "records": 2000,
+      "sha256": "4cbceb26ce5c8b1ff218607d8c1e7b62206eae4cb95d24be6d39d60f30f86466"
+    },
+    {
+      "bytes": 200141,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-021.zip",
+      "records": 2000,
+      "sha256": "2a2ccffa1db643cbaef3d2cc8838bdaf904cd2bc610f48396add1b20817afc0e"
+    },
+    {
+      "bytes": 135475,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-022.zip",
+      "records": 2000,
+      "sha256": "ca4eb18ee60dc41444f9a23c9bb048f3f089d6d4d6e3ceafd0ad6008454291f5"
+    },
+    {
+      "bytes": 129625,
+      "member": "resources.jsonl",
+      "path": "visitor-place-candidates-023.zip",
+      "records": 1615,
+      "sha256": "85f77de9f0d84ffad1d8de37d6346520067b217b9259ce8fc5928ab741a4b7f2"
+    },
+    {
+      "bytes": 33124,
+      "member": "withheld.jsonl",
+      "path": "withheld-candidates-001.zip",
+      "records": 3000,
+      "sha256": "f6dae955c3aa4bcf1575867b48272371dd1c2d87e3028fb7e4f57aa22908da6d"
+    },
+    {
+      "bytes": 47753,
+      "member": "withheld.jsonl",
+      "path": "withheld-candidates-002.zip",
+      "records": 3000,
+      "sha256": "abeced854d34309d4a89111e1e43815e664717e8fdac3c9ccfa74eb543407de2"
+    },
+    {
+      "bytes": 19600,
+      "member": "withheld.jsonl",
+      "path": "withheld-candidates-003.zip",
+      "records": 3000,
+      "sha256": "19aa92b838be3aaeb8eef1877626a8ad09fc2893110c946e399ff3efa66831cd"
+    },
+    {
+      "bytes": 18172,
+      "member": "withheld.jsonl",
+      "path": "withheld-candidates-004.zip",
+      "records": 3000,
+      "sha256": "102b1b27d897192e1a767480c9c81664a2dfaa41844f4f096bb0f3a3ff244862"
+    },
+    {
+      "bytes": 24646,
+      "member": "withheld.jsonl",
+      "path": "withheld-candidates-005.zip",
+      "records": 3000,
+      "sha256": "c09ac36cbd88e3229cfff0c9adb1603de00d5e76bbaa9f974746b93ebc174cc6"
+    },
+    {
+      "bytes": 15869,
+      "member": "withheld.jsonl",
+      "path": "withheld-candidates-006.zip",
+      "records": 2344,
+      "sha256": "d40f61cbdd06218dd64792f25661f84eef8f5a781ff8e0b057fa65c8a34251ac"
+    },
+    {
+      "bytes": 810,
+      "member": "quality.jsonl",
+      "path": "quality-review-001.zip",
+      "records": 34,
+      "sha256": "11807acde77d4bfb6d478ac0bdc0d1c620a2d7b387293e2517d15f5cfbe0c099"
+    },
+    {
+      "bytes": 77393,
+      "member": "sources.jsonl",
+      "path": "screened-source-register-001.zip",
+      "records": 476,
+      "sha256": "a81824a4d792224a2728af4e3477e97493d8a52726f579170b20c10a95651dfa"
+    },
+    {
+      "bytes": 16588,
+      "member": "partitions.jsonl",
+      "path": "source-partition-manifest-001.zip",
+      "records": 289,
+      "sha256": "ef923e203d2ff12ac4f28a11fc73ceadaf3d6d845d0ff5644547df83a2059848"
+    }
+  ],
+  "candidate_groups_before_screening": 63930,
+  "candidate_identity_status_counts": {
+    "single_source_observation": 20128,
+    "unresolved_candidate_relationship": 24474,
+    "verified_catalogue_correspondence": 756,
+    "verified_same_catalogue_entity": 1228
+  },
+  "candidate_places_prefectures_with_memberships": 47,
+  "candidate_point_status_counts": {
+    "no_source_point": 29954,
+    "single_explicit_point_with_unknown_crs_review": 55,
+    "unresolved_crs_point_values": 16577
+  },
+  "candidate_source_license_evidence_counts": {
+    "explicit_license_metadata": 39578,
+    "explicit_versioned_cc_by_url": 16755,
+    "license_or_special_conditions_review": 11901
+  },
+  "candidate_status_counts": {
+    "license_review": 6075,
+    "name_or_prefecture_missing": 11269,
+    "visitor_experience": 971,
+    "visitor_place": 45615
+  },
+  "existing_ids_modified": 0,
+  "existing_same_catalogue_entities": 16293,
+  "input_layers": {
+    "v1": 45283,
+    "v2": 429195,
+    "v3": 238832,
+    "v4": 14694,
+    "v5": 21076,
+    "v6": 6343,
+    "v7": 356
+  },
+  "input_normalized_records": 755779,
+  "known_quality_flagged_records": 34,
+  "missing_source_keys": 0,
+  "normalized_record_archives_sha256_verified": 289,
+  "quality_observation_holds": 34,
+  "schema_version": "tourism-master-v1",
+  "screened_candidate_source_keys": 476,
+  "source_keys_referenced": 14482,
+  "source_listing_groups_all_roles": 736050,
+  "source_record_roles": {
+    "administrative_or_other_reference": 5302,
+    "area_reference": 2225,
+    "business_reference": 4173,
+    "content_reference": 14932,
+    "event_reference": 14138,
+    "experience_reference": 127,
+    "heritage_reference": 92746,
+    "historical_reference": 28669,
+    "municipal_reference": 2096,
+    "nature_reference": 197681,
+    "quality_hold": 34,
+    "route_reference": 3015,
+    "supporting_amenity": 4391,
+    "transport_reference": 318016,
+    "visitor_experience": 1074,
+    "visitor_place": 67160
+  },
+  "source_register_archives_sha256_verified": 14,
+  "source_register_entries": 15293,
+  "staged_candidates": 46586,
+  "statistics_sha256": "959d16334abd03fdad2179d1f89b39dd6ac430c9417806749cb603db6b7f1bd8",
+  "unresolved_match_candidate_groups": 27708,
+  "verified_catalogue_correspondences_and_copies": 2001,
+  "verified_shared_listed_locations": 7,
+  "withheld_candidates": 17344
+}

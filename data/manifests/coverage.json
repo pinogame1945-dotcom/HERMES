@@ -1349,5 +1349,83 @@
     "cumulative_catalogue_copy_and_correspondence_relations": 2001,
     "cumulative_catalogue_copy_and_correspondence_linked_nodes": 4002,
     "note": "Reversible source catalogue correspondences separate from physical locations; distinct survey IDs kept separate; 2 shared listed locations added. One Okinawa CSV retrieval with hash mismatch excluded; raw originals unchanged."
+  },
+  "tourism_master_v1": {
+    "actual_publication_status": "not_published_to_website",
+    "additional_quality_group_holds": 0,
+    "candidate_groups_before_screening": 63930,
+    "candidate_identity_status_counts": {
+      "single_source_observation": 20128,
+      "unresolved_candidate_relationship": 24474,
+      "verified_catalogue_correspondence": 756,
+      "verified_same_catalogue_entity": 1228
+    },
+    "candidate_places_prefectures_with_memberships": 47,
+    "candidate_point_status_counts": {
+      "no_source_point": 29954,
+      "single_explicit_point_with_unknown_crs_review": 55,
+      "unresolved_crs_point_values": 16577
+    },
+    "candidate_source_license_evidence_counts": {
+      "explicit_license_metadata": 39578,
+      "explicit_versioned_cc_by_url": 16755,
+      "license_or_special_conditions_review": 11901
+    },
+    "candidate_status_counts": {
+      "license_review": 6075,
+      "name_or_prefecture_missing": 11269,
+      "visitor_experience": 971,
+      "visitor_place": 45615
+    },
+    "existing_ids_modified": 0,
+    "existing_same_catalogue_entities": 16293,
+    "input_layers": {
+      "v1": 45283,
+      "v2": 429195,
+      "v3": 238832,
+      "v4": 14694,
+      "v5": 21076,
+      "v6": 6343,
+      "v7": 356
+    },
+    "input_normalized_records": 755779,
+    "known_quality_flagged_records": 34,
+    "missing_source_keys": 0,
+    "normalized_record_archives_sha256_verified": 289,
+    "quality_observation_holds": 34,
+    "schema_version": "tourism-master-v1",
+    "screened_candidate_source_keys": 476,
+    "source_keys_referenced": 14482,
+    "source_listing_groups_all_roles": 736050,
+    "source_record_roles": {
+      "administrative_or_other_reference": 5302,
+      "area_reference": 2225,
+      "business_reference": 4173,
+      "content_reference": 14932,
+      "event_reference": 14138,
+      "experience_reference": 127,
+      "heritage_reference": 92746,
+      "historical_reference": 28669,
+      "municipal_reference": 2096,
+      "nature_reference": 197681,
+      "quality_hold": 34,
+      "route_reference": 3015,
+      "supporting_amenity": 4391,
+      "transport_reference": 318016,
+      "visitor_experience": 1074,
+      "visitor_place": 67160
+    },
+    "source_register_archives_sha256_verified": 14,
+    "source_register_entries": 15293,
+    "staged_candidates": 46586,
+    "statistics_sha256": "959d16334abd03fdad2179d1f89b39dd6ac430c9417806749cb603db6b7f1bd8",
+    "unresolved_match_candidate_groups": 27708,
+    "verified_catalogue_correspondences_and_copies": 2001,
+    "verified_shared_listed_locations": 7,
+    "withheld_candidates": 17344,
+    "snapshot": "2026-12-31",
+    "summary_path": "data/normalized/tourism-master-v1/summary.json",
+    "statistics_path": "data/normalized/tourism-master-v1/statistics.json",
+    "note": "Staged screening of source listings, not confirmed unique physical destinations or final commercial/publication clearance. Existing IDs and sources retained; unresolved CRS and candidate relationships remain explicitly flagged."
   }
 }
