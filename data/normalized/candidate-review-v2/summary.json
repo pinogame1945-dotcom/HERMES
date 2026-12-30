@@ -1,0 +1,153 @@
+{
+  "address_group_status": {
+    "already_closed_by_regional_copy": 328,
+    "new_correspondence_partial_other_nodes_open": 321,
+    "newly_correspondence_resolved_all_live_nodes": 787,
+    "unchanged_open": 3570
+  },
+  "address_groups_remaining_open": 3891,
+  "address_groups_reviewed": 5006,
+  "artifacts": [
+    {
+      "bytes": 159568,
+      "member": "correspondence.jsonl",
+      "path": "catalogue-correspondence-001.zip",
+      "records": 1548,
+      "sha256": "a0be2986c0d705ade7f6dcd35d2fae150065837b346341a0a23157c69239540a"
+    },
+    {
+      "bytes": 65123,
+      "member": "membership.jsonl",
+      "path": "catalogue-membership-001.zip",
+      "records": 3000,
+      "sha256": "c819971ed15acad869bd0f333c41770869f996fa7f1c0ceaf11117c8895f8c0f"
+    },
+    {
+      "bytes": 2027,
+      "member": "membership.jsonl",
+      "path": "catalogue-membership-002.zip",
+      "records": 96,
+      "sha256": "d3968c73c9d41afd1a7ccd295e68662dba85bd2875e8c9b3c3ed70757363c808"
+    },
+    {
+      "bytes": 63433,
+      "member": "address_review.jsonl",
+      "path": "address-review-001.zip",
+      "records": 3000,
+      "sha256": "9391cb7df8f3532800609852b856a32907da55da45d2f49e2f389c64f5bb4966"
+    },
+    {
+      "bytes": 42292,
+      "member": "address_review.jsonl",
+      "path": "address-review-002.zip",
+      "records": 2006,
+      "sha256": "c2b5b6ee7d9b8b69f4743137a486de5b24024c1721bcc67424fd1955773b2215"
+    },
+    {
+      "bytes": 69296,
+      "member": "point_review.jsonl",
+      "path": "explicit-point-review-001.zip",
+      "records": 450,
+      "sha256": "05bd3553c6632fdf3d9caab32c6b04a34f47245c9511f46dbabccb1739d4ca62"
+    },
+    {
+      "bytes": 1077,
+      "member": "locations.jsonl",
+      "path": "locations-001.zip",
+      "records": 2,
+      "sha256": "773a51c8939250ce20a5f54a393e481d462a0c5a4856efa78d4018ade4d47579"
+    },
+    {
+      "bytes": 329,
+      "member": "location_membership.jsonl",
+      "path": "location-membership-001.zip",
+      "records": 4,
+      "sha256": "36d906b60e58ed1fb7d080b32c4e2128457ccd5bd7bc310c169757ea230ecaf6"
+    },
+    {
+      "bytes": 6780,
+      "member": "sources.jsonl",
+      "path": "source-register-001.zip",
+      "records": 54,
+      "sha256": "44bd2a4cee3a042bbbf98e48a45cb76eb2a1b27719c4dbd1fd78b275c7dad0ae"
+    }
+  ],
+  "base_review": "address-review-v1",
+  "catalogue_raw_accepted_pairs_by_rule": {
+    "hachioji_park_exact_name_address_area": 786,
+    "shizuoka_full_sheet_exact_row_projection": 913,
+    "tottori_edition_same_designation_id_and_core": 424
+  },
+  "catalogue_tests": [
+    {
+      "count": 10,
+      "result": "different_or_missing_area",
+      "rule": "hachioji_park_exact_name_address_area"
+    },
+    {
+      "count": 786,
+      "result": "new_relation",
+      "rule": "hachioji_park_exact_name_address_area"
+    },
+    {
+      "count": 15,
+      "result": "only_csv_key",
+      "rule": "hachioji_park_exact_name_address_area"
+    },
+    {
+      "count": 575,
+      "result": "already_same_entity",
+      "rule": "shizuoka_full_sheet_exact_row_projection"
+    },
+    {
+      "count": 10,
+      "result": "different_raw_cell_projection",
+      "rule": "shizuoka_full_sheet_exact_row_projection"
+    },
+    {
+      "count": 338,
+      "result": "new_relation",
+      "rule": "shizuoka_full_sheet_exact_row_projection"
+    },
+    {
+      "count": 114,
+      "result": "core_fields_differ_or_missing",
+      "rule": "tottori_edition_same_designation_id_and_core"
+    },
+    {
+      "count": 424,
+      "result": "new_relation",
+      "rule": "tottori_edition_same_designation_id_and_core"
+    },
+    {
+      "count": 17,
+      "result": "only_new_id",
+      "rule": "tottori_edition_same_designation_id_and_core"
+    },
+    {
+      "count": 0,
+      "result": "only_old_id",
+      "rule": "tottori_edition_same_designation_id_and_core"
+    }
+  ],
+  "cumulative_shared_listed_locations": 7,
+  "existing_ids_modified": 0,
+  "explicit_point_group_status": {
+    "distinct_original_survey_ids_keep_observations_separate": 448,
+    "verified_ohtawara_shared_listed_location": 2
+  },
+  "explicit_point_groups_reviewed": 450,
+  "linked_catalogue_source_nodes": 3096,
+  "new_catalogue_correspondences": 1548,
+  "new_linked_listing_entities": 4,
+  "new_shared_listed_locations": 2,
+  "normalized_archives_sha256_verified": 41,
+  "normalized_records_scanned": 188194,
+  "physical_place_merges": 0,
+  "raw_source_files_sha256_verified": 54,
+  "raw_tree_original_files_sha256_verified": 46,
+  "schema_version": "candidate-review-v2",
+  "source_register_archives_sha256_verified": 10,
+  "tree_distinct_id_equal_point_pairs": 6023,
+  "tree_original_observations_verified": 1596
+}

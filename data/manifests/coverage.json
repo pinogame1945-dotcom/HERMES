@@ -1256,5 +1256,98 @@
     "summary_path": "data/normalized/address-review-v1/summary.json",
     "remaining_address_groups_with_open_nodes": 4678,
     "note": "Regional catalogue copy projection is separate from existing entity and physical-location masters. Full common-column CSV proof; 453 relations include rows outside exact-address queue. No inferred coordinates, no unique POI count."
+  },
+  "candidate_review_v2": {
+    "address_group_status": {
+      "already_closed_by_regional_copy": 328,
+      "new_correspondence_partial_other_nodes_open": 321,
+      "newly_correspondence_resolved_all_live_nodes": 787,
+      "unchanged_open": 3570
+    },
+    "address_groups_remaining_open": 3891,
+    "address_groups_reviewed": 5006,
+    "base_review": "address-review-v1",
+    "catalogue_raw_accepted_pairs_by_rule": {
+      "hachioji_park_exact_name_address_area": 786,
+      "shizuoka_full_sheet_exact_row_projection": 913,
+      "tottori_edition_same_designation_id_and_core": 424
+    },
+    "catalogue_tests": [
+      {
+        "count": 10,
+        "result": "different_or_missing_area",
+        "rule": "hachioji_park_exact_name_address_area"
+      },
+      {
+        "count": 786,
+        "result": "new_relation",
+        "rule": "hachioji_park_exact_name_address_area"
+      },
+      {
+        "count": 15,
+        "result": "only_csv_key",
+        "rule": "hachioji_park_exact_name_address_area"
+      },
+      {
+        "count": 575,
+        "result": "already_same_entity",
+        "rule": "shizuoka_full_sheet_exact_row_projection"
+      },
+      {
+        "count": 10,
+        "result": "different_raw_cell_projection",
+        "rule": "shizuoka_full_sheet_exact_row_projection"
+      },
+      {
+        "count": 338,
+        "result": "new_relation",
+        "rule": "shizuoka_full_sheet_exact_row_projection"
+      },
+      {
+        "count": 114,
+        "result": "core_fields_differ_or_missing",
+        "rule": "tottori_edition_same_designation_id_and_core"
+      },
+      {
+        "count": 424,
+        "result": "new_relation",
+        "rule": "tottori_edition_same_designation_id_and_core"
+      },
+      {
+        "count": 17,
+        "result": "only_new_id",
+        "rule": "tottori_edition_same_designation_id_and_core"
+      },
+      {
+        "count": 0,
+        "result": "only_old_id",
+        "rule": "tottori_edition_same_designation_id_and_core"
+      }
+    ],
+    "cumulative_shared_listed_locations": 7,
+    "existing_ids_modified": 0,
+    "explicit_point_group_status": {
+      "distinct_original_survey_ids_keep_observations_separate": 448,
+      "verified_ohtawara_shared_listed_location": 2
+    },
+    "explicit_point_groups_reviewed": 450,
+    "linked_catalogue_source_nodes": 3096,
+    "new_catalogue_correspondences": 1548,
+    "new_linked_listing_entities": 4,
+    "new_shared_listed_locations": 2,
+    "normalized_archives_sha256_verified": 41,
+    "normalized_records_scanned": 188194,
+    "physical_place_merges": 0,
+    "raw_source_files_sha256_verified": 54,
+    "raw_tree_original_files_sha256_verified": 46,
+    "schema_version": "candidate-review-v2",
+    "source_register_archives_sha256_verified": 10,
+    "tree_distinct_id_equal_point_pairs": 6023,
+    "tree_original_observations_verified": 1596,
+    "snapshot": "2026-12-31",
+    "summary_path": "data/normalized/candidate-review-v2/summary.json",
+    "cumulative_catalogue_copy_and_correspondence_relations": 2001,
+    "cumulative_catalogue_copy_and_correspondence_linked_nodes": 4002,
+    "note": "Reversible source catalogue correspondences separate from physical locations; distinct survey IDs kept separate; 2 shared listed locations added. One Okinawa CSV retrieval with hash mismatch excluded; raw originals unchanged."
   }
 }
