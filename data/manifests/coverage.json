@@ -1142,5 +1142,41 @@
     },
     "independent_catalog_merges": 0,
     "note": "Reversible source-listing entity master for same-publisher, same-catalog, same-file-stem parallel formats with fully matching normalized projections. Unmerged source observations remain; no unique physical destination total or public-access verification."
+  },
+  "entity_master_v2": {
+    "schema_version": "entity-master-v2-row-delta",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/entity-master-v2/summary.json",
+    "input_records": 755779,
+    "new_entities": 7720,
+    "extended_entities": 502,
+    "added_member_records": 16274,
+    "cumulative_entities": 15387,
+    "cumulative_member_records": 31685,
+    "additional_redundant_observations": 8554,
+    "cumulative_redundant_observations": 16298,
+    "raw_members_sha256_verified": 163,
+    "candidate_review_status": {
+      "resolved_same_catalog": 8301,
+      "review_mixed_record_types": 5347,
+      "review_name_prefecture_only": 18693,
+      "review_same_address": 5317,
+      "review_same_address_and_explicit_point": 5,
+      "review_same_explicit_point": 450
+    },
+    "independent_catalog_merges": 0,
+    "note": "Row-level same-catalog evidence; delta of new entities and extensions preserving all v1 IDs; not unique physical destinations."
+  },
+  "location_master_v1": {
+    "schema_version": "location-master-v1",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/location-master-v1/summary.json",
+    "cross_catalog_location_groups": 5,
+    "linked_listing_entities": 10,
+    "source_observations": 30,
+    "compound_resource_groups": 1,
+    "raw_geojson_sources_sha256_verified": 4,
+    "remaining_v2_strong_location_groups": 0,
+    "note": "Separate shared-location associations verified against original municipal features; listing entities remain unchanged; one compound resource label retained."
   }
 }

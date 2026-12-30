@@ -1,0 +1,45 @@
+{
+  "artifacts": [
+    {
+      "bytes": 2153,
+      "member": "locations.jsonl",
+      "path": "locations-001.zip",
+      "records": 5,
+      "sha256": "55c40b66eb8f592347022c957d651983a324a10887d504a342856853b477ed64"
+    },
+    {
+      "bytes": 451,
+      "member": "membership.jsonl",
+      "path": "location-membership-001.zip",
+      "records": 10,
+      "sha256": "9c801b67aeb98abed8354dc3bdbedefdadd26ad6e204b9050f71c54722dc652e"
+    },
+    {
+      "bytes": 465,
+      "member": "review.jsonl",
+      "path": "location-review-001.zip",
+      "records": 5,
+      "sha256": "af0668bad27e1a54fe4b48082cfe139f070a13ea302890f6b6b6c3f5a5ab9597"
+    },
+    {
+      "bytes": 1266,
+      "member": "sources.jsonl",
+      "path": "source-register-001.zip",
+      "records": 4,
+      "sha256": "3587c9c3a1d486a0c7f785d6639c122eb082bb43314d3923b68bd16915c91e26"
+    }
+  ],
+  "base_listing_layers": [
+    "data/normalized/entity-master-v1",
+    "data/normalized/entity-master-v2"
+  ],
+  "compound_resource_groups": 1,
+  "cross_catalog_location_groups": 5,
+  "linked_listing_entities": 10,
+  "listing_entities_deleted": 0,
+  "listing_entity_ids_modified": 0,
+  "raw_geojson_sources_sha256_verified": 4,
+  "remaining_v2_strong_location_groups": 0,
+  "schema_version": "location-master-v1",
+  "source_observations": 30
+}

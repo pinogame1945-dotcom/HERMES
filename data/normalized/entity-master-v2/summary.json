@@ -1,0 +1,341 @@
+{
+  "added_member_records": 16274,
+  "additional_redundant_observations": 8554,
+  "artifacts": [
+    {
+      "bytes": 157286,
+      "member": "entities.jsonl",
+      "path": "entity-delta-001.zip",
+      "records": 1000,
+      "sha256": "9a932ac16d0697be95d51b36ed2146de2b16aab9d98e34e750533835afdbf6af"
+    },
+    {
+      "bytes": 170505,
+      "member": "entities.jsonl",
+      "path": "entity-delta-002.zip",
+      "records": 1000,
+      "sha256": "1cfbd95091e0032c198e8640181eb0dfc372abf2fe5111f606c44129c9fabc75"
+    },
+    {
+      "bytes": 171484,
+      "member": "entities.jsonl",
+      "path": "entity-delta-003.zip",
+      "records": 1000,
+      "sha256": "de3f7d05a8a94c56e8fdbf92eb2af5fca8067127580e3dfedb6293440f47d3ae"
+    },
+    {
+      "bytes": 170415,
+      "member": "entities.jsonl",
+      "path": "entity-delta-004.zip",
+      "records": 1000,
+      "sha256": "0ab526b28ee922aa0b37c8fe0ba96e6e0dfcb4f9fdc25d0e9c0f9c9dc7842989"
+    },
+    {
+      "bytes": 173299,
+      "member": "entities.jsonl",
+      "path": "entity-delta-005.zip",
+      "records": 1000,
+      "sha256": "abb1a6dabc59139c9fe6165259bd20c829ed0f8e93e6477785efec94e19c6f9b"
+    },
+    {
+      "bytes": 170374,
+      "member": "entities.jsonl",
+      "path": "entity-delta-006.zip",
+      "records": 1000,
+      "sha256": "ba3dcbe246aece499bdc2f6d5c67d3817b178dd3becec16723be055ad89d939b"
+    },
+    {
+      "bytes": 170331,
+      "member": "entities.jsonl",
+      "path": "entity-delta-007.zip",
+      "records": 1000,
+      "sha256": "6802742a8164da8597db2e2a3e1c9cf34c7a1e4d8fd31efc9e07c10f64bbd178"
+    },
+    {
+      "bytes": 173846,
+      "member": "entities.jsonl",
+      "path": "entity-delta-008.zip",
+      "records": 1000,
+      "sha256": "98feaaac43a3a9b58bc358ea2376beb249873079706d0553a227d989714f29e1"
+    },
+    {
+      "bytes": 39667,
+      "member": "entities.jsonl",
+      "path": "entity-delta-009.zip",
+      "records": 222,
+      "sha256": "d19dcdeda08678b89b755a7ffb016fd17e8ef02f27fd0fa665bacfe548b096d5"
+    },
+    {
+      "bytes": 93209,
+      "member": "membership.jsonl",
+      "path": "membership-delta-001.zip",
+      "records": 5000,
+      "sha256": "4c2dfd5d86b68e9402b0c0a200245a019df912bd3af5ce7f232e13dd77abf4fe"
+    },
+    {
+      "bytes": 93267,
+      "member": "membership.jsonl",
+      "path": "membership-delta-002.zip",
+      "records": 5000,
+      "sha256": "252837436bb995af6daa65714022a7374a718f187436283b22eff6436f147eb1"
+    },
+    {
+      "bytes": 95694,
+      "member": "membership.jsonl",
+      "path": "membership-delta-003.zip",
+      "records": 5000,
+      "sha256": "6381dd25486fb4eccf068f8beee1863002699e65253109a388a7b9ef110d18d1"
+    },
+    {
+      "bytes": 24566,
+      "member": "membership.jsonl",
+      "path": "membership-delta-004.zip",
+      "records": 1274,
+      "sha256": "16f125c849e606566b0ac3a211e6b6841042a9d2d61f1b67d1e799ce6dce06cc"
+    },
+    {
+      "bytes": 134653,
+      "member": "evidence.jsonl",
+      "path": "row-evidence-001.zip",
+      "records": 3000,
+      "sha256": "b0d5f312e0992afe190c8e40d62fd81284eb558208b4d277f6073e9cb073714b"
+    },
+    {
+      "bytes": 156506,
+      "member": "evidence.jsonl",
+      "path": "row-evidence-002.zip",
+      "records": 3000,
+      "sha256": "5166dd025bda4f335db6e7903919e224b2874818e368e270b305d62e1dd0053e"
+    },
+    {
+      "bytes": 156858,
+      "member": "evidence.jsonl",
+      "path": "row-evidence-003.zip",
+      "records": 3000,
+      "sha256": "3bc5626bb48ce524b77fc22cbc65692b974b79fa3c48cf1f00683557f6b9a5e6"
+    },
+    {
+      "bytes": 25198,
+      "member": "evidence.jsonl",
+      "path": "row-evidence-004.zip",
+      "records": 444,
+      "sha256": "7c97df309bd3f802087d8f8f19da593d2aac7699339fe682c056d16e9b351ee9"
+    },
+    {
+      "bytes": 200740,
+      "member": "audit.jsonl",
+      "path": "resolution-audit-001.zip",
+      "records": 5000,
+      "sha256": "8382e268e036e2072150960f3bb4cf2e293239455f77710a6fa24b87c5b58feb"
+    },
+    {
+      "bytes": 117919,
+      "member": "audit.jsonl",
+      "path": "resolution-audit-002.zip",
+      "records": 3222,
+      "sha256": "e190e6d06a5249ddaf9841638bfdcdc2fe2d2a7df9008a4a8f3cdc0ca5bb8d9f"
+    },
+    {
+      "bytes": 106344,
+      "member": "review.jsonl",
+      "path": "candidate-review-001.zip",
+      "records": 5000,
+      "sha256": "3b474726834f9c9f3531daba487bd5d008a013c9af192abd692874c8213aa3ec"
+    },
+    {
+      "bytes": 81981,
+      "member": "review.jsonl",
+      "path": "candidate-review-002.zip",
+      "records": 5000,
+      "sha256": "486882bbe33c52966d0ecccde32c756764206ff0e0185cb89e69fb6fd46effcb"
+    },
+    {
+      "bytes": 102903,
+      "member": "review.jsonl",
+      "path": "candidate-review-003.zip",
+      "records": 5000,
+      "sha256": "87ee4510cd03572f22f66eb9a522e0cebab5ec3ec329b4d4ea1c0e579cc9791b"
+    },
+    {
+      "bytes": 162546,
+      "member": "review.jsonl",
+      "path": "candidate-review-004.zip",
+      "records": 5000,
+      "sha256": "490edc51ae8063a5596246cb3385cf2d15ff8dc73011193d341d86ecfc815762"
+    },
+    {
+      "bytes": 150658,
+      "member": "review.jsonl",
+      "path": "candidate-review-005.zip",
+      "records": 5000,
+      "sha256": "9c4362ed6105774b8b2b414ef9620be0b1ffb922396e385af8a6d5fb71925827"
+    },
+    {
+      "bytes": 126608,
+      "member": "review.jsonl",
+      "path": "candidate-review-006.zip",
+      "records": 5000,
+      "sha256": "f91777633d10ef97b73706bee04f8e84a133ea6b8a2161c241b2579869d0430f"
+    },
+    {
+      "bytes": 139168,
+      "member": "review.jsonl",
+      "path": "candidate-review-007.zip",
+      "records": 5000,
+      "sha256": "14b9d3f95a832d241f854485ffdc07ba3b1154ae088f0c6ed4722357297afade"
+    },
+    {
+      "bytes": 59695,
+      "member": "review.jsonl",
+      "path": "candidate-review-008.zip",
+      "records": 3113,
+      "sha256": "b849598b4032d87d563110d3814d13fdd5ed08d716e187ca9ec55f6a945a94da"
+    },
+    {
+      "bytes": 1347,
+      "member": "location_review.jsonl",
+      "path": "strong-location-review-001.zip",
+      "records": 5,
+      "sha256": "f2934c415c4056382584639a8b6b205af362adabbcfc76fec042a0f6cee448bf"
+    },
+    {
+      "bytes": 25771,
+      "member": "sources.jsonl",
+      "path": "source-register-001.zip",
+      "records": 163,
+      "sha256": "2817807fd3a982d614a04725bae3bcd2f25afacf32532627d983805c4821d81f"
+    }
+  ],
+  "base_entities": 7667,
+  "base_layer": "entity-master-v1",
+  "base_member_records": 15411,
+  "candidate_groups": 38113,
+  "candidate_records_loaded": 106254,
+  "candidate_review_status": {
+    "resolved_same_catalog": 8301,
+    "review_mixed_record_types": 5347,
+    "review_name_prefecture_only": 18693,
+    "review_same_address": 5317,
+    "review_same_address_and_explicit_point": 5,
+    "review_same_explicit_point": 450
+  },
+  "cumulative_entities": 15387,
+  "cumulative_member_records": 31685,
+  "cumulative_redundant_observations": 16298,
+  "extended_entities": 502,
+  "independent_catalog_merges": 0,
+  "input_record_artifacts_sha256_verified": 289,
+  "input_records": 755779,
+  "new_entities": 7720,
+  "raw_members_sha256_verified": 163,
+  "review_transitions": [
+    {
+      "from": "resolved_parallel_projection",
+      "groups": 4475,
+      "to": "resolved_same_catalog"
+    },
+    {
+      "from": "review_mixed_record_types",
+      "groups": 5252,
+      "to": "review_mixed_record_types"
+    },
+    {
+      "from": "review_name_prefecture_only",
+      "groups": 2640,
+      "to": "resolved_same_catalog"
+    },
+    {
+      "from": "review_name_prefecture_only",
+      "groups": 18355,
+      "to": "review_name_prefecture_only"
+    },
+    {
+      "from": "review_same_address",
+      "groups": 1030,
+      "to": "resolved_same_catalog"
+    },
+    {
+      "from": "review_same_address",
+      "groups": 89,
+      "to": "review_mixed_record_types"
+    },
+    {
+      "from": "review_same_address",
+      "groups": 302,
+      "to": "review_name_prefecture_only"
+    },
+    {
+      "from": "review_same_address",
+      "groups": 5317,
+      "to": "review_same_address"
+    },
+    {
+      "from": "review_same_address",
+      "groups": 1,
+      "to": "review_same_explicit_point"
+    },
+    {
+      "from": "review_same_address_and_explicit_point",
+      "groups": 137,
+      "to": "resolved_same_catalog"
+    },
+    {
+      "from": "review_same_address_and_explicit_point",
+      "groups": 5,
+      "to": "review_mixed_record_types"
+    },
+    {
+      "from": "review_same_address_and_explicit_point",
+      "groups": 36,
+      "to": "review_name_prefecture_only"
+    },
+    {
+      "from": "review_same_address_and_explicit_point",
+      "groups": 5,
+      "to": "review_same_address_and_explicit_point"
+    },
+    {
+      "from": "review_same_explicit_point",
+      "groups": 19,
+      "to": "resolved_same_catalog"
+    },
+    {
+      "from": "review_same_explicit_point",
+      "groups": 1,
+      "to": "review_mixed_record_types"
+    },
+    {
+      "from": "review_same_explicit_point",
+      "groups": 449,
+      "to": "review_same_explicit_point"
+    }
+  ],
+  "row_evidence_links": 9444,
+  "row_evidence_rules": {
+    "same_catalog_unique_original_id_address": 2787,
+    "same_stem_unique_address_numeric_point": 881,
+    "same_stem_unique_original_id": 5776
+  },
+  "row_pair_decisions": {
+    "ambiguous_row_identity": 9446,
+    "conflicting_explicit_category": 2399,
+    "conflicting_explicit_date": 2098,
+    "conflicting_original_id": 3893,
+    "conflicting_point_or_crs": 58,
+    "different_catalog": 12949,
+    "different_name_location_or_type": 7011,
+    "different_stem_or_format_requires_id_address": 1787,
+    "insufficient_same_stem_row_evidence": 127,
+    "not_municipal_adapter": 9715,
+    "passed_node_pair": 8942,
+    "same_or_multiple_source": 302997
+  },
+  "schema_version": "entity-master-v2-row-delta",
+  "source_register_artifacts_sha256_verified": 14,
+  "strong_location_review": {
+    "different_catalog": 5,
+    "groups_with_same_observation_pair_evidence": 5,
+    "node_pairs": 5
+  },
+  "used_source_keys": 163
+}
