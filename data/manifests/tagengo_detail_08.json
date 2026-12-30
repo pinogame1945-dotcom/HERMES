@@ -1,0 +1,299 @@
+{
+  "batch": "08",
+  "original_files": 997,
+  "original_bytes": 23313688,
+  "csv_rows": 0,
+  "archive_parts": 5,
+  "planned_urls": 1000,
+  "status_counts": {
+    "downloaded": 997,
+    "license_review": 3
+  },
+  "prior_saved_detail_urls": 6891,
+  "saved_detail_urls": 7888,
+  "index_unique_detail_urls": 9314,
+  "remaining_detail_urls": 1426,
+  "prefecture_counts": {
+    "北海道": {
+      "index_urls": 609,
+      "saved_urls": 22,
+      "remaining_urls": 587
+    },
+    "青森県": {
+      "index_urls": 221,
+      "saved_urls": 221,
+      "remaining_urls": 0
+    },
+    "岩手県": {
+      "index_urls": 268,
+      "saved_urls": 268,
+      "remaining_urls": 0
+    },
+    "宮城県": {
+      "index_urls": 144,
+      "saved_urls": 144,
+      "remaining_urls": 0
+    },
+    "秋田県": {
+      "index_urls": 304,
+      "saved_urls": 304,
+      "remaining_urls": 0
+    },
+    "山形県": {
+      "index_urls": 117,
+      "saved_urls": 117,
+      "remaining_urls": 0
+    },
+    "福島県": {
+      "index_urls": 156,
+      "saved_urls": 156,
+      "remaining_urls": 0
+    },
+    "茨城県": {
+      "index_urls": 0,
+      "saved_urls": 0,
+      "remaining_urls": 0
+    },
+    "栃木県": {
+      "index_urls": 212,
+      "saved_urls": 212,
+      "remaining_urls": 0
+    },
+    "群馬県": {
+      "index_urls": 129,
+      "saved_urls": 129,
+      "remaining_urls": 0
+    },
+    "埼玉県": {
+      "index_urls": 109,
+      "saved_urls": 109,
+      "remaining_urls": 0
+    },
+    "千葉県": {
+      "index_urls": 42,
+      "saved_urls": 42,
+      "remaining_urls": 0
+    },
+    "東京都": {
+      "index_urls": 245,
+      "saved_urls": 244,
+      "remaining_urls": 1
+    },
+    "神奈川県": {
+      "index_urls": 180,
+      "saved_urls": 180,
+      "remaining_urls": 0
+    },
+    "新潟県": {
+      "index_urls": 243,
+      "saved_urls": 243,
+      "remaining_urls": 0
+    },
+    "富山県": {
+      "index_urls": 57,
+      "saved_urls": 57,
+      "remaining_urls": 0
+    },
+    "石川県": {
+      "index_urls": 183,
+      "saved_urls": 183,
+      "remaining_urls": 0
+    },
+    "福井県": {
+      "index_urls": 100,
+      "saved_urls": 100,
+      "remaining_urls": 0
+    },
+    "山梨県": {
+      "index_urls": 172,
+      "saved_urls": 172,
+      "remaining_urls": 0
+    },
+    "長野県": {
+      "index_urls": 402,
+      "saved_urls": 400,
+      "remaining_urls": 2
+    },
+    "岐阜県": {
+      "index_urls": 385,
+      "saved_urls": 385,
+      "remaining_urls": 0
+    },
+    "静岡県": {
+      "index_urls": 66,
+      "saved_urls": 66,
+      "remaining_urls": 0
+    },
+    "愛知県": {
+      "index_urls": 173,
+      "saved_urls": 173,
+      "remaining_urls": 0
+    },
+    "三重県": {
+      "index_urls": 216,
+      "saved_urls": 216,
+      "remaining_urls": 0
+    },
+    "滋賀県": {
+      "index_urls": 229,
+      "saved_urls": 229,
+      "remaining_urls": 0
+    },
+    "京都府": {
+      "index_urls": 739,
+      "saved_urls": 2,
+      "remaining_urls": 737
+    },
+    "大阪府": {
+      "index_urls": 113,
+      "saved_urls": 113,
+      "remaining_urls": 0
+    },
+    "兵庫県": {
+      "index_urls": 256,
+      "saved_urls": 256,
+      "remaining_urls": 0
+    },
+    "奈良県": {
+      "index_urls": 321,
+      "saved_urls": 321,
+      "remaining_urls": 0
+    },
+    "和歌山県": {
+      "index_urls": 176,
+      "saved_urls": 176,
+      "remaining_urls": 0
+    },
+    "鳥取県": {
+      "index_urls": 264,
+      "saved_urls": 264,
+      "remaining_urls": 0
+    },
+    "島根県": {
+      "index_urls": 424,
+      "saved_urls": 424,
+      "remaining_urls": 0
+    },
+    "岡山県": {
+      "index_urls": 172,
+      "saved_urls": 172,
+      "remaining_urls": 0
+    },
+    "広島県": {
+      "index_urls": 273,
+      "saved_urls": 273,
+      "remaining_urls": 0
+    },
+    "山口県": {
+      "index_urls": 164,
+      "saved_urls": 164,
+      "remaining_urls": 0
+    },
+    "徳島県": {
+      "index_urls": 120,
+      "saved_urls": 120,
+      "remaining_urls": 0
+    },
+    "香川県": {
+      "index_urls": 193,
+      "saved_urls": 193,
+      "remaining_urls": 0
+    },
+    "愛媛県": {
+      "index_urls": 13,
+      "saved_urls": 13,
+      "remaining_urls": 0
+    },
+    "高知県": {
+      "index_urls": 77,
+      "saved_urls": 77,
+      "remaining_urls": 0
+    },
+    "福岡県": {
+      "index_urls": 252,
+      "saved_urls": 252,
+      "remaining_urls": 0
+    },
+    "佐賀県": {
+      "index_urls": 86,
+      "saved_urls": 86,
+      "remaining_urls": 0
+    },
+    "長崎県": {
+      "index_urls": 464,
+      "saved_urls": 365,
+      "remaining_urls": 99
+    },
+    "熊本県": {
+      "index_urls": 341,
+      "saved_urls": 341,
+      "remaining_urls": 0
+    },
+    "大分県": {
+      "index_urls": 277,
+      "saved_urls": 277,
+      "remaining_urls": 0
+    },
+    "宮崎県": {
+      "index_urls": 249,
+      "saved_urls": 249,
+      "remaining_urls": 0
+    },
+    "鹿児島県": {
+      "index_urls": 404,
+      "saved_urls": 404,
+      "remaining_urls": 0
+    },
+    "沖縄県": {
+      "index_urls": 252,
+      "saved_urls": 252,
+      "remaining_urls": 0
+    }
+  },
+  "completed_nonempty_prefectures": [
+    "三重県",
+    "佐賀県",
+    "兵庫県",
+    "千葉県",
+    "和歌山県",
+    "埼玉県",
+    "大分県",
+    "大阪府",
+    "奈良県",
+    "宮城県",
+    "宮崎県",
+    "富山県",
+    "山口県",
+    "山形県",
+    "山梨県",
+    "岐阜県",
+    "岡山県",
+    "岩手県",
+    "島根県",
+    "広島県",
+    "徳島県",
+    "愛媛県",
+    "愛知県",
+    "新潟県",
+    "栃木県",
+    "沖縄県",
+    "滋賀県",
+    "熊本県",
+    "石川県",
+    "神奈川県",
+    "福井県",
+    "福岡県",
+    "福島県",
+    "秋田県",
+    "群馬県",
+    "青森県",
+    "静岡県",
+    "香川県",
+    "高知県",
+    "鳥取県",
+    "鹿児島県"
+  ],
+  "zero_result_prefectures": [
+    "茨城県"
+  ]
+}

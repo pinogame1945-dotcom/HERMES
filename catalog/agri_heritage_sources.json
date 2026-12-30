@@ -1,0 +1,1598 @@
+{
+  "scope": "農林水産省 世界農業遺産・日本農業遺産",
+  "index_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html",
+  "index_sha256": "24ecef2af4a6af2b9fd7c1f155394087a945236464515b695d3e1a7a6509987c",
+  "index_retrieved_at": "2026-12-30T07:54:38.205867+00:00",
+  "policy": {
+    "url": "https://www.maff.go.jp/j/use/link.html",
+    "sha256": "dca9f7795e8c4bb84bfe6361eeb82a233b8e2dbc44e4d40eccb92724acfc25c5",
+    "bytes": 44792,
+    "retrieved_at": "2026-12-30T07:57:22.335092+00:00",
+    "archive_member": "evidence/policy.html"
+  },
+  "resources": [
+    {
+      "series": "index",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html",
+      "cache_key": "index.html"
+    },
+    {
+      "series": "top",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "cache_key": "top.html"
+    },
+    {
+      "series": "world",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "cache_key": "world.html"
+    },
+    {
+      "series": "national",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "cache_key": "national.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_tabashine.html",
+      "cache_key": "giahs_3_tabashine.html",
+      "index_label": "岩手県束稲山麓地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_092.html",
+      "cache_key": "giahs_3_092.html",
+      "index_label": "宮城県大崎地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_171.html",
+      "cache_key": "giahs_3_171.html",
+      "index_label": "山形県最上川流域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_101.html",
+      "cache_key": "giahs_3_101.html",
+      "index_label": "埼玉県武蔵野地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_111.html",
+      "cache_key": "giahs_3_111.html",
+      "index_label": "山梨県峡東地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_030.html",
+      "cache_key": "giahs_3_030.html",
+      "index_label": "静岡県掛川周辺地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_122.html",
+      "cache_key": "giahs_3_122.html",
+      "index_label": "静岡県わさび栽培地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_010.html",
+      "cache_key": "giahs_3_010.html",
+      "index_label": "新潟県佐渡市",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_131.html",
+      "cache_key": "giahs_3_131.html",
+      "index_label": "新潟県中越地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "cache_key": "giahs_3_himi.html",
+      "index_label": "富山県氷見地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_020.html",
+      "cache_key": "giahs_3_020.html",
+      "index_label": "石川県能登地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_181.html",
+      "cache_key": "giahs_3_181.html",
+      "index_label": "福井県三方五湖地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_060.html",
+      "cache_key": "giahs_3_060.html",
+      "index_label": "岐阜県長良川上中流域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_141.html",
+      "cache_key": "giahs_3_141.html",
+      "index_label": "三重県鳥羽・志摩地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_151.html",
+      "cache_key": "giahs_3_151.html",
+      "index_label": "三重県尾鷲市、紀北町",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_191.html",
+      "cache_key": "giahs_3_191.html",
+      "index_label": "滋賀県琵琶湖地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_201.html",
+      "cache_key": "giahs_3_201.html",
+      "index_label": "兵庫県兵庫美方地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_sasayama.html",
+      "cache_key": "giahs_3_sasayama.html",
+      "index_label": "兵庫県丹波篠山地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "cache_key": "giahs_3_awaji.html",
+      "index_label": "兵庫県南あわじ地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_070.html",
+      "cache_key": "giahs_3_070.html",
+      "index_label": "和歌山県みなべ・田辺地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_211.html",
+      "cache_key": "giahs_3_211.html",
+      "index_label": "和歌山県海南市下津地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_hanazono.html",
+      "cache_key": "giahs_3_hanazono.html",
+      "index_label": "和歌山県高野・花園・清水地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_arida.html",
+      "cache_key": "giahs_3_arida.html",
+      "index_label": "和歌山県有田地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_162.html",
+      "cache_key": "giahs_3_162.html",
+      "index_label": "徳島県にし阿波地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_221.html",
+      "cache_key": "giahs_3_221.html",
+      "index_label": "島根県奥出雲地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_231.html",
+      "cache_key": "giahs_3_231.html",
+      "index_label": "愛媛県南予地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_040.html",
+      "cache_key": "giahs_3_040.html",
+      "index_label": "熊本県阿蘇地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_050.html",
+      "cache_key": "giahs_3_050.html",
+      "index_label": "大分県国東半島宇佐地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_080.html",
+      "cache_key": "giahs_3_080.html",
+      "index_label": "宮崎県高千穂郷・椎葉山地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_nitinan.html",
+      "cache_key": "giahs_3_nitinan.html",
+      "index_label": "宮崎県日南市",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    },
+    {
+      "series": "regional_detail",
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_tanokiyo.html",
+      "cache_key": "giahs_3_tanokiyo.html",
+      "index_label": "宮崎県田野・清武地域",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3.html"
+    }
+  ],
+  "held_candidates": [
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-250.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "申請書受付地域一覧(PDF : 61KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-241.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "世界農業遺パンフレット(PDF : 8,093KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-242.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "世界農業遺産パンフレット英語版(PDF : 5,934KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-243.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "日本農業遺産パンフレット(PDF : 16,597KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-249.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "農業遺産を目指す地域向けのリーフレット(PDF : 968KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-244.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "「農業遺産を旅しよう」リーフレット 【宮城県大崎地域・静岡県わさび栽培地域・滋賀県琵琶湖地域】(PDF : 23,613KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-245.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "「農業遺産を旅しよう」リーフレット 【兵庫県丹波篠山地域・兵庫県南あわじ地域・徳島県にし阿波地域】(PDF : 10,524KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-246.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "「農業遺産・かんがい施設遺産を旅しよう」 リーフレット(PDF : 2,898KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-247.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "世界農業遺産こども向けパンフレット(PDF : 936KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-248.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "農業遺産で暮らすいきものパンフレット(PDF : 1,117KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-255.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "世界農業遺産認定地域の取組事例集(PDF : 22,489KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-256.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "日本農業遺産認定地域の取組事例集(PDF : 28,673KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-257.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "認定による効果の深堀事例集(PDF : 3,565KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-28.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "概要版(PDF : 1,573KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-32.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "全体版(PDF : 5,027KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-254.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "イベントチラシ(PDF : 9,245KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-253.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "峡東地域世界農業遺産フォトコンテスト2026(PDF : 4,131KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/index-264.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/index.html",
+      "index_label": "イベントリンク(PDF : 305KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-49.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "世界農業遺産認定地域一覧(PDF : 192KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-15.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "Selection Criteria and Action Plan（日本語仮訳版）(PDF : 271KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "Guidelines for making a GIAHS Proposal document（日本語仮訳版）(PDF : 1,209KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-17.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "（農林水産省仮訳版）(PDF : 420KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-50.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "宮城県大崎地域の取組事例(PDF : 1,384KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-66.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "埼玉県武蔵野地域の取組事例(PDF : 1,498KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-51.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "山梨県峡東地域の取組事例(PDF : 1,657KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-52.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "静岡県わさび栽培地域の取組事例(PDF : 1,515KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-53.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "静岡県掛川周辺地域の取組事例(PDF : 1,249KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-54.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "新潟県佐渡市の取組事例(PDF : 1,173KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-55.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "石川県能登地域の取組事例(PDF : 999KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-56.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "岐阜県長良川上中流域の取組事例(PDF : 1,081KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-58.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "滋賀県琵琶湖地域の取組事例(PDF : 1,139KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-64.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "兵庫県兵庫美方地域の取組事例(PDF : 1,166KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-59.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "和歌山県みなべ・田辺地域の取組事例(PDF : 1,202KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-65.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "和歌山県有田・下津地域の取組事例(PDF : 1,056KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-57.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "徳島県にし阿波地域の取組事例(PDF : 1,738KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-63.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "島根県奥出雲地域の取組事例(PDF : 1,689KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-60.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "宮崎県高千穂郷・椎葉山地域の取組事例(PDF : 1,435KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-61.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "熊本県阿蘇地域の取組事例(PDF : 1,316KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-62.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "大分県国東半島宇佐地域の取組事例(PDF : 1,637KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_1-67.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_1.html",
+      "index_label": "世界農業遺産認定地域取組事例集統合版(PDF : 22,525KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-63.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "岩手県束稲山麓地域の取組事例(PDF : 1,761KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-64.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "宮城県大崎地域の取組事例(PDF : 1,384KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-65.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "山形県最上川流域の取組事例(PDF : 1,714KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-88.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "埼玉県武蔵野地域の取組事例(PDF : 1,498KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-66.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "埼玉県比企丘陵地域の取組事例(PDF : 1,610KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-67.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "山梨県峡東地域の取組事例(PDF : 1,657KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-68.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "静岡県わさび栽培地域の取組事例(PDF : 1,515KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-69.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "新潟県中越地域の取組事例(PDF : 1,616KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-70.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "富山県氷見地域の取組事例(PDF : 1,052KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-71.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "福井県三方五湖地域の取組事例(PDF : 1,399KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-72.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "三重県鳥羽・志摩地域の取組事例(PDF : 811KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-73.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "三重県尾鷲市、紀北町の取組事例(PDF : 1,355KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-74.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "滋賀県琵琶湖地域の取組事例(PDF : 1,139KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-87.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "兵庫県丹波篠山地域の取組事例(PDF : 1,413KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-75.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "兵庫県南あわじ地域の取組事例(PDF : 1,569KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-82.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "兵庫県兵庫美方地域の取組事例(PDF : 1,166KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-83.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "兵庫県北播磨・六甲山北部地域の取組事例(PDF : 1,776KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-84.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "兵庫県朝来地域の取組事例(PDF : 1,057KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-76.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "和歌山県高野・花園・清水地域の取組事例(PDF : 1,262KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-78.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "愛媛県南予地域の取組事例(PDF : 1,633KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-85.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "島根県奥出雲地域の取組事例(PDF : 1,689KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-77.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "徳島県にし阿波地域の取組事例(PDF : 1,738KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-81.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "徳島県県南地域の取組事例(PDF : 1,318KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-79.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "宮崎県田野・清武地域の取組事例(PDF : 1,523KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-80.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "宮崎県日南市の取組事例(PDF : 1,214KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-86.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "沖縄県多良間地域の取組事例(PDF : 1,585KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_1_2-89.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_1_2.html",
+      "index_label": "日本農業遺産認定地域取組事例統合版(PDF : 28,673KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_tabashine-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_tabashine.html",
+      "index_label": "地域概要書(PDF : 10,407KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_tabashine-12.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_tabashine.html",
+      "index_label": "保全計画(PDF : 552KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_092-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_092.html",
+      "index_label": "宮城県大崎地域への助言事項（令和3年7月12日開催：世界農業遺産等専門家会議）(PDF : 130KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_092-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_092.html",
+      "index_label": "宮城県大崎地域への助言事項（令和7年10月3日開催：世界農業遺産等専門家会議）(PDF : 142KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_092-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_092.html",
+      "index_label": "保全計画(PDF : 1,396KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_171-9.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_171.html",
+      "index_label": "世界農業遺産への申請概要（日本語）(PDF : 963KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_171-11.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_171.html",
+      "index_label": "世界農業遺産への申請概要（英語）(PDF : 1,056KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_171-7.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_171.html",
+      "index_label": "山形県最上川流域への助言事項（令和7年9月11日開催：世界農業遺産等専門家会議）(PDF : 171KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_171-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_171.html",
+      "index_label": "地域概要書(PDF : 3,472KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_171-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_171.html",
+      "index_label": "第1期保全計画(PDF : 477KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_171-8.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_171.html",
+      "index_label": "第2期保全計画(PDF : 889KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_101-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_101.html",
+      "index_label": "埼玉県武蔵野地域への助言事項（令和7年7月29日開催：世界農業遺産等専門家会議）(PDF : 112KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_111-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_111.html",
+      "index_label": "山梨県峡東地域への助言事項（令和5年11月1日開催：世界農業遺産等専門家会議）(PDF : 181KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_030-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_030.html",
+      "index_label": "静岡県掛川周辺地域への助言事項（平成29年9月1日開催：世界農業遺産等専門家会議）(PDF : 71KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_030-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_030.html",
+      "index_label": "静岡県掛川周辺地域への助言事項（令和3年6月7日開催：世界農業遺産等専門家会議）(PDF : 147KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_122-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_122.html",
+      "index_label": "静岡県わさび栽培地域への助言事項（令和3年6月8日開催：世界農業遺産等専門家会議）(PDF : 146KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_122-7.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_122.html",
+      "index_label": "静岡県わさび栽培地域への助言事項（令和7年10月3日開催：世界農業遺産等専門家会議）(PDF : 141KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_122-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_122.html",
+      "index_label": "申請書(PDF : 5,507KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_122-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_122.html",
+      "index_label": "保全計画(PDF : 854KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_010-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_010.html",
+      "index_label": "新潟県佐渡市への助言事項（平成28年2月4日開催：世界農業遺産等専門家会議）(PDF : 154KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_010-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_010.html",
+      "index_label": "新潟県佐渡市への助言事項（令和元年9月27日開催：世界農業遺産等専門家会議）(PDF : 219KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_010-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_010.html",
+      "index_label": "新潟県佐渡市への助言事項（令和7年8月4日開催：世界農業遺産等専門家会議）(PDF : 126KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_010-4.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_010.html",
+      "index_label": "第4期保全計画(PDF : 2,357KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_131-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_131.html",
+      "index_label": "新潟県中越地域への助言事項（令和3年5月10日開催：世界農業遺産等専門家会議）(PDF : 134KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_131-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_131.html",
+      "index_label": "新潟県中越地域への助言事項（令和7年8月5日開催：世界農業遺産等専門家会議）(PDF : 114KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-11.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "富山県氷見地域への助言事項（令和7年9月11日開催：世界農業遺産等専門家会議）(PDF : 159KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-9.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "地域概要書(PDF : 3,908KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-10.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "その1(PDF : 2,053KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "その3(PDF : 1,328KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "その3(PDF : 1,049KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-4.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "その4(PDF : 1,419KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-8.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "添付資料(PDF : 3,684KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-5.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "その1(PDF : 1,900KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "その2(PDF : 883KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-6.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "その3(PDF : 891KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-7.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "第1期保全計画(PDF : 673KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_himi-12.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_himi.html",
+      "index_label": "第2期保全計画(PDF : 826KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_020-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_020.html",
+      "index_label": "石川県能登地域への助言事項（平成28年2月4日開催：世界農業遺産等専門家会議）(PDF : 168KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_020-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_020.html",
+      "index_label": "石川県能登地域への助言事項（令和元年10月24日開催：世界農業遺産等専門家会議）(PDF : 241KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_020-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_020.html",
+      "index_label": "石川県能登地域への助言事項（令和8年10月9日開催：世界農業遺産等専門家会議）(PDF : 125KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_181-5.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_181.html",
+      "index_label": "福井県三方五湖地域への助言事項（令和5年7月25日開催：世界農業遺産等専門家会議）(PDF : 200KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_181-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_181.html",
+      "index_label": "地域概要書(PDF : 4,785KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_181-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_181.html",
+      "index_label": "その1(PDF : 2,017KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_181-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_181.html",
+      "index_label": "その2(PDF : 1,868KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_181-4.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_181.html",
+      "index_label": "その3(PDF : 1,079KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_181-6.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_181.html",
+      "index_label": "第2期保全計画(PDF : 527KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_060-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_060.html",
+      "index_label": "岐阜県長良川上中流域への助言事項（平成30年2月21日開催：世界農業遺産等専門家会議）(PDF : 226KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_060-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_060.html",
+      "index_label": "岐阜県長良川上中流域への助言事項（令和5年8月29日開催：世界農業遺産等専門家会議）(PDF : 189KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_060-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_060.html",
+      "index_label": "第3期保全計画(PDF : 1,566KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_141-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_141.html",
+      "index_label": "三重県鳥羽・志摩地域への助言事項（令和3年5月10日開催：世界農業遺産等専門家会議）(PDF : 119KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_141-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_141.html",
+      "index_label": "三重県鳥羽・志摩地域への助言事項（令和7年11月14日開催：世界農業遺産等専門家会議）(PDF : 127KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_141-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_141.html",
+      "index_label": "保全計画(PDF : 795KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_151-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_151.html",
+      "index_label": "三重県尾鷲市、紀北町への助言事項（令和3年5月10日開催：世界農業遺産等専門家会議）(PDF : 139KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_151-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_151.html",
+      "index_label": "三重県尾鷲市、紀北町への助言事項（令和7年11月13日開催：世界農業遺産等専門家会議）(PDF : 128KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_151-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_151.html",
+      "index_label": "保全計画(PDF : 556KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_191-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_191.html",
+      "index_label": "滋賀県琵琶湖地域への助言事項（令和5年11月1日開催：世界農業遺産等専門家会議）(PDF : 186KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_sasayama-7.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_sasayama.html",
+      "index_label": "兵庫県丹波篠山地域への助言事項（令和7年7月29日開催：世界農業遺産等専門家会議）(PDF : 113KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_sasayama-5.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_sasayama.html",
+      "index_label": "地域概要書(PDF : 4,327KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_sasayama-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_sasayama.html",
+      "index_label": "その1(PDF : 2,368KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_sasayama-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_sasayama.html",
+      "index_label": "その2(PDF : 2,174KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_sasayama-4.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_sasayama.html",
+      "index_label": "その3(PDF : 1,516KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_sasayama-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_sasayama.html",
+      "index_label": "その4(PDF : 1,244KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_sasayama-6.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_sasayama.html",
+      "index_label": "第1期保全計画(PDF : 1,573KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_sasayama-8.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_sasayama.html",
+      "index_label": "第2期保全計画(PDF : 842KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-14.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "兵庫県南あわじ地域への助言事項（令和7年8月29日開催：世界農業遺産等専門家会議）(PDF : 118KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-4.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "地域概要書(PDF : 6,879KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-10.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "その1(PDF : 1,720KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-13.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "その2(PDF : 1,552KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "その3(PDF : 1,291KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-5.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "その4(PDF : 2,307KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-12.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "その5(PDF : 1,886KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-11.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "その6(PDF : 1,815KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "添付資料（希少動物）(PDF : 208KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-6.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "添付資料（栽培品目）(PDF : 232KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-9.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "第1期保全計画(PDF : 1,014KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_awaji-15.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_awaji.html",
+      "index_label": "第2期保全計画(PDF : 1,051KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_070-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_070.html",
+      "index_label": "和歌山県みなべ・田辺地域への助言事項（令和元年6月26日開催：世界農業遺産等専門家会議）(PDF : 119KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_070-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_070.html",
+      "index_label": "和歌山県みなべ・田辺地域への助言事項（令和5年8月1日開催：世界農業遺産等専門家会議）(PDF : 189KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_hanazono-9.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_hanazono.html",
+      "index_label": "和歌山県高野・花園・清水地域への助言事項（令和7年8月29日開催：世界農業遺産等専門家会議）(PDF : 118KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_hanazono-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_hanazono.html",
+      "index_label": "地域概要書(PDF : 6,696KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_hanazono-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_hanazono.html",
+      "index_label": "その1(PDF : 1,337KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_hanazono-7.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_hanazono.html",
+      "index_label": "その2(PDF : 1,811KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_hanazono-8.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_hanazono.html",
+      "index_label": "その3(PDF : 911KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_hanazono-5.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_hanazono.html",
+      "index_label": "その4(PDF : 1,833KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_hanazono-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_hanazono.html",
+      "index_label": "添付資料（土地利用図）(PDF : 1,630KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_hanazono-6.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_hanazono.html",
+      "index_label": "添付資料（農業生物多様性）(PDF : 952KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_hanazono-4.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_hanazono.html",
+      "index_label": "第1期保全計画(PDF : 991KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_hanazono-10.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_hanazono.html",
+      "index_label": "第2期保全計画(PDF : 1,484KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-6.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_arida.html",
+      "index_label": "地域概要書(PDF : 9,011KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_arida.html",
+      "index_label": "その1(PDF : 1,894KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-8.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_arida.html",
+      "index_label": "その2(PDF : 1,737KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_arida.html",
+      "index_label": "その3(PDF : 915KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_arida.html",
+      "index_label": "その4(PDF : 1,241KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-4.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_arida.html",
+      "index_label": "その5(PDF : 1,448KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-9.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_arida.html",
+      "index_label": "その6(PDF : 1,264KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-11.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_arida.html",
+      "index_label": "添付資料（土地利用図）(PDF : 1,481KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-7.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_arida.html",
+      "index_label": "添付資料（農業生物多様性）(PDF : 651KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-10.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_arida.html",
+      "index_label": "保全計画(PDF : 863KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_162-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_162.html",
+      "index_label": "徳島県にし阿波地域への助言事項（令和3年9月10日開催：世界農業遺産等専門家会議）(PDF : 129KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_162-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_162.html",
+      "index_label": "徳島県にし阿波地域への助言事項（令和7年10月3日開催：世界農業遺産等専門家会議）(PDF : 161KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_221-7.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_221.html",
+      "index_label": "地域概要書(PDF : 7,134KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_221-12.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_221.html",
+      "index_label": "「奥出雲の棚田の秘密～たたら製鉄が育んだ美しい風景～」(PDF : 5,752KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_231-5.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_231.html",
+      "index_label": "愛媛県南予地域への助言事項（令和5年8月29日開催：世界農業遺産等専門家会議）",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_231-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_231.html",
+      "index_label": "地域概要書(PDF : 6,717KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_231-6.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_231.html",
+      "index_label": "第2期保全計画(PDF : 1,673KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_040-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_040.html",
+      "index_label": "熊本県阿蘇地域への助言事項（平成29年8月1日開催：世界農業遺産等専門家会議）(PDF : 95KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_040-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_040.html",
+      "index_label": "熊本県阿蘇地域への助言事項（令和3年8月10日開催：世界農業遺産等専門家会議）(PDF : 129KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_050-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_050.html",
+      "index_label": "大分県国東半島宇佐地域への助言事項（平成27年8月18日～19日開催：世界農業遺産等専門家会議）(PDF : 267KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_050-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_050.html",
+      "index_label": "大分県国東半島宇佐地域への助言事項（令和3年8月10日開催：世界農業遺産等専門家会議）(PDF : 133KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_080-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_080.html",
+      "index_label": "宮崎県高千穂郷・椎葉山地域への助言事項（令和元年8月5日開催世界農業遺産等専門家会議）(PDF : 124KB）",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_080-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_080.html",
+      "index_label": "宮崎県高千穂郷・椎葉山地域への助言事項（令和5年8月29日開催：世界農業遺産等専門家会議）(PDF : 195KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_080-4.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_080.html",
+      "index_label": "保全計画（第3期）(PDF : 1,526KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_nitinan-8.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_nitinan.html",
+      "index_label": "宮崎県日南市への助言事項（令和7年7月2日開催：世界農業遺産等専門家会議）(PDF : 95KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_nitinan-7.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_nitinan.html",
+      "index_label": "地域概要書(PDF : 4,640KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_nitinan-6.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_nitinan.html",
+      "index_label": "その1(PDF : 2,125KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_nitinan-3.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_nitinan.html",
+      "index_label": "その2(PDF : 2,195KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_nitinan-4.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_nitinan.html",
+      "index_label": "その3(PDF : 1,557KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_nitinan-5.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_nitinan.html",
+      "index_label": "添付資料（概要図）(PDF : 607KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_nitinan-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_nitinan.html",
+      "index_label": "添付資料（生物多様性リスト）(PDF : 613KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_nitinan-1.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_nitinan.html",
+      "index_label": "第1期保全計画(PDF : 606KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_nitinan-9.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_nitinan.html",
+      "index_label": "第2期保全計画(PDF : 645KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_tanokiyo-6.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_tanokiyo.html",
+      "index_label": "宮崎県田野・清武地域への助言事項（令和7年7月3日開催：世界農業遺産等専門家会議）(PDF : 137KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_tanokiyo-5.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_tanokiyo.html",
+      "index_label": "地域概要書(PDF : 4,072KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_tanokiyo-2.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_tanokiyo.html",
+      "index_label": "第1期保全計画(PDF : 759KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_tanokiyo-7.pdf",
+      "source_index": "https://www.maff.go.jp/j/nousin/kantai/giahs_3_tanokiyo.html",
+      "index_label": "第2期保全計画(PDF : 779KB)",
+      "status": "scope_deferred",
+      "reason": "画像混在・個別権利確認待ち。原本未取得"
+    }
+  ]
+}

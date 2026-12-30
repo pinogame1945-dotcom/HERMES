@@ -1,0 +1,17 @@
+{
+  "scope": "農林水産省 世界農業遺産・日本農業遺産",
+  "original_files": 3,
+  "original_bytes": 153121,
+  "csv_rows": 0,
+  "status_counts": {
+    "prior_exact_bytes": 1,
+    "downloaded": 3,
+    "license_review": 31
+  },
+  "indexed_regional_detail_urls": 31,
+  "regional_details_saved": 0,
+  "regional_world_designation_fields": 0,
+  "regional_national_designation_fields": 0,
+  "overview_pages_saved": 4,
+  "deferred_pdf_urls": 192
+}

@@ -1,0 +1,26 @@
+{
+  "scope": "環境省 2015年選定の重要里地里山500",
+  "original_files": 565,
+  "original_bytes": 4009785,
+  "csv_rows": 0,
+  "archive_parts": 1,
+  "status_counts": {
+    "downloaded": 565
+  },
+  "official_selected_sites": 500,
+  "indexed_site_urls": 507,
+  "indexed_unique_labels": 500,
+  "cross_prefecture_labels": 6,
+  "cross_prefecture_extra_urls": 7,
+  "saved_unique_index_labels": 500,
+  "prefecture_indexes_saved": 47,
+  "region_indexes_saved": 7,
+  "site_detail_urls_saved": 507,
+  "location_fields": 507,
+  "selection_reason_fields": 507,
+  "conservation_activity_fields": 507,
+  "activity_organization_fields": 358,
+  "map_image_reference_fields": 507,
+  "missing_site_ids": [],
+  "deferred_pdf_urls": 2
+}
