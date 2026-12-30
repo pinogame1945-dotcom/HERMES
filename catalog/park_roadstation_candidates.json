@@ -1,0 +1,85 @@
+{
+  "scope": "今回の未取得候補・利用条件監査",
+  "resources": [
+    {
+      "title": "都市公園（ポイント）（2022年度以前のデータ）",
+      "resource_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P13.html",
+      "source_index": "https://nlftp.mlit.go.jp/ksj/",
+      "index_sha256": "21df7e04a675c5c7ac8bf99a157b6d7c9883d93bf87139e3f8e8e525786ce5b3",
+      "checked_at": "2026-12-30T11:57:30.546065+00:00",
+      "status": "license_review",
+      "reason": "official catalog latest-available edition marked non-commercial; resource not fetched; check individual edition when revisiting"
+    },
+    {
+      "title": "公共施設（ポイント）",
+      "resource_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P02-2006.html",
+      "source_index": "https://nlftp.mlit.go.jp/ksj/",
+      "index_sha256": "21df7e04a675c5c7ac8bf99a157b6d7c9883d93bf87139e3f8e8e525786ce5b3",
+      "checked_at": "2026-12-30T11:57:30.546065+00:00",
+      "status": "license_review",
+      "reason": "official catalog latest-available edition marked non-commercial; resource not fetched; check individual edition when revisiting"
+    },
+    {
+      "title": "文化施設（ポイント）",
+      "resource_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P27.html",
+      "source_index": "https://nlftp.mlit.go.jp/ksj/",
+      "index_sha256": "21df7e04a675c5c7ac8bf99a157b6d7c9883d93bf87139e3f8e8e525786ce5b3",
+      "checked_at": "2026-12-30T11:57:30.546065+00:00",
+      "status": "license_review",
+      "reason": "official catalog latest-available edition marked non-commercial; resource not fetched; check individual edition when revisiting"
+    },
+    {
+      "title": "集客施設（ポイント）",
+      "resource_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P33.html",
+      "source_index": "https://nlftp.mlit.go.jp/ksj/",
+      "index_sha256": "21df7e04a675c5c7ac8bf99a157b6d7c9883d93bf87139e3f8e8e525786ce5b3",
+      "checked_at": "2026-12-30T11:57:30.546065+00:00",
+      "status": "license_review",
+      "reason": "official catalog latest-available edition marked non-commercial; resource not fetched; check individual edition when revisiting"
+    },
+    {
+      "title": "道の駅（ポイント）",
+      "resource_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P35.html",
+      "source_index": "https://nlftp.mlit.go.jp/ksj/",
+      "index_sha256": "21df7e04a675c5c7ac8bf99a157b6d7c9883d93bf87139e3f8e8e525786ce5b3",
+      "checked_at": "2026-12-30T11:57:30.546065+00:00",
+      "status": "license_review",
+      "reason": "official catalog latest-available edition marked non-commercial; resource not fetched; check individual edition when revisiting"
+    },
+    {
+      "title": "世界文化遺産（ポリゴン）（ライン）（ポイント）",
+      "resource_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A34-2022.html",
+      "source_index": "https://nlftp.mlit.go.jp/ksj/",
+      "index_sha256": "21df7e04a675c5c7ac8bf99a157b6d7c9883d93bf87139e3f8e8e525786ce5b3",
+      "checked_at": "2026-12-30T11:57:30.546065+00:00",
+      "status": "license_review",
+      "reason": "official catalog latest-available edition marked non-commercial; resource not fetched; check individual edition when revisiting"
+    },
+    {
+      "title": "観光資源（ポリゴン）（ライン）（ポイント）",
+      "resource_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P12-2014.html",
+      "source_index": "https://nlftp.mlit.go.jp/ksj/",
+      "index_sha256": "21df7e04a675c5c7ac8bf99a157b6d7c9883d93bf87139e3f8e8e525786ce5b3",
+      "checked_at": "2026-12-30T11:57:30.546065+00:00",
+      "status": "license_review",
+      "reason": "official catalog latest-available edition marked non-commercial; resource not fetched; check individual edition when revisiting"
+    },
+    {
+      "title": "地域資源（ポイント）",
+      "resource_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P19.html",
+      "source_index": "https://nlftp.mlit.go.jp/ksj/",
+      "index_sha256": "21df7e04a675c5c7ac8bf99a157b6d7c9883d93bf87139e3f8e8e525786ce5b3",
+      "checked_at": "2026-12-30T11:57:30.546065+00:00",
+      "status": "license_review",
+      "reason": "official catalog latest-available edition marked non-commercial; resource not fetched; check individual edition when revisiting"
+    },
+    {
+      "title": "東北道の駅情報提供システム 宮城県索引",
+      "resource_url": "https://www.tohoku-michinoeki-spot.thr.mlit.go.jp/tohoku/miyagi/michinoeki/kakuchi.html",
+      "status": "failed",
+      "http_status": 503,
+      "checked_at": "2026-12-30T12:03:44.662349+00:00",
+      "reason": "origin returned service unavailable; no original saved"
+    }
+  ]
+}

@@ -1,0 +1,3149 @@
+{
+  "scope": "国土交通省 かわまちづくり 全国MAP",
+  "index_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map.html",
+  "index_sha256": "8e12b87a414a42426290ec82ffd835299cf8b559cf39c8006a946287d76265bd",
+  "index_retrieved_at": "2026-12-30T11:54:44.231589+00:00",
+  "policy": [
+    {
+      "url": "https://www.mlit.go.jp/link.html",
+      "retrieved_at": "2026-12-30T11:54:54.394767+00:00",
+      "sha256": "8d73d659e9fa5f64a24499428e8a8599b160a954cb5ffb2aacac898ab19f200b",
+      "bytes": 10457,
+      "archive_member": "evidence/policy.html"
+    },
+    {
+      "url": "https://www.mlit.go.jp/page/kanbo01_hy_003657.html",
+      "retrieved_at": "2026-12-30T11:54:57.730844+00:00",
+      "sha256": "ef11713a6c7c376dc5d197ac4a7dc6ff4ed3a3dca3e309d2fbe41f6f6725b3da",
+      "bytes": 5846,
+      "archive_member": "evidence/annex.html"
+    }
+  ],
+  "resources": [
+    {
+      "series": "index",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map.html",
+      "cache_key": "map.html"
+    },
+    {
+      "series": "registration",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/registration/",
+      "cache_key": "registration.html"
+    },
+    {
+      "series": "latest_notice",
+      "resource_url": "https://www.mlit.go.jp/report/press/mizukokudo04_hh_000312.html",
+      "cache_key": "notice-mizukokudo04_hh_000312.html",
+      "index_label": "新たな『水辺を活かしたまちづくり』が始動～全国11か所の「かわまちづくり計画」を新規登録！～"
+    },
+    {
+      "series": "latest_notice",
+      "resource_url": "https://www.mlit.go.jp/report/press/mizukokudo04_hh_000270.html",
+      "cache_key": "notice-mizukokudo04_hh_000270.html",
+      "index_label": "新たな『水辺を活かしたまちづくり』が始動～全国17か所の「かわまちづくり計画」を新規登録！～"
+    },
+    {
+      "series": "latest_notice",
+      "resource_url": "https://www.mlit.go.jp/report/press/mizukokudo04_hh_000246.html",
+      "cache_key": "notice-mizukokudo04_hh_000246.html",
+      "index_label": "新たな『水辺を活かしたまちづくり』が始動～全国22箇所の「かわまちづくり」計画を新規登録！～"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "cache_key": "region-hokkaido.html",
+      "region": "hokkaido",
+      "index_label": "北海道"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "cache_key": "region-tohoku.html",
+      "region": "tohoku",
+      "index_label": "東北"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "cache_key": "region-kanto.html",
+      "region": "kanto",
+      "index_label": "関東"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "cache_key": "region-hokuriku.html",
+      "region": "hokuriku",
+      "index_label": "北陸"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "cache_key": "region-chubu.html",
+      "region": "chubu",
+      "index_label": "中部"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "cache_key": "region-kinki.html",
+      "region": "kinki",
+      "index_label": "近畿"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "cache_key": "region-chugoku.html",
+      "region": "chugoku",
+      "index_label": "中国"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "cache_key": "region-shikoku.html",
+      "region": "shikoku",
+      "index_label": "四国"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "cache_key": "region-kyushu_okinawa.html",
+      "region": "kyushu_okinawa",
+      "index_label": "九州・沖縄"
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/810010.html",
+      "cache_key": "detail-hokkaido-810010.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "旭川市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/810020.html",
+      "cache_key": "detail-hokkaido-810020.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "平取町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/tenjin.html",
+      "cache_key": "detail-hokkaido-tenjin.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "天神地区外かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/urahoro_cho.html",
+      "cache_key": "detail-hokkaido-urahoro_cho.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "浦幌町市街地地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/onuma_koen.html",
+      "cache_key": "detail-hokkaido-onuma_koen.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "大沼公園広場地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/kitami_shi.html",
+      "cache_key": "detail-hokkaido-kitami_shi.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "北見市東部地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/teshikaga.html",
+      "cache_key": "detail-hokkaido-teshikaga.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "弟子屈地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/omu_cho.html",
+      "cache_key": "detail-hokkaido-omu_cho.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "雄武町市街地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/biei_gawa.html",
+      "cache_key": "detail-hokkaido-biei_gawa.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "美瑛川地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/teshio.html",
+      "cache_key": "detail-hokkaido-teshio.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "天塩かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/abashiri.html",
+      "cache_key": "detail-hokkaido-abashiri.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "網走かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/811580.html",
+      "cache_key": "detail-hokkaido-811580.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "名寄川地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/tokachi_gawa.html",
+      "cache_key": "detail-hokkaido-tokachi_gawa.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "十勝川中流域かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/811710.html",
+      "cache_key": "detail-hokkaido-811710.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "帯広市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/ponuenbetsu_gawa.html",
+      "cache_key": "detail-hokkaido-ponuenbetsu_gawa.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "雨煙別川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/toubetsu_gawa.html",
+      "cache_key": "detail-hokkaido-toubetsu_gawa.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "当別川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/suna_gawa.html",
+      "cache_key": "detail-hokkaido-suna_gawa.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "砂川地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/eniwa.html",
+      "cache_key": "detail-hokkaido-eniwa.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "恵庭かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/812140.html",
+      "cache_key": "detail-hokkaido-812140.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "利根別川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/812150.html",
+      "cache_key": "detail-hokkaido-812150.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "松倉川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/812450.html",
+      "cache_key": "detail-hokkaido-812450.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "江別市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/812530.html",
+      "cache_key": "detail-hokkaido-812530.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "旭川駅周辺かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/812540.html",
+      "cache_key": "detail-hokkaido-812540.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "南富良野町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/812650.html",
+      "cache_key": "detail-hokkaido-812650.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "むかわ町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/812660.html",
+      "cache_key": "detail-hokkaido-812660.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "定山渓温泉かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/812870.html",
+      "cache_key": "detail-hokkaido-812870.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "網走湖呼人地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido/812880.html",
+      "cache_key": "detail-hokkaido-812880.html",
+      "region": "hokkaido",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokkaido.html",
+      "index_labels": [
+        "千歳市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/hirosaki.html",
+      "cache_key": "detail-tohoku-hirosaki.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "弘前地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/820120.html",
+      "cache_key": "detail-tohoku-820120.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "盛岡地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/820130.html",
+      "cache_key": "detail-tohoku-820130.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "鴇波地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/820140.html",
+      "cache_key": "detail-tohoku-820140.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "石巻地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/820150.html",
+      "cache_key": "detail-tohoku-820150.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "閖上地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/820160.html",
+      "cache_key": "detail-tohoku-820160.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "秋田地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/omagari.html",
+      "cache_key": "detail-tohoku-omagari.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "大曲地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/820180.html",
+      "cache_key": "detail-tohoku-820180.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "根下戸地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/asahi.html",
+      "cache_key": "detail-tohoku-asahi.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "朝日地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/nagai.html",
+      "cache_key": "detail-tohoku-nagai.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "長井地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/820210.html",
+      "cache_key": "detail-tohoku-820210.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "清川地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/820220.html",
+      "cache_key": "detail-tohoku-820220.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "河北町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/su_kawa.html",
+      "cache_key": "detail-tohoku-su_kawa.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "須川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/820240.html",
+      "cache_key": "detail-tohoku-820240.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "三川町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/fukushima_arakawa.html",
+      "cache_key": "detail-tohoku-fukushima_arakawa.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "ふくしま荒川地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/820270.html",
+      "cache_key": "detail-tohoku-820270.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "本宮地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/hanawa_machi.html",
+      "cache_key": "detail-tohoku-hanawa_machi.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "塙町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/tanabe_gawa.html",
+      "cache_key": "detail-tohoku-tanabe_gawa.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "田名部川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/821600.html",
+      "cache_key": "detail-tohoku-821600.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "二ツ井きみまち地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/821760.html",
+      "cache_key": "detail-tohoku-821760.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "桑折地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/821920.html",
+      "cache_key": "detail-tohoku-821920.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "寒河江地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/821930.html",
+      "cache_key": "detail-tohoku-821930.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "鶴岡市赤川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/821940.html",
+      "cache_key": "detail-tohoku-821940.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "最上小国川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/822160.html",
+      "cache_key": "detail-tohoku-822160.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "一関地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/822170.html",
+      "cache_key": "detail-tohoku-822170.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "玉川村乙字ケ滝かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/822300.html",
+      "cache_key": "detail-tohoku-822300.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "西和賀町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/822550.html",
+      "cache_key": "detail-tohoku-822550.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "大郷町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/822560.html",
+      "cache_key": "detail-tohoku-822560.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "名取川藤塚地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/822670.html",
+      "cache_key": "detail-tohoku-822670.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "江合川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/822680.html",
+      "cache_key": "detail-tohoku-822680.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "阿武隈川丸森地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/822890.html",
+      "cache_key": "detail-tohoku-822890.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "花巻地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku/822900.html",
+      "cache_key": "detail-tohoku-822900.html",
+      "region": "tohoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/tohoku.html",
+      "index_labels": [
+        "陸前高田かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/830290.html",
+      "cache_key": "detail-kanto-830290.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "筑西市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/toride_shi.html",
+      "cache_key": "detail-kanto-toride_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "取手市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/tennouzaki_okisu.html",
+      "cache_key": "detail-kanto-tennouzaki_okisu.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "天王崎・沖洲地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/mito.html",
+      "cache_key": "detail-kanto-mito.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "水戸地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/tokai.html",
+      "cache_key": "detail-kanto-tokai.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "東海地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/ami.html",
+      "cache_key": "detail-kanto-ami.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "阿見地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/maekawa.html",
+      "cache_key": "detail-kanto-maekawa.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "前川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/katura.html",
+      "cache_key": "detail-kanto-katura.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "かつら地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/830370.html",
+      "cache_key": "detail-kanto-830370.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "久慈川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/tsuchiura_shi.html",
+      "cache_key": "detail-kanto-tsuchiura_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "土浦市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/tonegawasyuun.html",
+      "cache_key": "detail-kanto-tonegawasyuun.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "利根川舟運・地域かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/mooka_shi.html",
+      "cache_key": "detail-kanto-mooka_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "真岡市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/sakura_shi.html",
+      "cache_key": "detail-kanto-sakura_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "さくら市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/ashikaga_shi.html",
+      "cache_key": "detail-kanto-ashikaga_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "五十部・岩井地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/takamatsu.html",
+      "cache_key": "detail-kanto-takamatsu.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "高松地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/830450.html",
+      "cache_key": "detail-kanto-830450.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "北本高尾地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/koshigaya.html",
+      "cache_key": "detail-kanto-koshigaya.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "越谷市地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/soka_shi.html",
+      "cache_key": "detail-kanto-soka_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "草加市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/sawara.html",
+      "cache_key": "detail-kanto-sawara.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "佐原地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/830491-830492.html",
+      "cache_key": "detail-kanto-830491-830492.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "流山市地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/matsudo_shi.html",
+      "cache_key": "detail-kanto-matsudo_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "松戸市地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/oikawa.html",
+      "cache_key": "detail-kanto-oikawa.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "老川地域かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/830520.html",
+      "cache_key": "detail-kanto-830520.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "印旛沼流域かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/edogawa.html",
+      "cache_key": "detail-kanto-edogawa.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "江戸川区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/kitaku.html",
+      "cache_key": "detail-kanto-kitaku.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "北区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/adachiku.html",
+      "cache_key": "detail-kanto-adachiku.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "足立区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/ootaku.html",
+      "cache_key": "detail-kanto-ootaku.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "大田区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/nihonbashigawa.html",
+      "cache_key": "detail-kanto-nihonbashigawa.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "日本橋川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/shibuyagawa_furukawa.html",
+      "cache_key": "detail-kanto-shibuyagawa_furukawa.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "渋谷川・古川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/nakagawa_ookurigawa_kottagawa.html",
+      "cache_key": "detail-kanto-nakagawa_ookurigawa_kottagawa.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "中川下流かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/bousaifunatukiba.html",
+      "cache_key": "detail-kanto-bousaifunatukiba.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "防災船着場整備によるかわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/hino_shi.html",
+      "cache_key": "detail-kanto-hino_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "日野市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/tokyonokao_sumidagawa.html",
+      "cache_key": "detail-kanto-tokyonokao_sumidagawa.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "「東京の顔」隅田川におけるかわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/hiratuka_shi.html",
+      "cache_key": "detail-kanto-hiratuka_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "平塚市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/samukawa_mati.html",
+      "cache_key": "detail-kanto-samukawa_mati.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "寒川町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/kawasaki_shi.html",
+      "cache_key": "detail-kanto-kawasaki_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "川崎市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/yokohama_shi.html",
+      "cache_key": "detail-kanto-yokohama_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "横浜市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/fujikawa_cho_masuho.html",
+      "cache_key": "detail-kanto-fujikawa_cho_masuho.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "富士川町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/fuefuki_shi.html",
+      "cache_key": "detail-kanto-fuefuki_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "笛吹市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/kariganetudumi_kijima.html",
+      "cache_key": "detail-kanto-kariganetudumi_kijima.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "雁堤・木島地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/831501.html",
+      "cache_key": "detail-kanto-831501.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "葛飾区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/831510.html",
+      "cache_key": "detail-kanto-831510.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "山梨市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/toda.html",
+      "cache_key": "detail-kanto-toda.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "戸多地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/hanedakukoatochi_gawa.html",
+      "cache_key": "detail-kanto-hanedakukoatochi_gawa.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "羽田空港跡地かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/koshigaya_shi.html",
+      "cache_key": "detail-kanto-koshigaya_shi.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "越谷市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/tsurumi_gawa.html",
+      "cache_key": "detail-kanto-tsurumi_gawa.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "鶴見川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/suwa_ko.html",
+      "cache_key": "detail-kanto-suwa_ko.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "諏訪湖かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/831950.html",
+      "cache_key": "detail-kanto-831950.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "鬼怒川・小貝川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/831960.html",
+      "cache_key": "detail-kanto-831960.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "みなかみ町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/831970.html",
+      "cache_key": "detail-kanto-831970.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "さいたま市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/831980.html",
+      "cache_key": "detail-kanto-831980.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "志木市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832180.html",
+      "cache_key": "detail-kanto-832180.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "聖蹟（桜ヶ丘）かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832190.html",
+      "cache_key": "detail-kanto-832190.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "北十間川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832200.html",
+      "cache_key": "detail-kanto-832200.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "市川三郷町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832310.html",
+      "cache_key": "detail-kanto-832310.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "つくば霞ヶ浦りんりんロードかわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832390.html",
+      "cache_key": "detail-kanto-832390.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "板橋区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832460.html",
+      "cache_key": "detail-kanto-832460.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "八千穂地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832570.html",
+      "cache_key": "detail-kanto-832570.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "葛飾中川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832580.html",
+      "cache_key": "detail-kanto-832580.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "印旛沼・印旛放水路かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832690.html",
+      "cache_key": "detail-kanto-832690.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "上尾市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832700.html",
+      "cache_key": "detail-kanto-832700.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "足利市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832710.html",
+      "cache_key": "detail-kanto-832710.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "狛江市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832720.html",
+      "cache_key": "detail-kanto-832720.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "境川かわまちづくり（第１期）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832730.html",
+      "cache_key": "detail-kanto-832730.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "「東京の顔」隅田川におけるかわまちづくり（第二期）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832910.html",
+      "cache_key": "detail-kanto-832910.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "大落古利根川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832920.html",
+      "cache_key": "detail-kanto-832920.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "熊谷市荒川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto/832930.html",
+      "cache_key": "detail-kanto-832930.html",
+      "region": "kanto",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kanto.html",
+      "index_labels": [
+        "北区岩淵周辺地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/841770.html",
+      "cache_key": "detail-hokuriku-841770.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "佐野目地区かわまちづくり",
+        "佐野目地区かわまちづくり(第2期)"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/840710.html",
+      "cache_key": "detail-hokuriku-840710.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "長沼・小布施地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/840730.html",
+      "cache_key": "detail-hokuriku-840730.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "高瀬・湯沢地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/840741.html",
+      "cache_key": "detail-hokuriku-840741.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": []
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/840741-840742.html",
+      "cache_key": "detail-hokuriku-840741-840742.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "新潟市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/840750.html",
+      "cache_key": "detail-hokuriku-840750.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "蓮潟地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/840760.html",
+      "cache_key": "detail-hokuriku-840760.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "上須頃地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/840770.html",
+      "cache_key": "detail-hokuriku-840770.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "寺島地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/840780.html",
+      "cache_key": "detail-hokuriku-840780.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "刈谷田川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/840790.html",
+      "cache_key": "detail-hokuriku-840790.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "雄神地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/842210.html",
+      "cache_key": "detail-hokuriku-842210.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "金沢地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/841520.html",
+      "cache_key": "detail-hokuriku-841520.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "信濃川やすらぎ堤かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/841800.html",
+      "cache_key": "detail-hokuriku-841800.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "上田市千曲川×依田川地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/841990.html",
+      "cache_key": "detail-hokuriku-841990.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "千曲川北信５市町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/842400.html",
+      "cache_key": "detail-hokuriku-842400.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "犀川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/842740.html",
+      "cache_key": "detail-hokuriku-842740.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "安曇野市犀川×前川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku/842940.html",
+      "cache_key": "detail-hokuriku-842940.html",
+      "region": "hokuriku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/hokuriku.html",
+      "index_labels": [
+        "戸倉上山田地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/shimo_shinden.html",
+      "cache_key": "detail-chubu-shimo_shinden.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "下新田・伊那地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/tajimi.html",
+      "cache_key": "detail-chubu-tajimi.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "多治見かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/gero_shi.html",
+      "cache_key": "detail-chubu-gero_shi.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "飛騨川下呂地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/minokamo.html",
+      "cache_key": "detail-chubu-minokamo.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "美濃加茂地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/kitagata_cho.html",
+      "cache_key": "detail-chubu-kitagata_cho.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "北方町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/tenryu_gawa_karyu_sagan.html",
+      "cache_key": "detail-chubu-tenryu_gawa_karyu_sagan.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "天竜川下流左岸地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/ushizuma.html",
+      "cache_key": "detail-chubu-ushizuma.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "牛妻地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/ichinomiya.html",
+      "cache_key": "detail-chubu-ichinomiya.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "一宮北部地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/kiyosu_ama_oharu.html",
+      "cache_key": "detail-chubu-kiyosu_ama_oharu.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "西枇杷島地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/850900.html",
+      "cache_key": "detail-chubu-850900.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "乙川リバーフロント地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/seta_gawa.html",
+      "cache_key": "detail-chubu-seta_gawa.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "伊勢地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/851530.html",
+      "cache_key": "detail-chubu-851530.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "函南町塚本地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/ogaki_shi.html",
+      "cache_key": "detail-chubu-ogaki_shi.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "大垣市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/oigawa.html",
+      "cache_key": "detail-chubu-oigawa.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "大井川宝来地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/kani_shi.html",
+      "cache_key": "detail-chubu-kani_shi.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "可児市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/tomika_cho.html",
+      "cache_key": "detail-chubu-tomika_cho.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "富加町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/851830.html",
+      "cache_key": "detail-chubu-851830.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "矢作川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/851840.html",
+      "cache_key": "detail-chubu-851840.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "愛西市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852000.html",
+      "cache_key": "detail-chubu-852000.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "菊川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852010.html",
+      "cache_key": "detail-chubu-852010.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "蟹江川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852220.html",
+      "cache_key": "detail-chubu-852220.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "天竜川高森かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852230.html",
+      "cache_key": "detail-chubu-852230.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "伊豆の国市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852320.html",
+      "cache_key": "detail-chubu-852320.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "大井川蓬莱橋右岸かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852330.html",
+      "cache_key": "detail-chubu-852330.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "ぎふ長良川鵜飼かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852340.html",
+      "cache_key": "detail-chubu-852340.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "中津川市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852350.html",
+      "cache_key": "detail-chubu-852350.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "天王川曲路地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852470.html",
+      "cache_key": "detail-chubu-852470.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "多治見かわまちづくり（上流区間）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852590.html",
+      "cache_key": "detail-chubu-852590.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "玉城町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852750.html",
+      "cache_key": "detail-chubu-852750.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "沼津狩野川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852950.html",
+      "cache_key": "detail-chubu-852950.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "木曽川中流域自転車で繋ぐかわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852960.html",
+      "cache_key": "detail-chubu-852960.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "犬山市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu/852970.html",
+      "cache_key": "detail-chubu-852970.html",
+      "region": "chubu",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chubu.html",
+      "index_labels": [
+        "一宮西部地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/860920.html",
+      "cache_key": "detail-kinki-860920.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "瀬田川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/860930.html",
+      "cache_key": "detail-kinki-860930.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "中洲地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/minamiyamashiro_mura.html",
+      "cache_key": "detail-kinki-minamiyamashiro_mura.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "南山城村地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/hozu_gawa.html",
+      "cache_key": "detail-kinki-hozu_gawa.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "保津川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/osaka_shi.html",
+      "cache_key": "detail-kinki-osaka_shi.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "大阪市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/hirakata_shi.html",
+      "cache_key": "detail-kinki-hirakata_shi.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "枚方市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/neyagawa_shi.html",
+      "cache_key": "detail-kinki-neyagawa_shi.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "寝屋川市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/minoo_shi.html",
+      "cache_key": "detail-kinki-minoo_shi.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "箕面市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/861010.html",
+      "cache_key": "detail-kinki-861010.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "若林地区・太田地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/861020.html",
+      "cache_key": "detail-kinki-861020.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "芥川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/861030.html",
+      "cache_key": "detail-kinki-861030.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "今宿・中広瀬地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/saho_nishinokyo.html",
+      "cache_key": "detail-kinki-saho_nishinokyo.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "佐保、西の京地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/yamatokoriyama_shi.html",
+      "cache_key": "detail-kinki-yamatokoriyama_shi.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "大和郡山市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/861060.html",
+      "cache_key": "detail-kinki-861060.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "新宮地区かわまちづくり（池田港地区、船町地区）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/861070.html",
+      "cache_key": "detail-kinki-861070.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "橋本地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/861850.html",
+      "cache_key": "detail-kinki-861850.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "有馬川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862020.html",
+      "cache_key": "detail-kinki-862020.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "宇治市天ケ瀬ダムかわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862030.html",
+      "cache_key": "detail-kinki-862030.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "和束町木津川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862040.html",
+      "cache_key": "detail-kinki-862040.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "堺市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862050.html",
+      "cache_key": "detail-kinki-862050.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "名張かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862060.html",
+      "cache_key": "detail-kinki-862060.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "樫井川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862360.html",
+      "cache_key": "detail-kinki-862360.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "大部・河合地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862410.html",
+      "cache_key": "detail-kinki-862410.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "三郷町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862480.html",
+      "cache_key": "detail-kinki-862480.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "加古川市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862490.html",
+      "cache_key": "detail-kinki-862490.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "淀川河川敷十三エリアかわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862600.html",
+      "cache_key": "detail-kinki-862600.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "淀川河川敷枚方エリアかわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862610.html",
+      "cache_key": "detail-kinki-862610.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "八幡市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862620.html",
+      "cache_key": "detail-kinki-862620.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "伏見地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862630.html",
+      "cache_key": "detail-kinki-862630.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "市堀川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862640.html",
+      "cache_key": "detail-kinki-862640.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "日高川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862760.html",
+      "cache_key": "detail-kinki-862760.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "野洲市MIZBEステーションかわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862770.html",
+      "cache_key": "detail-kinki-862770.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "二見地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki/862780.html",
+      "cache_key": "detail-kinki-862780.html",
+      "region": "kinki",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kinki.html",
+      "index_labels": [
+        "千里川土手原田地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/izuwa_gawa.html",
+      "cache_key": "detail-chugoku-izuwa_gawa.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "出羽川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/asahi_gawa.html",
+      "cache_key": "detail-chugoku-asahi_gawa.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "旭川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/871101.html",
+      "cache_key": "detail-chugoku-871101.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "天満川・旧太田川（本川）・元安川地区及び京橋川・猿猴川地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/togochi.html",
+      "cache_key": "detail-chugoku-togochi.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "とごうちかわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/huru_kawa.html",
+      "cache_key": "detail-chugoku-huru_kawa.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "古川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/871130.html",
+      "cache_key": "detail-chugoku-871130.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "三次市三川合流部かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/otake_waki.html",
+      "cache_key": "detail-chugoku-otake_waki.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "大竹和木かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/shinbashi.html",
+      "cache_key": "detail-chugoku-shinbashi.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "新橋地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/yuhigaoka.html",
+      "cache_key": "detail-chugoku-yuhigaoka.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "夕日ヶ丘地区中海かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/wake_cho.html",
+      "cache_key": "detail-chugoku-wake_cho.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "和気町かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/871870.html",
+      "cache_key": "detail-chugoku-871870.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "千代田地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/872070.html",
+      "cache_key": "detail-chugoku-872070.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "中海・錦海かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/872080.html",
+      "cache_key": "detail-chugoku-872080.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "木次地区斐伊川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/872240.html",
+      "cache_key": "detail-chugoku-872240.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "宍道湖・大橋川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/872370.html",
+      "cache_key": "detail-chugoku-872370.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "小田川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/872500.html",
+      "cache_key": "detail-chugoku-872500.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "益田市高津川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/872510.html",
+      "cache_key": "detail-chugoku-872510.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "矢掛町小田川（嵐山）かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/872790.html",
+      "cache_key": "detail-chugoku-872790.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "とくぢ佐波川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/872800.html",
+      "cache_key": "detail-chugoku-872800.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "巴峡三次かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku/872810.html",
+      "cache_key": "detail-chugoku-872810.html",
+      "region": "chugoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/chugoku.html",
+      "index_labels": [
+        "小瀬地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/881160.html",
+      "cache_key": "detail-shikoku-881160.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "今切川百石須地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/kuwano_gawa.html",
+      "cache_key": "detail-shikoku-kuwano_gawa.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "桑野川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/881180.html",
+      "cache_key": "detail-shikoku-881180.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "内町・新町地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/881190.html",
+      "cache_key": "detail-shikoku-881190.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "芝生地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/881200.html",
+      "cache_key": "detail-shikoku-881200.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "三庄地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/hatanomae.html",
+      "cache_key": "detail-shikoku-hatanomae.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "畑の前地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/ejiri.html",
+      "cache_key": "detail-shikoku-ejiri.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "江尻地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/881880.html",
+      "cache_key": "detail-shikoku-881880.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "那賀川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/882090.html",
+      "cache_key": "detail-shikoku-882090.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "重信川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/882250.html",
+      "cache_key": "detail-shikoku-882250.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "肱川かわまちづくり（第１期）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/882380.html",
+      "cache_key": "detail-shikoku-882380.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "早明浦ダム周辺地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/882420.html",
+      "cache_key": "detail-shikoku-882420.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "波川地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/882820.html",
+      "cache_key": "detail-shikoku-882820.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "四万十川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/882830.html",
+      "cache_key": "detail-shikoku-882830.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "中筋川流域かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/882980.html",
+      "cache_key": "detail-shikoku-882980.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "吉野川上流かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku/882990.html",
+      "cache_key": "detail-shikoku-882990.html",
+      "region": "shikoku",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/shikoku.html",
+      "index_labels": [
+        "石手川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/naka_gawa.html",
+      "cache_key": "detail-kyushu_okinawa-naka_gawa.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "那珂川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891240.html",
+      "cache_key": "detail-kyushu_okinawa-891240.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "北九州かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891242.html",
+      "cache_key": "detail-kyushu_okinawa-891242.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "北九州かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891243.html",
+      "cache_key": "detail-kyushu_okinawa-891243.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "北九州かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/onga_gawa_yamaga.html",
+      "cache_key": "detail-kyushu_okinawa-onga_gawa_yamaga.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "遠賀川山鹿地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/oto.html",
+      "cache_key": "detail-kyushu_okinawa-oto.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "大任地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/funagoya.html",
+      "cache_key": "detail-kyushu_okinawa-funagoya.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "船小屋地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/miyanojin.html",
+      "cache_key": "detail-kyushu_okinawa-miyanojin.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "宮ノ陣地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/komanaki.html",
+      "cache_key": "detail-kyushu_okinawa-komanaki.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "駒鳴地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/niji.html",
+      "cache_key": "detail-kyushu_okinawa-niji.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "尼寺地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/momonokawa.html",
+      "cache_key": "detail-kyushu_okinawa-momonokawa.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "桃川地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/kakobu.html",
+      "cache_key": "detail-kyushu_okinawa-kakobu.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "河口部地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891330.html",
+      "cache_key": "detail-kyushu_okinawa-891330.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "天満・永昌地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891340.html",
+      "cache_key": "detail-kyushu_okinawa-891340.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "淋地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/yamaga.html",
+      "cache_key": "detail-kyushu_okinawa-yamaga.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "山鹿地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/mifune.html",
+      "cache_key": "detail-kyushu_okinawa-mifune.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "御船地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/kumamoto_eki_shuhen.html",
+      "cache_key": "detail-kyushu_okinawa-kumamoto_eki_shuhen.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "熊本駅周辺かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891380.html",
+      "cache_key": "detail-kyushu_okinawa-891380.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "高瀬地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891390.html",
+      "cache_key": "detail-kyushu_okinawa-891390.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "甲佐地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891400.html",
+      "cache_key": "detail-kyushu_okinawa-891400.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "新萩原橋周辺地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/urakawa.html",
+      "cache_key": "detail-kyushu_okinawa-urakawa.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "裏川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/hita.html",
+      "cache_key": "detail-kyushu_okinawa-hita.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "日田地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891430.html",
+      "cache_key": "detail-kyushu_okinawa-891430.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "五ヶ瀬川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/yuda.html",
+      "cache_key": "detail-kyushu_okinawa-yuda.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "湯田地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891450.html",
+      "cache_key": "detail-kyushu_okinawa-891450.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "神代川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/mukoda.html",
+      "cache_key": "detail-kyushu_okinawa-mukoda.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "向田地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/yuno.html",
+      "cache_key": "detail-kyushu_okinawa-yuno.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "湯之尾地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/tagawa.html",
+      "cache_key": "detail-kyushu_okinawa-tagawa.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "田川地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/miyakonojo.html",
+      "cache_key": "detail-kyushu_okinawa-miyakonojo.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "都城地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891670.html",
+      "cache_key": "detail-kyushu_okinawa-891670.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "川内川水系かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/aira.html",
+      "cache_key": "detail-kyushu_okinawa-aira.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "吾平地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/suwa_gawa.html",
+      "cache_key": "detail-kyushu_okinawa-suwa_gawa.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "諏訪川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/koura_gawa.html",
+      "cache_key": "detail-kyushu_okinawa-koura_gawa.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "高良川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/kase_gawa_dam.html",
+      "cache_key": "detail-kyushu_okinawa-kase_gawa_dam.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "嘉瀬川ダム地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/891910.html",
+      "cache_key": "detail-kyushu_okinawa-891910.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "球磨川・坂本地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892100.html",
+      "cache_key": "detail-kyushu_okinawa-892100.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "遠賀川中間地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892110.html",
+      "cache_key": "detail-kyushu_okinawa-892110.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "菊池市かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892120.html",
+      "cache_key": "detail-kyushu_okinawa-892120.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "芹川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892130.html",
+      "cache_key": "detail-kyushu_okinawa-892130.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "玉来川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892260.html",
+      "cache_key": "detail-kyushu_okinawa-892260.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "山国川下流地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892270.html",
+      "cache_key": "detail-kyushu_okinawa-892270.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "大石かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892280.html",
+      "cache_key": "detail-kyushu_okinawa-892280.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "白川熊本市街部かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892290.html",
+      "cache_key": "detail-kyushu_okinawa-892290.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "球磨川・人吉地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892430.html",
+      "cache_key": "detail-kyushu_okinawa-892430.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "宇土走潟地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892440.html",
+      "cache_key": "detail-kyushu_okinawa-892440.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "本庄川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892520.html",
+      "cache_key": "detail-kyushu_okinawa-892520.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "大分川下流域かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892840.html",
+      "cache_key": "detail-kyushu_okinawa-892840.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "厳木川中島地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/892860.html",
+      "cache_key": "detail-kyushu_okinawa-892860.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "阿蘇立野ダム周辺かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/893000.html",
+      "cache_key": "detail-kyushu_okinawa-893000.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "飯塚地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/893010.html",
+      "cache_key": "detail-kyushu_okinawa-893010.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "山国川中流地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/893020.html",
+      "cache_key": "detail-kyushu_okinawa-893020.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "小丸川下流地区かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/893030.html",
+      "cache_key": "detail-kyushu_okinawa-893030.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "高山川かわまちづくり"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa/asahibashi.html",
+      "cache_key": "detail-kyushu_okinawa-asahibashi.html",
+      "region": "kyushu_okinawa",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map/kyushu_okinawa.html",
+      "index_labels": [
+        "旭橋地区かわまちづくり"
+      ]
+    }
+  ],
+  "held_candidates": [
+    {
+      "resource_url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/pdf/kawamachi_map_r7.pdf?260508",
+      "source_index": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/map.html",
+      "index_label": "PDF版はこちらからご確認いただけます→",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/report/press/content/002015643.pdf",
+      "source_index": "https://www.mlit.go.jp/report/press/mizukokudo04_hh_000312.html",
+      "index_label": "報道発表資料",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/report/press/content/002015644.pdf",
+      "source_index": "https://www.mlit.go.jp/report/press/mizukokudo04_hh_000312.html",
+      "index_label": "別紙１：かわまちづくり支援制度の概要",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/report/press/content/002015646.pdf",
+      "source_index": "https://www.mlit.go.jp/report/press/mizukokudo04_hh_000312.html",
+      "index_label": "別紙２：かわまちづくり計画新規登録箇所一覧、箇所図",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/report/press/content/002015648.pdf",
+      "source_index": "https://www.mlit.go.jp/report/press/mizukokudo04_hh_000312.html",
+      "index_label": "別紙３：かわまちづくり計画新規登録箇所の各概要",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/report/press/content/002015650.pdf",
+      "source_index": "https://www.mlit.go.jp/report/press/mizukokudo04_hh_000312.html",
+      "index_label": "別紙４：MIZBE ステーションの概要",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/report/press/content/002015651.pdf",
+      "source_index": "https://www.mlit.go.jp/report/press/mizukokudo04_hh_000312.html",
+      "index_label": "別紙５：MIZBE ステーションの登録箇所一覧、新規登録箇所の各概要",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/report/press/content/001903465.pdf",
+      "source_index": "https://www.mlit.go.jp/report/press/mizukokudo04_hh_000270.html",
+      "index_label": "報道発表資料",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/report/press/content/001758574.pdf",
+      "source_index": "https://www.mlit.go.jp/report/press/mizukokudo04_hh_000246.html",
+      "index_label": "報道発表資料",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "scope": "国土交通省 かわまちづくり 全国MAP",
+  "original_files": 305,
+  "original_bytes": 3116560,
+  "csv_rows": 0,
+  "archive_parts": 1,
+  "status_counts": {
+    "downloaded": 305,
+    "license_review": 2,
+    "failed": 4
+  },
+  "region_pages_saved": 9,
+  "indexed_unique_detail_urls": 297,
+  "details_saved": 292,
+  "detail_region_counts": {
+    "hokkaido": 27,
+    "tohoku": 31,
+    "kanto": 63,
+    "hokuriku": 17,
+    "chubu": 32,
+    "kinki": 33,
+    "chugoku": 20,
+    "shikoku": 16,
+    "kyushu_okinawa": 53
+  },
+  "registration_page_reported_count": 303,
+  "detail_coordinates_present": 288,
+  "coordinate_pair_occurrences": 303,
+  "deferred_document_urls": 9,
+  "detail_location_or_water_system_label_count": 292,
+  "detail_access_label_count": 292,
+  "detail_coordinate_label_count": 290,
+  "detail_experience_label_count": 289,
+  "detail_contact_label_count": 292,
+  "latest_notice_reported_total": 314
+}
