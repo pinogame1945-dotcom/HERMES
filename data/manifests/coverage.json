@@ -953,5 +953,20 @@
     "SurveyContent": 3904,
     "TerminalBuilding": 96
   },
-  "park_airport_gis_okayama_excluded_noncommercial": true
+  "park_airport_gis_okayama_excluded_noncommercial": true,
+  "normalization_v1": {
+    "schema_version": "1.0",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/v1/summary.json",
+    "records": 45283,
+    "datasets": 10,
+    "source_documents": 10897,
+    "raw_members_sha256_verified": 10897,
+    "english_text_records": 9404,
+    "coordinate_reference_records": 11279,
+    "candidate_groups": 699,
+    "automatic_cross_source_merges": 0,
+    "prefectures_with_records": 47,
+    "note": "Source listing/document records, not distinct tourist destinations. Separate derived layer; raw counters unchanged."
+  }
 }

@@ -2,9 +2,21 @@
 
 日本全国の観光資源を収集・保存し、英語圏向け観光サービスの基礎とするデータプロジェクト。
 
-## 現在の段階: 原本収集
+## 現在の段階: 原本収集・正規化（v1）
 
 累計（2026-12-30、`data/manifests/coverage.json`）：原本 15,605 ファイル、770,287,368 バイト、CSVデータ行 192,044 行。
+
+### 正規化 v1（2026-12-30）
+
+原本は保持し、別レイヤー `data/normalized/v1/` に10系統・45,283レコードを生成した。公式英語本文9,404件、出典原本10,897件（SHA-256照合済み）、横断名寄せ候補699組。47都道府県の掲載を含む。観光地・解説文・地域・ルート・文化財・過去の施設情報を区別し、実際の一意観光地数はまだ確定していない。
+
+仕様・未処理領域は [docs/NORMALIZATION.md](docs/NORMALIZATION.md)、件数と成果物SHA-256は [summary.json](data/normalized/v1/summary.json) を参照。原本にない英語名称・住所・座標は補完していない。自動横断統合は0件。自治体現行CSV/XLSX・大型GIS等は今後の対象。
+
+```bash
+python scripts/normalize_v1.py --out data/normalized/rebuilt
+python scripts/verify_normalized_v1.py --out data/normalized/rebuilt --verify-raw
+```
+
 
 - `catalog/prefectures.json` — 47都道府県の一次調査台帳（全自治体を網羅したものではない）
 - `catalog/*_discovery.json` — 各公式カタログのデータセット・リソース・利用条件

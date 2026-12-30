@@ -1,0 +1,761 @@
+{
+  "archive_manifest_inventory": {
+    "agri_heritage": {
+      "downloaded": 3,
+      "manifest_records": 227,
+      "verified_and_read": 0
+    },
+    "candidate_round": {
+      "downloaded": 316,
+      "manifest_records": 395,
+      "verified_and_read": 0
+    },
+    "culture_supplement": {
+      "downloaded": 54,
+      "manifest_records": 58,
+      "verified_and_read": 47
+    },
+    "designated_nature": {
+      "downloaded": 49,
+      "manifest_records": 168,
+      "verified_and_read": 0
+    },
+    "disaster_lore": {
+      "downloaded": 6,
+      "manifest_records": 6,
+      "verified_and_read": 2
+    },
+    "forest_tourism": {
+      "downloaded": 192,
+      "manifest_records": 192,
+      "verified_and_read": 188
+    },
+    "gsi_landforms": {
+      "downloaded": 20,
+      "manifest_records": 21,
+      "verified_and_read": 10
+    },
+    "heritage_catalog": {
+      "downloaded": 449,
+      "manifest_records": 449,
+      "verified_and_read": 449
+    },
+    "heritage_stories": {
+      "downloaded": 308,
+      "manifest_records": 727,
+      "verified_and_read": 0
+    },
+    "historic_places": {
+      "downloaded": 352,
+      "manifest_records": 794,
+      "verified_and_read": 92
+    },
+    "ibaraki_supplement": {
+      "downloaded": 13,
+      "manifest_records": 15,
+      "verified_and_read": 0
+    },
+    "industry_round": {
+      "downloaded": 300,
+      "manifest_records": 316,
+      "verified_and_read": 0
+    },
+    "industry_supplement": {
+      "downloaded": 194,
+      "manifest_records": 631,
+      "verified_and_read": 0
+    },
+    "kawamachi": {
+      "downloaded": 305,
+      "manifest_records": 320,
+      "verified_and_read": 292
+    },
+    "kcloud": {
+      "downloaded": 393,
+      "manifest_records": 393,
+      "verified_and_read": 393
+    },
+    "lighthouses": {
+      "downloaded": 15,
+      "manifest_records": 18,
+      "verified_and_read": 0
+    },
+    "local_experience": {
+      "downloaded": 151,
+      "manifest_records": 273,
+      "verified_and_read": 0
+    },
+    "marine_round": {
+      "downloaded": 80,
+      "manifest_records": 87,
+      "verified_and_read": 0
+    },
+    "marine_tourism": {
+      "downloaded": 3,
+      "manifest_records": 4,
+      "verified_and_read": 0
+    },
+    "municipal_batch": {
+      "downloaded": 570,
+      "manifest_records": 1558,
+      "verified_and_read": 0
+    },
+    "national_park_tourism": {
+      "downloaded": 225,
+      "manifest_records": 237,
+      "verified_and_read": 35
+    },
+    "nature_round": {
+      "downloaded": 78,
+      "manifest_records": 83,
+      "verified_and_read": 0
+    },
+    "park_airport_gis": {
+      "downloaded": 47,
+      "manifest_records": 48,
+      "verified_and_read": 0
+    },
+    "satoyama": {
+      "downloaded": 565,
+      "manifest_records": 567,
+      "verified_and_read": 0
+    },
+    "tagengo_detail_01": {
+      "downloaded": 800,
+      "manifest_records": 800,
+      "verified_and_read": 800
+    },
+    "tagengo_detail_02": {
+      "downloaded": 1000,
+      "manifest_records": 1000,
+      "verified_and_read": 1000
+    },
+    "tagengo_detail_03": {
+      "downloaded": 1000,
+      "manifest_records": 1000,
+      "verified_and_read": 1000
+    },
+    "tagengo_detail_04": {
+      "downloaded": 1000,
+      "manifest_records": 1000,
+      "verified_and_read": 1000
+    },
+    "tagengo_detail_05": {
+      "downloaded": 999,
+      "manifest_records": 1000,
+      "verified_and_read": 999
+    },
+    "tagengo_detail_06": {
+      "downloaded": 1000,
+      "manifest_records": 1000,
+      "verified_and_read": 1000
+    },
+    "tagengo_detail_07": {
+      "downloaded": 1000,
+      "manifest_records": 1000,
+      "verified_and_read": 1000
+    },
+    "tagengo_detail_08": {
+      "downloaded": 997,
+      "manifest_records": 1000,
+      "verified_and_read": 997
+    },
+    "tagengo_detail_09": {
+      "downloaded": 1000,
+      "manifest_records": 1000,
+      "verified_and_read": 1000
+    },
+    "tagengo_detail_10": {
+      "downloaded": 422,
+      "manifest_records": 422,
+      "verified_and_read": 422
+    },
+    "tourism_organizations": {
+      "downloaded": 7,
+      "manifest_records": 348,
+      "verified_and_read": 0
+    },
+    "tourism_routes": {
+      "downloaded": 197,
+      "manifest_records": 198,
+      "verified_and_read": 151
+    },
+    "water_heritage": {
+      "downloaded": 88,
+      "manifest_records": 195,
+      "verified_and_read": 20
+    },
+    "water_source_forests": {
+      "downloaded": 101,
+      "manifest_records": 105,
+      "verified_and_read": 0
+    },
+    "water_towns": {
+      "downloaded": 112,
+      "manifest_records": 121,
+      "verified_and_read": 0
+    }
+  },
+  "artifacts": [
+    {
+      "bytes": 113959,
+      "path": "tagengo-records-01.zip",
+      "records": 2000,
+      "sha256": "fb3bd00bfce972cbd9b747e42dd7385f9df22e0b8930923d55465107e8760517"
+    },
+    {
+      "bytes": 117008,
+      "path": "tagengo-records-02.zip",
+      "records": 2000,
+      "sha256": "1ef52bb28ca9b50cb41fd74c45d9e310e573de4333ec4c4beafcbec51e6bf104"
+    },
+    {
+      "bytes": 114418,
+      "path": "tagengo-records-03.zip",
+      "records": 2000,
+      "sha256": "7ad26be8c574ee7ca6da1a81b1d36d5e8cefa1b5d6d63633c435ab29a23ca124"
+    },
+    {
+      "bytes": 114523,
+      "path": "tagengo-records-04.zip",
+      "records": 2000,
+      "sha256": "9b427f9753f822bd3c65a95416a7ceca380e82deb2ebe3ab8d09f67016da920f"
+    },
+    {
+      "bytes": 77346,
+      "path": "tagengo-records-05.zip",
+      "records": 1310,
+      "sha256": "0e9829a2b827058c068b94cd21fd5b1d81a674327d0deb1d86317c54d4d1ef08"
+    },
+    {
+      "bytes": 449686,
+      "path": "tagengo-texts-01.zip",
+      "records": 500,
+      "sha256": "4145f237cfc53ce6c0adc21eb3aa1d7b9550419b38400e258390a26bec2ffa65"
+    },
+    {
+      "bytes": 503931,
+      "path": "tagengo-texts-02.zip",
+      "records": 500,
+      "sha256": "3ba050b5d56ba4b8cf0daf0c7e4655c4fafd1800fb206920c3bc1d9efe5376bf"
+    },
+    {
+      "bytes": 483428,
+      "path": "tagengo-texts-03.zip",
+      "records": 500,
+      "sha256": "1e377a0239a265d61af73830a9217eaafdc00c6c4f76bf6a623af2da048b3f4f"
+    },
+    {
+      "bytes": 518592,
+      "path": "tagengo-texts-04.zip",
+      "records": 500,
+      "sha256": "ce2a6ec3309916d5497cbb5d141dc70a6171bbb66386e07e2b49be2eb416b9d5"
+    },
+    {
+      "bytes": 576115,
+      "path": "tagengo-texts-05.zip",
+      "records": 500,
+      "sha256": "e94dc526585ed0fa1b7403e5a9a6009bc20c9c46be80aafa1d5c0d054c9a3dce"
+    },
+    {
+      "bytes": 642840,
+      "path": "tagengo-texts-06.zip",
+      "records": 500,
+      "sha256": "bab50891563ad87c49030a6542c654d154d7d85981e9b053973665d0095bd90a"
+    },
+    {
+      "bytes": 613744,
+      "path": "tagengo-texts-07.zip",
+      "records": 500,
+      "sha256": "0c7b9d21e6181ac066d3b9d9d46d75831a6cb9960d9e7f01a48de110274104c1"
+    },
+    {
+      "bytes": 529164,
+      "path": "tagengo-texts-08.zip",
+      "records": 500,
+      "sha256": "797ca4bb2926923e2c3905bd3d445f2b4079244803433bc50d463f68e0130b6b"
+    },
+    {
+      "bytes": 492074,
+      "path": "tagengo-texts-09.zip",
+      "records": 500,
+      "sha256": "c4a9dd9fa99c64602bac84ee87d0030df24a84156dd94591dc3335688508d8ee"
+    },
+    {
+      "bytes": 670192,
+      "path": "tagengo-texts-10.zip",
+      "records": 500,
+      "sha256": "8e54e42376bde8f463cf663614af004583369e28abb876ae19038087c2ca972e"
+    },
+    {
+      "bytes": 726400,
+      "path": "tagengo-texts-11.zip",
+      "records": 500,
+      "sha256": "4831d54fd787813a53fa68f597f45fd04cc6b953c6615530d427ad11315383c3"
+    },
+    {
+      "bytes": 672288,
+      "path": "tagengo-texts-12.zip",
+      "records": 500,
+      "sha256": "5e03571fb5d9243da12651d0fa4d62ffd439d4a181d31e4649367dafea7923b8"
+    },
+    {
+      "bytes": 663423,
+      "path": "tagengo-texts-13.zip",
+      "records": 500,
+      "sha256": "a9fd24061c8cf64dab294516fe95c83e7a13f9077d1480731ff279410905e8ce"
+    },
+    {
+      "bytes": 663946,
+      "path": "tagengo-texts-14.zip",
+      "records": 500,
+      "sha256": "ca2f00d445e20e462811696b8c12e94bbe1edbc2d508ca63d89401587da3c851"
+    },
+    {
+      "bytes": 713945,
+      "path": "tagengo-texts-15.zip",
+      "records": 500,
+      "sha256": "ad947b8e427bbc92ca17aac2c51ba5fd0806dff00b4f98a181681b3bb3149d64"
+    },
+    {
+      "bytes": 781133,
+      "path": "tagengo-texts-16.zip",
+      "records": 500,
+      "sha256": "5dce57d5c304cbfd315eff248c6b1745e35a9729afd0e015b4f5f2ab9a1f0745"
+    },
+    {
+      "bytes": 793591,
+      "path": "tagengo-texts-17.zip",
+      "records": 500,
+      "sha256": "9cb879d4f767806ca153d17b3c5cfbc171a7b0b0bfc48e31d36230a335ba9678"
+    },
+    {
+      "bytes": 788741,
+      "path": "tagengo-texts-18.zip",
+      "records": 500,
+      "sha256": "5d7c66a832a7f4ed05df307776e2ebdfb36a8844fcb3343fd474d3ec52ea9f28"
+    },
+    {
+      "bytes": 481978,
+      "path": "tagengo-texts-19.zip",
+      "records": 310,
+      "sha256": "335c45cc8dc22684e101fc89c90a210b56326e77f10af78421b7712b5d9aa4d1"
+    },
+    {
+      "bytes": 52676,
+      "path": "national_park_spots-records-01.zip",
+      "records": 1164,
+      "sha256": "190fd23a41c9cb215ee5fa051e7de942b87500511c06e8c8b89c860869ea9e9c"
+    },
+    {
+      "bytes": 48020,
+      "path": "national_park_spots-texts-01.zip",
+      "records": 500,
+      "sha256": "c68a2824a38f1b7bbd240ee2cdd0b4f61f8c379d61812edab83f90bc6ee89593"
+    },
+    {
+      "bytes": 50438,
+      "path": "national_park_spots-texts-02.zip",
+      "records": 500,
+      "sha256": "d49e115854f1afde2b219d81c5ab4473ce4a6a4f758561de747f2d6b41bc242a"
+    },
+    {
+      "bytes": 17773,
+      "path": "national_park_spots-texts-03.zip",
+      "records": 164,
+      "sha256": "68977856a8fd8ef4907f787f4f491c324f240d31ee08231ca367432b43679f78"
+    },
+    {
+      "bytes": 11841,
+      "path": "forest_recreation-records-01.zip",
+      "records": 94,
+      "sha256": "d90ff7b13324a5490890e8ef2168d753835b8cf0a81ec9a379c0100a1b75c2b8"
+    },
+    {
+      "bytes": 241657,
+      "path": "forest_recreation-texts-01.zip",
+      "records": 94,
+      "sha256": "d1e62ffcaa139c16f70abcb404eef5e5aa2a02c7799db56d3d06a847c3f74d2a"
+    },
+    {
+      "bytes": 129080,
+      "path": "gsi_landforms-records-01.zip",
+      "records": 2000,
+      "sha256": "a3c9fe6b829d198c254a394adfbe66802e94d42f4b74f9e47ea852f9bccb3f8c"
+    },
+    {
+      "bytes": 127335,
+      "path": "gsi_landforms-records-02.zip",
+      "records": 1923,
+      "sha256": "79044cf7076a298ca9b1b381f40f914ee073092ddecbb60583702074e43919e8"
+    },
+    {
+      "bytes": 139332,
+      "path": "disaster_monument-records-01.zip",
+      "records": 2000,
+      "sha256": "61f031d4a2497c33425c4f045933668d9fcba4f1b82ca626699de16ecc424666"
+    },
+    {
+      "bytes": 36531,
+      "path": "disaster_monument-records-02.zip",
+      "records": 523,
+      "sha256": "037c69e6bbb96be9b00770108a73da53a9f38d4c4a14d4d4e645179379459892"
+    },
+    {
+      "bytes": 48068,
+      "path": "disaster_monument-texts-01.zip",
+      "records": 500,
+      "sha256": "731bcfcab9760a0c4c3bd0b513a68dc3f145bae52d01398b5602d99793a09583"
+    },
+    {
+      "bytes": 58504,
+      "path": "disaster_monument-texts-02.zip",
+      "records": 500,
+      "sha256": "9046940877b803976ffca82b4a0ac34666a9d7006a3276b7727a0e359fb9f7e4"
+    },
+    {
+      "bytes": 51899,
+      "path": "disaster_monument-texts-03.zip",
+      "records": 500,
+      "sha256": "9155fc400387a5552aa47f54738e002fc280c3d6ee3ddb94dc5b98bf388d98f9"
+    },
+    {
+      "bytes": 48001,
+      "path": "disaster_monument-texts-04.zip",
+      "records": 500,
+      "sha256": "21156b27e341c5b038ab835a986eb7b707743730de8204145c0e3dcd6c6fb474"
+    },
+    {
+      "bytes": 51167,
+      "path": "disaster_monument-texts-05.zip",
+      "records": 500,
+      "sha256": "538280ad8a111b41737c3bb64e4b0dd17430cf86d7f5ed1f703f4efcdc0f0351"
+    },
+    {
+      "bytes": 3554,
+      "path": "disaster_monument-texts-06.zip",
+      "records": 23,
+      "sha256": "f752664054d499c66ac66a77e1d6c416361b7af06f0df5f45987c6c1b396eaf3"
+    },
+    {
+      "bytes": 21472,
+      "path": "kawamachi-records-01.zip",
+      "records": 292,
+      "sha256": "f41fe8dbc5cddd464cdb7d2b0c3e9a435f23aed19423b579e4f3a9b2700e76e7"
+    },
+    {
+      "bytes": 19710,
+      "path": "scenic_routes-records-01.zip",
+      "records": 149,
+      "sha256": "664b62ee4d5524ead3f676b7b8089009b81ea3fd94fdf7d61241627e78c97de9"
+    },
+    {
+      "bytes": 44502,
+      "path": "scenic_routes-texts-01.zip",
+      "records": 149,
+      "sha256": "d5f70abb6d0e057a70e7df1efc22d89f2ba13576cefacf4fc32f794115235771"
+    },
+    {
+      "bytes": 53442,
+      "path": "regional_cuisine-records-01.zip",
+      "records": 1365,
+      "sha256": "e1b4f59979f0c02952b6923f0f9de345d4fa5df366511e47ac2c70a6e9853d3d"
+    },
+    {
+      "bytes": 89052,
+      "path": "japan_heritage_components-records-01.zip",
+      "records": 2000,
+      "sha256": "cbffe380b58f945df8b5d7f9e5556df94db56ae67e473349254324992c9c8c84"
+    },
+    {
+      "bytes": 96091,
+      "path": "japan_heritage_components-records-02.zip",
+      "records": 2000,
+      "sha256": "0e14165e3090763c3f2df5a121dc70d9354df63aea728dd07ad3e34b239b3dc5"
+    },
+    {
+      "bytes": 36713,
+      "path": "japan_heritage_components-records-03.zip",
+      "records": 687,
+      "sha256": "2ed0375722dd22a52ebaa7870705c561dfb7cb988b0a256a46a0c77cedfdb5d1"
+    },
+    {
+      "bytes": 133521,
+      "path": "kcloud-records-01.zip",
+      "records": 2000,
+      "sha256": "1f1f286e492dcca77871342bc9736367247eb78236faeb5c2dd78cec7a4ed1b4"
+    },
+    {
+      "bytes": 132619,
+      "path": "kcloud-records-02.zip",
+      "records": 2000,
+      "sha256": "6c75c4f2d313004edd7f0beac147d4b720e350ab4c2845695888d2fa3a55030f"
+    },
+    {
+      "bytes": 129016,
+      "path": "kcloud-records-03.zip",
+      "records": 2000,
+      "sha256": "a30485d52fd2ac58474aa6054ce338d0550b5745dd63dee97835cc44556000d4"
+    },
+    {
+      "bytes": 135418,
+      "path": "kcloud-records-04.zip",
+      "records": 2000,
+      "sha256": "525718a7545b9f73b1dfdc6d899596c1d30a7f522f20734e54a60ad5ebc0d2cb"
+    },
+    {
+      "bytes": 126569,
+      "path": "kcloud-records-05.zip",
+      "records": 2000,
+      "sha256": "f4c381fee996519234234a10995188cad8e258a4337697326af68f849d48c6ad"
+    },
+    {
+      "bytes": 129301,
+      "path": "kcloud-records-06.zip",
+      "records": 2000,
+      "sha256": "012fce54893f77f578b4f48941983c6ba41744acc8fd4e7997b5185276418823"
+    },
+    {
+      "bytes": 130315,
+      "path": "kcloud-records-07.zip",
+      "records": 2000,
+      "sha256": "3822526b5796b3cedf3a2ec444a92ae3e311d9011ef0c1db73628a944188800c"
+    },
+    {
+      "bytes": 136116,
+      "path": "kcloud-records-08.zip",
+      "records": 2000,
+      "sha256": "78f6cb16e5d3f8a8579be6bae17aff9b71b7eb599f705677a7d4ae904b2c45ca"
+    },
+    {
+      "bytes": 135021,
+      "path": "kcloud-records-09.zip",
+      "records": 2000,
+      "sha256": "33d5ee182e483f57579d8945c0f51dd64b7db9539390ceec723d693568086268"
+    },
+    {
+      "bytes": 129166,
+      "path": "kcloud-records-10.zip",
+      "records": 2000,
+      "sha256": "0d8b948d51846174202a993841d61b22fe1b4f9abcdb008a1c84b129b1ff13de"
+    },
+    {
+      "bytes": 115624,
+      "path": "kcloud-records-11.zip",
+      "records": 1776,
+      "sha256": "53281c1b8702bcd9d78e913642c5cd8103e7acdf198be607e24e85424dbca7f5"
+    },
+    {
+      "bytes": 143251,
+      "path": "sources-01.zip",
+      "records": 1500,
+      "sha256": "6a5e382c99f679f13b7a446bb76fb7360aeaa0b830f72715691cf602f88133cc"
+    },
+    {
+      "bytes": 145889,
+      "path": "sources-02.zip",
+      "records": 1500,
+      "sha256": "eb334687854cf86f5ed5df37b87f412d053f742b0e28cf3e27263ee13e043af6"
+    },
+    {
+      "bytes": 144333,
+      "path": "sources-03.zip",
+      "records": 1500,
+      "sha256": "1812abc803dc86a3b40ad6e6e217b050eff123b9dc7e8a61779da157b7852773"
+    },
+    {
+      "bytes": 143524,
+      "path": "sources-04.zip",
+      "records": 1500,
+      "sha256": "330d5bf32aeea224ff1770528691e767d390419eb7e3b612cc83f2b5b26c1757"
+    },
+    {
+      "bytes": 143957,
+      "path": "sources-05.zip",
+      "records": 1500,
+      "sha256": "d0d778d55a758abe803004508045ce65655c5331ea0c53d1dd3f3c2867a83648"
+    },
+    {
+      "bytes": 143617,
+      "path": "sources-06.zip",
+      "records": 1500,
+      "sha256": "ed9114a19cde0ae7bcdb91201715263faf51a55782733078b79037a46bf00acb"
+    },
+    {
+      "bytes": 144208,
+      "path": "sources-07.zip",
+      "records": 1500,
+      "sha256": "4f22dade2cd6f4046b2ef127d3ea2dfc141aa80f56548049cb34d1d9da1ff3cb"
+    },
+    {
+      "bytes": 39155,
+      "path": "sources-08.zip",
+      "records": 397,
+      "sha256": "2a91eab3fc99493aab56886de46ea3ea37b8ec8d534642715f5e86f582a1ca34"
+    },
+    {
+      "bytes": 18147,
+      "path": "match-candidates.zip",
+      "records": 699,
+      "sha256": "6adfde03b30c580bbd097729e55c91a2970bddf0fb2145e1cf6ba72c236e2022"
+    }
+  ],
+  "automatic_cross_source_merges": 0,
+  "cross_source_match_candidate_groups": 699,
+  "datasets": {
+    "disaster_monument": {
+      "records": 2523,
+      "with_address": 2523,
+      "with_coordinate_references": 2523,
+      "with_english_text": 0,
+      "with_japanese_text": 2523,
+      "with_official_english_name": 0,
+      "with_prefecture": 2522
+    },
+    "forest_recreation": {
+      "records": 94,
+      "with_address": 91,
+      "with_coordinate_references": 0,
+      "with_english_text": 94,
+      "with_japanese_text": 94,
+      "with_official_english_name": 94,
+      "with_prefecture": 87
+    },
+    "gsi_landforms": {
+      "records": 3923,
+      "with_address": 3922,
+      "with_coordinate_references": 3922,
+      "with_english_text": 0,
+      "with_japanese_text": 0,
+      "with_official_english_name": 0,
+      "with_prefecture": 3923
+    },
+    "japan_heritage_components": {
+      "records": 4687,
+      "with_address": 4667,
+      "with_coordinate_references": 0,
+      "with_english_text": 0,
+      "with_japanese_text": 0,
+      "with_official_english_name": 0,
+      "with_prefecture": 4667
+    },
+    "kawamachi": {
+      "records": 292,
+      "with_address": 257,
+      "with_coordinate_references": 288,
+      "with_english_text": 0,
+      "with_japanese_text": 0,
+      "with_official_english_name": 0,
+      "with_prefecture": 257
+    },
+    "kcloud": {
+      "records": 21776,
+      "with_address": 19793,
+      "with_coordinate_references": 4397,
+      "with_english_text": 0,
+      "with_japanese_text": 0,
+      "with_official_english_name": 0,
+      "with_prefecture": 21776
+    },
+    "national_park_spots": {
+      "records": 1164,
+      "with_address": 1133,
+      "with_coordinate_references": 0,
+      "with_english_text": 0,
+      "with_japanese_text": 1164,
+      "with_official_english_name": 0,
+      "with_prefecture": 1088
+    },
+    "regional_cuisine": {
+      "records": 1365,
+      "with_address": 0,
+      "with_coordinate_references": 0,
+      "with_english_text": 0,
+      "with_japanese_text": 0,
+      "with_official_english_name": 0,
+      "with_prefecture": 1365
+    },
+    "scenic_routes": {
+      "records": 149,
+      "with_address": 0,
+      "with_coordinate_references": 149,
+      "with_english_text": 0,
+      "with_japanese_text": 149,
+      "with_official_english_name": 149,
+      "with_prefecture": 149
+    },
+    "tagengo": {
+      "records": 9310,
+      "with_address": 9310,
+      "with_coordinate_references": 0,
+      "with_english_text": 9310,
+      "with_japanese_text": 9310,
+      "with_official_english_name": 0,
+      "with_prefecture": 9310
+    }
+  },
+  "prefectures_present": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47"
+  ],
+  "raw_members_sha256_verified": 10897,
+  "records": 45283,
+  "schema_version": "1.0",
+  "source_documents": 10897,
+  "type_counts": {
+    "area": 386,
+    "food_culture": 1365,
+    "heritage_component": 4687,
+    "historical_listing": 21776,
+    "interpretive_text": 9310,
+    "natural_feature": 3923,
+    "park_listing": 1164,
+    "place": 2523,
+    "route": 149
+  }
+}
