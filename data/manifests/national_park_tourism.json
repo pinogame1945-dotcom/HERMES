@@ -1,0 +1,59 @@
+{
+  "scope": "環境省の全国国立公園の観光案内・見どころ・アクセス・モデルコース・英語概要、かおり風景100選、音風景の公式索引",
+  "original_files": 225,
+  "original_bytes": 12043060,
+  "csv_rows": 0,
+  "archive_parts": 3,
+  "status_counts": {
+    "scope_deferred": 11,
+    "downloaded": 225,
+    "failed": 1
+  },
+  "series_counts": {
+    "park_index": 1,
+    "sound_index": 1,
+    "scent_list": 1,
+    "english_index": 1,
+    "park_overview": 35,
+    "park_spot": 35,
+    "park_try": 34,
+    "park_access": 34,
+    "course_detail": 48,
+    "english_park": 35
+  },
+  "national_park_index_count": 35,
+  "japanese_park_overview_count": 35,
+  "japanese_overview_missing_ids": [],
+  "english_park_index_count": 35,
+  "english_park_overview_count": 35,
+  "english_overview_missing_ids": [],
+  "spot_pages": 35,
+  "spot_page_missing_ids": [],
+  "spot_listings": 1164,
+  "spot_categories": {
+    "海や川、水のある風景を楽しむ": 218,
+    "山や植物を楽しむ": 317,
+    "文化・くらしにふれる": 172,
+    "生き物に出会う": 105,
+    "公園でできる体験例を見る": 127,
+    "施設の場所を確認する": 221,
+    "知床の生き物": 4
+  },
+  "spot_entries_with_location_label": 1133,
+  "spot_slider_linked_modal_count": 1162,
+  "spot_unlinked_modal_count": 2,
+  "spot_nonmodal_slider_listings": 1,
+  "access_pages": 34,
+  "access_missing_ids": [
+    "setonaikai"
+  ],
+  "activity_pages": 34,
+  "activity_missing_ids": [
+    "hidakasanmyaku-erimo-tokachi"
+  ],
+  "model_course_detail_urls": 48,
+  "model_course_detail_distinct_titles": 48,
+  "scent_locations": 100,
+  "photo_metadata_records_source_only": 40,
+  "photo_metadata_parks_source_only": 35
+}
