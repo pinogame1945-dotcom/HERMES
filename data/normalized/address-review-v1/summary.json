@@ -1,0 +1,81 @@
+{
+  "address_candidate_groups_reviewed": 5006,
+  "address_candidate_observations_loaded": 14228,
+  "address_pair_observation_status": {
+    "address_only_or_insufficient_fields": 1295,
+    "different_catalog_equal_numeric_point_review": 524,
+    "different_catalog_equal_source_id_review": 301,
+    "different_point_or_crs_values": 3049,
+    "different_record_type": 703,
+    "same_catalog_different_source_ids": 1808,
+    "same_catalog_equal_source_id_review": 541,
+    "same_catalog_missing_equal_id": 4790,
+    "same_original_source_distinct_rows": 1191,
+    "verified_regional_catalogue_copy": 405
+  },
+  "artifacts": [
+    {
+      "bytes": 59511,
+      "member": "copies.jsonl",
+      "path": "resource-copies-001.zip",
+      "records": 453,
+      "sha256": "9bddb5541456317a605ef7c04f0fd310d349623138c9f013efdb6373374a142f"
+    },
+    {
+      "bytes": 16013,
+      "member": "membership.jsonl",
+      "path": "resource-copy-members-001.zip",
+      "records": 906,
+      "sha256": "da6ce2ad141d319bc236bca6537ad6b05df2350606f09ee1cdd0d3451bfa46d3"
+    },
+    {
+      "bytes": 1776,
+      "member": "proof.jsonl",
+      "path": "regional-projection-proof-001.zip",
+      "records": 12,
+      "sha256": "55fe3e520c051244c95f0820e0be4309d9584b0ba4823e610b095afc9cfe71b9"
+    },
+    {
+      "bytes": 68945,
+      "member": "review.jsonl",
+      "path": "address-review-001.zip",
+      "records": 3000,
+      "sha256": "45d0f950b855919d1b8a126ab743cd31105b27622997854750c21c6ff5623d32"
+    },
+    {
+      "bytes": 46692,
+      "member": "review.jsonl",
+      "path": "address-review-002.zip",
+      "records": 2006,
+      "sha256": "ec046cb65679f407497cbd0cbc8a74d6158e83fc720e9f18140865b120cc4f42"
+    },
+    {
+      "bytes": 2888,
+      "member": "sources.jsonl",
+      "path": "source-register-001.zip",
+      "records": 14,
+      "sha256": "610bbb5caa08122677a1ef324b3864ca0e9878b3656542e8628b6db05b161771"
+    }
+  ],
+  "base_entity_layer": "entity-master-v3",
+  "linked_source_nodes": 906,
+  "listing_entities_modified": 0,
+  "normalized_archives_sha256_verified": 47,
+  "normalized_records_scanned": 178979,
+  "physical_place_merges": 0,
+  "raw_projection_evidence_observations": 906,
+  "regional_projection_pairs_verified": 12,
+  "regional_raw_sources_verified": 14,
+  "regional_resource_copies_by_catalogue_kind": {
+    "cultural_property": 356,
+    "tourism": 97
+  },
+  "review_group_status": {
+    "reviewed_address_evidence_not_resolved": 4611,
+    "verified_regional_copy_all_live_nodes": 328,
+    "verified_regional_copy_partial_other_nodes_open": 67
+  },
+  "schema_version": "address-review-v1-regional-copy",
+  "source_register_archives_sha256_verified": 10,
+  "verified_regional_resource_copies": 453
+}

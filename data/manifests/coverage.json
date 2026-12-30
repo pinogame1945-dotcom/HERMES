@@ -1215,5 +1215,46 @@
     "snapshot": "2026-12-30",
     "summary_path": "data/normalized/entity-master-v3/summary.json",
     "note": "Opaque official resource URL exact-ID same-catalog delta; example quality holds must be excluded from publication views. Historical counts include holds; not unique physical destinations."
+  },
+  "address_review_v1": {
+    "address_candidate_groups_reviewed": 5006,
+    "address_candidate_observations_loaded": 14228,
+    "address_pair_observation_status": {
+      "address_only_or_insufficient_fields": 1295,
+      "different_catalog_equal_numeric_point_review": 524,
+      "different_catalog_equal_source_id_review": 301,
+      "different_point_or_crs_values": 3049,
+      "different_record_type": 703,
+      "same_catalog_different_source_ids": 1808,
+      "same_catalog_equal_source_id_review": 541,
+      "same_catalog_missing_equal_id": 4790,
+      "same_original_source_distinct_rows": 1191,
+      "verified_regional_catalogue_copy": 405
+    },
+    "base_entity_layer": "entity-master-v3",
+    "linked_source_nodes": 906,
+    "listing_entities_modified": 0,
+    "normalized_archives_sha256_verified": 47,
+    "normalized_records_scanned": 178979,
+    "physical_place_merges": 0,
+    "raw_projection_evidence_observations": 906,
+    "regional_projection_pairs_verified": 12,
+    "regional_raw_sources_verified": 14,
+    "regional_resource_copies_by_catalogue_kind": {
+      "cultural_property": 356,
+      "tourism": 97
+    },
+    "review_group_status": {
+      "reviewed_address_evidence_not_resolved": 4611,
+      "verified_regional_copy_all_live_nodes": 328,
+      "verified_regional_copy_partial_other_nodes_open": 67
+    },
+    "schema_version": "address-review-v1-regional-copy",
+    "source_register_archives_sha256_verified": 10,
+    "verified_regional_resource_copies": 453,
+    "snapshot": "2026-12-31",
+    "summary_path": "data/normalized/address-review-v1/summary.json",
+    "remaining_address_groups_with_open_nodes": 4678,
+    "note": "Regional catalogue copy projection is separate from existing entity and physical-location masters. Full common-column CSV proof; 453 relations include rows outside exact-address queue. No inferred coordinates, no unique POI count."
   }
 }
