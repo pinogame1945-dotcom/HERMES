@@ -1,8 +1,8 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 3872,
-  "original_bytes": 383589468,
-  "csv_rows": 185188,
+  "original_files": 4224,
+  "original_bytes": 408997188,
+  "csv_rows": 189499,
   "regional_originals": 662,
   "regional_counts": {
     "01": 1,
@@ -410,5 +410,34 @@
   "local_experience_kanto_experience_listings": 228,
   "local_experience_kanto_prefecture_pages": 10,
   "local_experience_sixth_listing_date_rows": 2653,
-  "local_experience_archive_parts": 11
+  "local_experience_archive_parts": 11,
+  "historic_places_original_files": 352,
+  "historic_places_original_bytes": 25407720,
+  "historic_places_csv_rows": 4311,
+  "historic_places_historic_road_ids": 114,
+  "historic_places_preservation_district_rows": 131,
+  "historic_places_district_source_duplicate_numbers": [
+    102
+  ],
+  "historic_places_district_source_missing_numbers": [
+    101
+  ],
+  "historic_places_cultural_landscape_count": 74,
+  "historic_places_history_city_index_links": 102,
+  "historic_places_history_city_details": 102,
+  "historic_places_history_priority_zone_rows": 164,
+  "historic_places_history_building_rows": 2039,
+  "historic_places_history_project_rows": 2224,
+  "historic_places_multilingual_index_pages": 131,
+  "historic_places_multilingual_prefectures": 47,
+  "historic_places_multilingual_listing_occurrences": 10592,
+  "historic_places_multilingual_unique_detail_urls": 9314,
+  "historic_places_multilingual_detail_files": 92,
+  "historic_places_multilingual_detail_prefectures": 46,
+  "historic_places_multilingual_zero_result_prefectures": [
+    "茨城県"
+  ],
+  "historic_places_multilingual_workbook_rows_source_only": 9418,
+  "historic_places_archive_parts": 19,
+  "historic_places_history_city_historic_character_rows": 913
 }

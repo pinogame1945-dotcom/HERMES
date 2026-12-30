@@ -1,0 +1,52 @@
+{
+  "original_files": 352,
+  "original_bytes": 25407720,
+  "csv_rows": 4311,
+  "status_counts": {
+    "downloaded": 352,
+    "prior_exact_bytes": 10,
+    "failed": 11,
+    "license_review": 6,
+    "scope_deferred": 415
+  },
+  "format_counts": {
+    "CSV": 9,
+    "XLSX": 1,
+    "HTML": 340,
+    "PDF": 2
+  },
+  "series_counts": {
+    "municipal_history": 10,
+    "historic_culture": 5,
+    "history_city_index": 11,
+    "multilingual_index": 132,
+    "history_city_detail": 102,
+    "multilingual_detail": 92
+  },
+  "historic_road_ids": 114,
+  "preservation_district_rows": 131,
+  "district_source_duplicate_numbers": [
+    102
+  ],
+  "district_source_missing_numbers": [
+    101
+  ],
+  "cultural_landscape_count": 74,
+  "history_city_index_links": 102,
+  "history_city_details": 102,
+  "history_priority_zone_rows": 164,
+  "history_building_rows": 2039,
+  "history_project_rows": 2224,
+  "multilingual_index_pages": 131,
+  "multilingual_prefectures": 47,
+  "multilingual_listing_occurrences": 10592,
+  "multilingual_unique_detail_urls": 9314,
+  "multilingual_detail_files": 92,
+  "multilingual_detail_prefectures": 46,
+  "multilingual_zero_result_prefectures": [
+    "茨城県"
+  ],
+  "multilingual_workbook_rows_source_only": 9418,
+  "archive_parts": 19,
+  "history_city_historic_character_rows": 913
+}

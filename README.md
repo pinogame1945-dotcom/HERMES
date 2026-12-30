@@ -4,7 +4,7 @@
 
 ## 現在の段階: 原本収集
 
-累計（2026-12-30、`data/manifests/coverage.json`）：原本 3,872 ファイル、383,589,468 バイト、CSVデータ行 185,188 行。
+累計（2026-12-30、`data/manifests/coverage.json`）：原本 4,224 ファイル、408,997,188 バイト、CSVデータ行 189,499 行。
 
 - `catalog/prefectures.json` — 47都道府県の一次調査台帳（全自治体を網羅したものではない）
 - `catalog/*_discovery.json` — 各公式カタログのデータセット・リソース・利用条件
@@ -25,6 +25,7 @@
 - `data/archives/industry_round/` — 農林水産省GI登録一覧と全183登録番号の詳細（消除3件を含む）、農泊地域別一覧（8地域ブロック、666掲載行。沖縄は未取得）、国税庁の酒類GI指定一覧・生産基準、地域別酒蔵マップのHTML索引・一部法人番号／施設一覧、三重県・栃木県等の工芸・農業体験CSV。画像・地図PDF・ボトルラベル等は取得対象外。全国の酒蔵・観光施設数ではない。原本単位の証跡は `data/manifests/industry_round_records.zip`、未取得候補は `catalog/industry_round_sources.json` を参照。
 - `data/archives/industry_supplement/`、`data/raw/regional/okinawa_crafts/` — 国交省のインフラツーリズム一覧（491掲載、都道府県タグ・タイトル・サブタイトルの組合せ482）と全国インフラ施設108掲載・全108詳細HTML、明治期公共土木施設292掲載、農水省の世界かんがい施設遺産60施設索引・水土里の足跡65リンク中64詳細、農村活性化事例、岡山県工芸品索引、沖縄県の工芸品GIS3原本・116地物（旧指定情報、主要生産地域の参考データ）。原本別証跡は `data/manifests/industry_supplement_records.zip`、権利確認待ち・取得不能・画像混在懸念の候補は `catalog/industry_supplement_sources.json` とマニフェストを参照。掲載件数・地物数は固有観光地数や現在の見学可能数ではない。
 - `data/archives/local_experience/` — 農水省・地方農政局の農林漁業体験・食品工場見学索引（関東10都県228掲載）、林野庁の森林サービス産業60地域、水産庁の海業推進109地区・実証10地区・モデル12地区、六次産業化認定計画一覧223ページ（認定年月で始まる抽出テキスト行2,653。全認定件数との一致は未照合）、地方卸売市場44都道府県分・中央卸売市場一覧、自治体の直売所・地産地消・農業体験・工芸関連45原本。原本・利用条件証跡・SHA-256は `data/manifests/local_experience_records.zip`、候補は `catalog/local_experience_sources.json` と `catalog/local_experience_discovery.json`。画像・埋込図形混在5原本を含む権利確認待ちは未保存。掲載・計画・市場件数は観光地数や一般見学可能数ではない。
+- `data/archives/historic_places/` — 文化庁の歴史の道百選114件、重要文化的景観74件、重伝建131地区一覧（既取得原本とSHA一致、原典番号102重複・101欠番を確認）。国総研の歴まち102都市詳細・歴史的風致913掲載・重点区域164掲載・建造物2,039掲載・整備事業2,224掲載、自治体の歴史街道・寺社・文化資産等10原本。観光庁多言語解説文DBは47都道府県検索131ページ（10,592掲載、重複URLを除く9,314詳細URL、茨城県は0件表示）、歴史関連等の詳細HTML92ページ（英語本文あり）。全件XLSM（9,418行）は画像9点・VBA混在につき未保存。原本別証跡は `data/manifests/historic_places_records.zip`、候補は `catalog/historic_places_sources.json` と `catalog/historic_places_discovery.json`。HTMLは元レスポンスのみ、参照画像・地図・PDF等は取得しない。史跡・建造物・解説文の掲載は固有観光地数、営業・見学可能数ではない。
 - `data/raw/jta/` — 観光庁集計表の公式Excel原本
 - `data/archives/regional/` — 地域別ZIPに梱包した公式原本（原本自体は変更なし）
 - `data/manifests/` — 原典URL、提供者、ライセンス、取得日時、原本SHA-256、取得結果。地域別ZIP内のパスは `archive_member` を参照。
@@ -58,6 +59,7 @@ python3 scripts/collect_marine_tourism.py
 python3 scripts/collect_industry_round.py
 python3 scripts/collect_industry_supplement.py
 python3 scripts/collect_local_experience.py
+python3 scripts/collect_historic_places.py
 python3 scripts/append_dam_xlsx.py
 python3 scripts/append_ksj_lake.py
 python3 scripts/collect_japansearch.py --out .
