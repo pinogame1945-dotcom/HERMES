@@ -1,7 +1,7 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 10706,
-  "original_bytes": 573114924,
+  "original_files": 12014,
+  "original_bytes": 613548440,
   "csv_rows": 189521,
   "regional_originals": 662,
   "regional_counts": {
@@ -443,17 +443,19 @@
   "tagengo_detail_01_original_files": 800,
   "tagengo_detail_01_original_bytes": 18754571,
   "tagengo_detail_01_csv_rows": 0,
-  "tagengo_detail_saved_urls": 5891,
+  "tagengo_detail_saved_urls": 6891,
   "tagengo_detail_index_unique_urls": 9314,
-  "tagengo_detail_remaining_urls": 3423,
+  "tagengo_detail_remaining_urls": 2423,
   "tagengo_detail_completed_nonempty_prefectures": [
     "三重県",
     "佐賀県",
+    "兵庫県",
     "千葉県",
     "和歌山県",
     "埼玉県",
     "大分県",
     "大阪府",
+    "奈良県",
     "宮城県",
     "宮崎県",
     "富山県",
@@ -463,6 +465,7 @@
     "岡山県",
     "岩手県",
     "島根県",
+    "広島県",
     "徳島県",
     "愛媛県",
     "愛知県",
@@ -482,7 +485,8 @@
     "静岡県",
     "香川県",
     "高知県",
-    "鳥取県"
+    "鳥取県",
+    "鹿児島県"
   ],
   "tagengo_detail_02_original_files": 1000,
   "tagengo_detail_02_original_bytes": 23665292,
@@ -630,5 +634,35 @@
   "tourism_organizations_certified_tourism_areas": 11,
   "tourism_organizations_tourism_area_website_links": 11,
   "tourism_organizations_tourism_area_plan_pdf_links": 11,
-  "tourism_organizations_held_candidates": 341
+  "tourism_organizations_held_candidates": 341,
+  "tagengo_detail_07_original_files": 1000,
+  "tagengo_detail_07_original_bytes": 23692491,
+  "tagengo_detail_07_csv_rows": 0,
+  "heritage_stories_original_files": 308,
+  "heritage_stories_original_bytes": 16741025,
+  "heritage_stories_csv_rows": 0,
+  "heritage_stories_archive_parts": 4,
+  "heritage_stories_status_counts": {
+    "downloaded": 308,
+    "license_review": 4
+  },
+  "heritage_stories_indexed_stories": 104,
+  "heritage_stories_story_details_saved": 102,
+  "heritage_stories_basic_information_saved": 103,
+  "heritage_stories_component_list_pages_saved": 103,
+  "heritage_stories_complete_story_sets": 102,
+  "heritage_stories_story_missing_ids": [
+    "093",
+    "105"
+  ],
+  "heritage_stories_info_missing_ids": [
+    "093"
+  ],
+  "heritage_stories_component_list_missing_ids": [
+    "093"
+  ],
+  "heritage_stories_component_listing_occurrences": 4651,
+  "heritage_stories_component_unique_ids": 4651,
+  "heritage_stories_component_paginated_story_ids": [],
+  "heritage_stories_held_candidate_urls": 415
 }

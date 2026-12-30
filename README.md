@@ -4,7 +4,7 @@
 
 ## 現在の段階: 原本収集
 
-累計（2026-12-30、`data/manifests/coverage.json`）：原本 10,706 ファイル、573,114,924 バイト、CSVデータ行 189,521 行。
+累計（2026-12-30、`data/manifests/coverage.json`）：原本 12,014 ファイル、613,548,440 バイト、CSVデータ行 189,521 行。
 
 - `catalog/prefectures.json` — 47都道府県の一次調査台帳（全自治体を網羅したものではない）
 - `catalog/*_discovery.json` — 各公式カタログのデータセット・リソース・利用条件
@@ -19,6 +19,7 @@
 - `data/archives/nature_round/` — 環境省の第6回巨樹・巨木林調査の都道府県別GIS原本、林野庁の森林一覧と環境省の名水一覧（HTML原本・画像ファイルなし）、国土地理院の山岳標高CSV。調査年代・出典・地物数・取得結果は `data/manifests/nature_round_records.zip` を参照。古い自然資源調査の位置は現状・立入可否を保証しない。
 - `data/archives/water_heritage/` — 国土数値情報の全国湖沼GIS（2005年版、原本は `data/raw/national/mlit/W09-05_GML.zip`）、重要湿地の都道府県別一覧・景観選定一覧、棚田・ため池・ダムカード一覧、日本遺産のストーリーおよび構成文化財の公式検索結果（段階取得）、文化庁の認定変更一覧。出典・利用条件・取得結果は `data/manifests/water_heritage_records.zip`。GIS地物や文化財レコードは一意な観光地数ではない。
 - `data/archives/heritage_catalog/` — 日本遺産の構成文化財検索結果の続き。全ページの到達・ID重複・件数を検証した結果は `data/manifests/heritage_catalog.json`、原本別証跡は `data/manifests/heritage_catalog_records.zip`。写真と詳細ページは対象外。
+- `data/archives/heritage_stories/` — 文化庁日本遺産の公式索引104ストーリーと実リンクを照合し、ストーリー詳細102件、基本情報103件、構成文化財一覧ページ103件（構成文化財ID延べ4,651、ユニーク4,651）。3種揃ったストーリー102件。個別権利等の確認待ち4件、検証・取得失敗0件。個別文化財詳細・民間施設などは未保存。画像・動画本体・添付資料なし。今回の構成文化財IDは全4,651件が既存の全国索引4,687件に一致しており、新規の一意ID数ではない。構成文化財ID数は全国の一意観光地数ではない。原本別証跡：`data/manifests/heritage_stories_records.zip`、出典台帳：`catalog/heritage_stories_sources.json`。
 - `data/archives/culture_supplement/` — 農林水産省の郷土料理の都道府県別索引と公式一覧、文化庁の食文化関連一覧（各取得状況は `data/manifests/culture_supplement_records.zip`）。博物館の全国CSVと、画像を含む歴史的風致維持向上計画の認定都市一覧PDFは確認待ち。
 - `data/archives/marine_round/` — 環境省の水浴場水質調査（2022–2026年）、水産庁の全国漁港一覧（2026年、2,768港）、国土交通省の離島振興対策実施地域一覧（2026年）・指定地域GIS（2017年、旧約款の商用可）・みなと一覧、東京湾・伊勢湾の藻場・干潟GIS。原典・利用条件・除外理由は `data/manifests/marine_round_records.zip`。漁港登録・GIS地物は一般の立入や利用、現在の航路を保証しない。
 - `data/archives/marine_tourism/` — 国土交通省の旅客船・フェリー事業者・航路案内とみなとオアシスの公開索引、環境省の有明海・八代海GIS（同一SHAの配布物は重複保存しない）。出典は `data/manifests/marine_tourism_records.zip`。
@@ -32,6 +33,7 @@
 - `data/archives/tagengo_details/batch-04/` — 観光庁の多言語解説文詳細HTML追加1,000原本。前回分を含む収集済み詳細URL3,892/9,314（索引上の一意URL）。索引に掲載がある都道府県のうち全URL取得済み：三重県、佐賀県、千葉県、和歌山県、埼玉県、大阪府、宮城県、富山県、山口県、山形県、山梨県、岡山県、島根県、徳島県、愛媛県、愛知県、栃木県、石川県、神奈川県、福井県、福岡県、福島県、群馬県、青森県、静岡県、香川県、高知県、鳥取県。全件XLSM・参照画像・添付資料は今回も未保存。英語本文の存在、出典URL、利用条件証跡、SHA-256、取得結果は `data/manifests/tagengo_detail_04_records.zip`、県別進捗は `data/manifests/tagengo_detail_04.json`。データは解説文であり、観光地数や現在の施設情報ではない。
 - `data/archives/tagengo_details/batch-05/` — 観光庁の多言語解説文詳細HTML追加999原本（権利確認待ち1件は未保存、取得失敗0件）。全収集済み詳細URL4,891/9,314、未取得4,423件。全URL取得済みの非空都道府県：33。全件XLSM・参照画像・添付資料は未保存。原本別証跡：`data/manifests/tagengo_detail_05_records.zip`、県別進捗：`data/manifests/tagengo_detail_05.json`。
 - `data/archives/tagengo_details/batch-06/` — 観光庁の多言語解説文詳細HTML追加1,000原本（権利確認待ち0件は未保存、取得失敗0件）。全収集済み詳細URL5,891/9,314、未取得3,423件。全URL取得済みの非空都道府県：36。全件XLSM・参照画像・添付資料は未保存。原本別証跡：`data/manifests/tagengo_detail_06_records.zip`、県別進捗：`data/manifests/tagengo_detail_06.json`。
+- `data/archives/tagengo_details/batch-07/` — 観光庁の多言語解説文詳細HTML追加1,000原本（権利確認待ち0件、取得失敗0件）。全収集済み詳細URL6,891/9,314、未取得2,423件。全URL取得済みの非空都道府県：40。全件XLSM・参照画像・添付資料は未保存。原本別証跡：`data/manifests/tagengo_detail_07_records.zip`、県別進捗：`data/manifests/tagengo_detail_07.json`。
 - `data/archives/forest_tourism/` — 林野庁「日本美しの森 お薦め国有林」日英公式索引各94掲載、日英詳細各94ページ、ID対応94組、所在地欄あり188詳細、相互言語リンク188詳細、外部地図iframe参照187詳細。所在地・活動・施設・アクセス本文を含む公式HTMLを原本のまま保存。写真・PDF・外部地図・動画本体は未取得。索引の94掲載は当初の93選定箇所と別集計（屋久島の地区別掲載を含む）。原本別証跡：`data/manifests/forest_tourism_records.zip`、出典台帳：`catalog/forest_tourism_sources.json`。
 - `data/archives/tourism_organizations/` — 観光庁の2026年12月15日現在の登録DMO一覧PDF（331掲載行、再掲16行、固有315法人）・候補DMO一覧PDF（18法人）。両PDFとも画像・添付ファイルなし。DMO形成・確立計画HTML索引には319PDFリンク（登録法人総数とは別集計）、認定観光圏11地域・公式サイト11リンク・整備計画PDF11リンク。個別PDF・外部サイトは権利等の確認待ち候補、原本未保存。原本別証跡：`data/manifests/tourism_organizations_records.zip`、出典台帳：`catalog/tourism_organizations_sources.json`。
 - `data/archives/designated_nature/` — 環境省の世界自然遺産の日英索引（各5件）、ジオパーク48地域（ユネスコ世界ジオパーク11、国立公園重複29）、環境白書によるユネスコエコパーク10地域、エコツーリズム全体構想認定協議会31件・詳細31件、水鳥・湿地センター12件・詳細12件。文化庁の世界遺産一覧27件（文化22・自然5）、ラムサール条約湿地一覧54件は既取得原本とSHA一致のため再保存なし。写真の権利表記があるHTML3件、画像混在確認待ちPDF等114候補は未保存。原本別証跡：`data/manifests/designated_nature_records.zip`、候補台帳：`catalog/designated_nature_sources.json`。掲載・認定数は一意の観光地数ではない。
@@ -63,6 +65,7 @@ python3 scripts/finalize_candidate_round.py --out .
 python3 scripts/collect_nature_round.py
 python3 scripts/collect_water_heritage.py
 python3 scripts/collect_heritage_catalog.py
+python3 scripts/collect_heritage_stories.py
 python3 scripts/collect_culture_supplement.py
 python3 scripts/collect_culture_supplement.py --apply-coverage
 python3 scripts/collect_marine_round.py
@@ -73,7 +76,7 @@ python3 scripts/collect_industry_supplement.py
 python3 scripts/collect_local_experience.py
 python3 scripts/collect_historic_places.py
 # 多言語解説文の新バッチは未使用の番号を指定（取得済み原本の重複保存なし）
-python3 scripts/collect_tagengo_details.py --batch 07 --limit 1000
+python3 scripts/collect_tagengo_details.py --batch 08 --limit 1000
 python3 scripts/collect_forest_tourism.py
 python3 scripts/collect_tourism_organizations.py
 python3 scripts/collect_designated_nature.py

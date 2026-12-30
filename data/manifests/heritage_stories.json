@@ -1,0 +1,30 @@
+{
+  "scope": "日本遺産の公式ストーリー104件と原典から得た基本情報・構成文化財一覧",
+  "original_files": 308,
+  "original_bytes": 16741025,
+  "csv_rows": 0,
+  "archive_parts": 4,
+  "status_counts": {
+    "downloaded": 308,
+    "license_review": 4
+  },
+  "indexed_stories": 104,
+  "story_details_saved": 102,
+  "basic_information_saved": 103,
+  "component_list_pages_saved": 103,
+  "complete_story_sets": 102,
+  "story_missing_ids": [
+    "093",
+    "105"
+  ],
+  "info_missing_ids": [
+    "093"
+  ],
+  "component_list_missing_ids": [
+    "093"
+  ],
+  "component_listing_occurrences": 4651,
+  "component_unique_ids": 4651,
+  "component_paginated_story_ids": [],
+  "held_candidate_urls": 415
+}
