@@ -1056,5 +1056,27 @@
     },
     "automatic_cross_source_merges": 0,
     "note": "Additive source listing/geometry records, not unique destinations. Exact projected parallel listings retain both references. Remaining sources and historical editions not fully converted; raw counters unchanged."
+  },
+  "normalization_v6": {
+    "schema_version": "6.0-incremental",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/v6/summary.json",
+    "new_records": 6343,
+    "combined_records": 755423,
+    "datasets": 41,
+    "raw_members_sha256_verified": 595,
+    "navigation_rows": 197,
+    "residual_status": {
+      "historical_edition_review": 4,
+      "manual_semantic_adapter_pending": 10,
+      "matching_parallel_listing": 1,
+      "reference_document_review": 30,
+      "reference_index_or_policy_review": 212,
+      "source_navigation_indexed": 197,
+      "statistics_or_non_tourism": 25,
+      "v6_records_normalized": 116
+    },
+    "automatic_cross_source_merges": 0,
+    "note": "Additive source listings, projects, historical/regulatory documents, and geometry; not unique destinations. Navigation metadata counted separately; unresolved sources and fields remain. Raw counters unchanged."
   }
 }

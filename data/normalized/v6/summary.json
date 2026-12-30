@@ -1,0 +1,737 @@
+{
+  "artifacts": [
+    {
+      "bytes": 2797,
+      "member": "records.jsonl",
+      "path": "agri_education_case_studies-records-001.zip",
+      "records": 35,
+      "sha256": "c0909ce2377289e07bb3e059c705b590be541bcf819c490198429df794890442"
+    },
+    {
+      "bytes": 8022,
+      "member": "records.jsonl",
+      "path": "agri_factory_experience_details-records-001.zip",
+      "records": 84,
+      "sha256": "56b5765075431ab257578802cf2cb83147dbb343c920f53a9376f6f568046513"
+    },
+    {
+      "bytes": 1028,
+      "member": "records.jsonl",
+      "path": "bathing_water_quality_selected-records-001.zip",
+      "records": 8,
+      "sha256": "1c8b2b7c13d93ddc90c64e07a862fa99a980f59655eedecf1331b5ca79910f2a"
+    },
+    {
+      "bytes": 6472,
+      "member": "records.jsonl",
+      "path": "cultural_landscape_designation_details-records-001.zip",
+      "records": 74,
+      "sha256": "801712058eefff14cf654b85c2e6a62a3b8cda0df988954f391e6ed753dd4906"
+    },
+    {
+      "bytes": 1224,
+      "member": "records.jsonl",
+      "path": "fukui_farmshop_register-records-001.zip",
+      "records": 7,
+      "sha256": "610427508e8d0c052d212580ce56d90d9a0c5ff79dd54d108f16e39200ad48cf"
+    },
+    {
+      "bytes": 17879,
+      "member": "records.jsonl",
+      "path": "fukui_regional_products-records-001.zip",
+      "records": 130,
+      "sha256": "b3fba7914b388247fe8ad0b72d623d8bfb775e5b037a3160022d52f094f16e80"
+    },
+    {
+      "bytes": 220711,
+      "member": "records.jsonl",
+      "path": "gifu_nature_trail_segments-records-001.zip",
+      "records": 148,
+      "sha256": "059f77e3f32bd30713a85d3e1f6fee51205515a4250df6dd2c330d1345eb84e2"
+    },
+    {
+      "bytes": 1538,
+      "member": "records.jsonl",
+      "path": "historic_conservation_organizations-records-001.zip",
+      "records": 18,
+      "sha256": "90ac0a93b62669488c7db7e3f761534a6df54cde494c6d9816c49c7ac62ebba3"
+    },
+    {
+      "bytes": 143933,
+      "member": "records.jsonl",
+      "path": "historic_conservation_projects-records-001.zip",
+      "records": 2217,
+      "sha256": "729ec1acb08335b03bc6c5e8ada261f2f6e35c78f5953ccae71a4432e8943449"
+    },
+    {
+      "bytes": 11890,
+      "member": "records.jsonl",
+      "path": "historic_road_designations-records-001.zip",
+      "records": 172,
+      "sha256": "5f026a48097ee29e8c558bb774eba6fda41d48a047aeea575dcc552a4c9568d7"
+    },
+    {
+      "bytes": 4230,
+      "member": "records.jsonl",
+      "path": "hokkaido_scenic_road_files-records-001.zip",
+      "records": 44,
+      "sha256": "106ca2b73c4c027558f524fc36bc865e9f42799114941cd6d67d33b45750bbd1"
+    },
+    {
+      "bytes": 44406,
+      "member": "records.jsonl",
+      "path": "japan_heritage_designation_changes-records-001.zip",
+      "records": 118,
+      "sha256": "b8c161d962307ad6fc133c9b9ee095a67f204246810987d23bcdcef9641ff891"
+    },
+    {
+      "bytes": 3253,
+      "member": "records.jsonl",
+      "path": "japan_heritage_review_listings-records-001.zip",
+      "records": 23,
+      "sha256": "21a7fccfcd99c0637e0c4fb58cb82b08a2372c70f274385df840ee0336ad8146"
+    },
+    {
+      "bytes": 26198,
+      "member": "records.jsonl",
+      "path": "kumamoto_course_legs-records-001.zip",
+      "records": 432,
+      "sha256": "bec1998acff217df4acd1f26a5348dda4b15f60eeda9468f81caaef0e7a77392"
+    },
+    {
+      "bytes": 833,
+      "member": "records.jsonl",
+      "path": "manazuru_archaeology_features-records-001.zip",
+      "records": 6,
+      "sha256": "4e5d1d41820a98bab044001e5414c1ee7ff33cab0a4f06a5be4aa5e2dcb3e935"
+    },
+    {
+      "bytes": 993,
+      "member": "records.jsonl",
+      "path": "manazuru_archaeology_index-records-001.zip",
+      "records": 16,
+      "sha256": "2218a68e0c8cea417a7d713075dec2ba29ab72b574bf4e191b4adf58fea53209"
+    },
+    {
+      "bytes": 1849,
+      "member": "records.jsonl",
+      "path": "manazuru_tourism_features-records-001.zip",
+      "records": 28,
+      "sha256": "d138dcadb9e1e376ccc587247f80cf6df56dba0218ac5163abbd472e7c503387"
+    },
+    {
+      "bytes": 784,
+      "member": "records.jsonl",
+      "path": "mie_prefectural_parks-records-001.zip",
+      "records": 6,
+      "sha256": "93065b8e68e5fd0a35c9cca2499ac4e1b038d3b819069b8352ea6524fe4efe6e"
+    },
+    {
+      "bytes": 1100,
+      "member": "records.jsonl",
+      "path": "miyazaki_park_ledger-records-001.zip",
+      "records": 10,
+      "sha256": "84e1dfe8ec28accc1fb53c7dc1c85116a3ad410deb22e0423e21a9624f48c1cc"
+    },
+    {
+      "bytes": 6112,
+      "member": "records.jsonl",
+      "path": "nagaokakyo_heritage-records-001.zip",
+      "records": 86,
+      "sha256": "da00893783e807c46a0d4eccc8b1a5a23aba611463986487d8d857868ca563ae"
+    },
+    {
+      "bytes": 14072,
+      "member": "records.jsonl",
+      "path": "nagaokakyo_parks-records-001.zip",
+      "records": 296,
+      "sha256": "4e29a675ef3969d0a834d17f2dc9b31b3e4f5198e16d0137a98bbab9ab9829f9"
+    },
+    {
+      "bytes": 19720,
+      "member": "records.jsonl",
+      "path": "nagasaki_farmshop_register-records-001.zip",
+      "records": 292,
+      "sha256": "7521e2780f0953c313e701e11823eec9b8b53b5a388f1cf1b69df6602389937b"
+    },
+    {
+      "bytes": 5349,
+      "member": "records.jsonl",
+      "path": "national_health_onsen_areas-records-001.zip",
+      "records": 79,
+      "sha256": "cc367886724e9577de09c2331403723fc3873dea8d4b63e7a49b7e7f7a2000bc"
+    },
+    {
+      "bytes": 10581,
+      "member": "records.jsonl",
+      "path": "national_park_designation_profiles-records-001.zip",
+      "records": 35,
+      "sha256": "831d53580b9fdf1a3c84d0c2e812dc6449c3933f0bfecc7a3e7207ea93ff4a8a"
+    },
+    {
+      "bytes": 567,
+      "member": "records.jsonl",
+      "path": "okayama_craft_exhibits-records-001.zip",
+      "records": 2,
+      "sha256": "b22bbcb8689fdf60d819e2e1f24a2886701ede5c1a42847dc4524052e4f02f32"
+    },
+    {
+      "bytes": 12721,
+      "member": "records.jsonl",
+      "path": "park_collective_facility_areas-records-001.zip",
+      "records": 200,
+      "sha256": "134873bf2b31c7fc6089cc35ff014bcdaf95e9d5968ff11a8caaee1016b7b9fb"
+    },
+    {
+      "bytes": 3464,
+      "member": "records.jsonl",
+      "path": "park_designated_lakes-records-001.zip",
+      "records": 49,
+      "sha256": "b26688e225354af77ff5f15571c51c4adbaf2ad300ce8befc03b0d9bdefb1195"
+    },
+    {
+      "bytes": 5786,
+      "member": "records.jsonl",
+      "path": "park_marine_designated_areas-records-001.zip",
+      "records": 85,
+      "sha256": "7eef726480193f4a913315f3b45f16f37d160848f71ae260e9aba60e6678d44a"
+    },
+    {
+      "bytes": 9493,
+      "member": "records.jsonl",
+      "path": "park_vehicle_access_plans-records-001.zip",
+      "records": 40,
+      "sha256": "e14e13ac969a18507c82dfbbc5a574f3ec0c75f37aa55ec326aad288dac0f3d8"
+    },
+    {
+      "bytes": 3591,
+      "member": "records.jsonl",
+      "path": "park_vehicle_restriction_areas-records-001.zip",
+      "records": 37,
+      "sha256": "9677ce1697e56270282dce8193ccc5c4acc9d456e006a3349838cc48a01a4019"
+    },
+    {
+      "bytes": 7037,
+      "member": "records.jsonl",
+      "path": "port_directory-records-001.zip",
+      "records": 157,
+      "sha256": "fae716d736d5faea0b36a38dfbd059f2e50a9161e628e9dd509839c6b58f2b10"
+    },
+    {
+      "bytes": 14158,
+      "member": "records.jsonl",
+      "path": "quasi_national_park_overviews-records-001.zip",
+      "records": 58,
+      "sha256": "29b593e8f12051947589abe48878f41f3a15d1ec6dab40492130b6d430911658"
+    },
+    {
+      "bytes": 32335,
+      "member": "records.jsonl",
+      "path": "recreation_forest_designations-records-001.zip",
+      "records": 575,
+      "sha256": "3d3d639781c707858078d66d405eebd49648dccd120ff6f4bc29b52acb28e3b2"
+    },
+    {
+      "bytes": 9066,
+      "member": "records.jsonl",
+      "path": "rural_award_regions-records-001.zip",
+      "records": 88,
+      "sha256": "ebef881d23d3cd415f1726cd80615ded1c0b99601a1e0f25bfef9176538a1a10"
+    },
+    {
+      "bytes": 1642,
+      "member": "records.jsonl",
+      "path": "rural_landscape_projects-records-001.zip",
+      "records": 16,
+      "sha256": "ae3e4db9d0e6aa4c7325939658ef4a578e8ed290904d91b472b3a3b98226fb53"
+    },
+    {
+      "bytes": 3471,
+      "member": "records.jsonl",
+      "path": "sea_industry_model_regions-records-001.zip",
+      "records": 12,
+      "sha256": "e5670b9e4a04ea2a47d78a0c9365d2b4998ba601e5446db28ae029efa1a0a8a9"
+    },
+    {
+      "bytes": 1298,
+      "member": "records.jsonl",
+      "path": "tourism_area_directory-records-001.zip",
+      "records": 11,
+      "sha256": "2f2a6a4a277687f06e80202199cf46025bfeddd36e22a967dc23eef7cf32a64c"
+    },
+    {
+      "bytes": 8765,
+      "member": "records.jsonl",
+      "path": "tsukuba_heritage-records-001.zip",
+      "records": 135,
+      "sha256": "08c7cd6a7667193519477e06182f6b0c37493db1b860eb3b147a68f408574a07"
+    },
+    {
+      "bytes": 2200,
+      "member": "records.jsonl",
+      "path": "tsukuba_visitor_facilities-records-001.zip",
+      "records": 25,
+      "sha256": "d2d47ae450190035bcabed840c32989151a1d15be1807bd128e123bc0b55d77e"
+    },
+    {
+      "bytes": 3310,
+      "member": "records.jsonl",
+      "path": "wholesale_market_supplement-records-001.zip",
+      "records": 38,
+      "sha256": "9eca94c77895ac898e5461963924b5da9dec977a8dc21b1d6e3813f485fb0317"
+    },
+    {
+      "bytes": 28028,
+      "member": "records.jsonl",
+      "path": "yamanashi_onsen_registry-records-001.zip",
+      "records": 451,
+      "sha256": "a5eac0d93daed762a5eafe717cf0050c24d4db7faad733cbea04e70ccc47a6f4"
+    },
+    {
+      "bytes": 61978,
+      "member": "audit.jsonl",
+      "path": "residual-audit.zip",
+      "records": 595,
+      "sha256": "684dbcd4a804fc19897d6784ac65475c001d34324a3fecb7d009129cdcc09667"
+    },
+    {
+      "bytes": 80002,
+      "member": "sources.jsonl",
+      "path": "source-register.zip",
+      "records": 595,
+      "sha256": "5ea0dff50977d0aaa1a8b0dd0c915e96eb635633de8048a05f1e5b7e61331906"
+    },
+    {
+      "bytes": 41026,
+      "member": "navigation.jsonl",
+      "path": "source-navigation.zip",
+      "records": 197,
+      "sha256": "6789b878b909a45c90470ead337435c79d4825d79f27ad5ff2590af3f008d58c"
+    }
+  ],
+  "automatic_cross_source_merges": 0,
+  "base_layers": [
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5"
+  ],
+  "base_records": 749080,
+  "combined_records": 755423,
+  "datasets": {
+    "agri_education_case_studies": {
+      "named_records": 35,
+      "records": 35,
+      "with_address": 35,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 35
+    },
+    "agri_factory_experience_details": {
+      "named_records": 84,
+      "records": 84,
+      "with_address": 63,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 84
+    },
+    "bathing_water_quality_selected": {
+      "named_records": 8,
+      "records": 8,
+      "with_address": 8,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 8
+    },
+    "cultural_landscape_designation_details": {
+      "named_records": 74,
+      "records": 74,
+      "with_address": 74,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 74
+    },
+    "fukui_farmshop_register": {
+      "named_records": 7,
+      "records": 7,
+      "with_address": 7,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 7
+    },
+    "fukui_regional_products": {
+      "named_records": 130,
+      "records": 130,
+      "with_address": 25,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 130
+    },
+    "gifu_nature_trail_segments": {
+      "named_records": 129,
+      "records": 148,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 148,
+      "with_prefecture": 148
+    },
+    "historic_conservation_organizations": {
+      "named_records": 18,
+      "records": 18,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "historic_conservation_projects": {
+      "named_records": 2217,
+      "records": 2217,
+      "with_address": 2217,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 2217
+    },
+    "historic_road_designations": {
+      "named_records": 172,
+      "records": 172,
+      "with_address": 172,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 172
+    },
+    "hokkaido_scenic_road_files": {
+      "named_records": 44,
+      "records": 44,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 44
+    },
+    "japan_heritage_designation_changes": {
+      "named_records": 118,
+      "records": 118,
+      "with_address": 118,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 118
+    },
+    "japan_heritage_review_listings": {
+      "named_records": 23,
+      "records": 23,
+      "with_address": 23,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 23
+    },
+    "kumamoto_course_legs": {
+      "named_records": 432,
+      "records": 432,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "manazuru_archaeology_features": {
+      "named_records": 0,
+      "records": 6,
+      "with_address": 0,
+      "with_coordinates": 6,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 6
+    },
+    "manazuru_archaeology_index": {
+      "named_records": 0,
+      "records": 16,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 16
+    },
+    "manazuru_tourism_features": {
+      "named_records": 0,
+      "records": 28,
+      "with_address": 0,
+      "with_coordinates": 28,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 28
+    },
+    "mie_prefectural_parks": {
+      "named_records": 6,
+      "records": 6,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 6
+    },
+    "miyazaki_park_ledger": {
+      "named_records": 10,
+      "records": 10,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 10
+    },
+    "nagaokakyo_heritage": {
+      "named_records": 86,
+      "records": 86,
+      "with_address": 86,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 86
+    },
+    "nagaokakyo_parks": {
+      "named_records": 296,
+      "records": 296,
+      "with_address": 296,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 296
+    },
+    "nagasaki_farmshop_register": {
+      "named_records": 292,
+      "records": 292,
+      "with_address": 292,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 292
+    },
+    "national_health_onsen_areas": {
+      "named_records": 79,
+      "records": 79,
+      "with_address": 79,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 79
+    },
+    "national_park_designation_profiles": {
+      "named_records": 35,
+      "records": 35,
+      "with_address": 35,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 35
+    },
+    "okayama_craft_exhibits": {
+      "named_records": 2,
+      "records": 2,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 2
+    },
+    "park_collective_facility_areas": {
+      "named_records": 200,
+      "records": 200,
+      "with_address": 200,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 200
+    },
+    "park_designated_lakes": {
+      "named_records": 49,
+      "records": 49,
+      "with_address": 49,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 49
+    },
+    "park_marine_designated_areas": {
+      "named_records": 85,
+      "records": 85,
+      "with_address": 85,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 85
+    },
+    "park_vehicle_access_plans": {
+      "named_records": 40,
+      "records": 40,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "park_vehicle_restriction_areas": {
+      "named_records": 37,
+      "records": 37,
+      "with_address": 37,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 37
+    },
+    "port_directory": {
+      "named_records": 157,
+      "records": 157,
+      "with_address": 157,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 157
+    },
+    "quasi_national_park_overviews": {
+      "named_records": 58,
+      "records": 58,
+      "with_address": 58,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 58
+    },
+    "recreation_forest_designations": {
+      "named_records": 575,
+      "records": 575,
+      "with_address": 446,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 485
+    },
+    "rural_award_regions": {
+      "named_records": 88,
+      "records": 88,
+      "with_address": 88,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 88
+    },
+    "rural_landscape_projects": {
+      "named_records": 16,
+      "records": 16,
+      "with_address": 16,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 16
+    },
+    "sea_industry_model_regions": {
+      "named_records": 12,
+      "records": 12,
+      "with_address": 12,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 12
+    },
+    "tourism_area_directory": {
+      "named_records": 11,
+      "records": 11,
+      "with_address": 11,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 3
+    },
+    "tsukuba_heritage": {
+      "named_records": 135,
+      "records": 135,
+      "with_address": 133,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 135
+    },
+    "tsukuba_visitor_facilities": {
+      "named_records": 25,
+      "records": 25,
+      "with_address": 25,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 25
+    },
+    "wholesale_market_supplement": {
+      "named_records": 38,
+      "records": 38,
+      "with_address": 38,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 38
+    },
+    "yamanashi_onsen_registry": {
+      "named_records": 451,
+      "records": 451,
+      "with_address": 451,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 451
+    }
+  },
+  "navigation_rows": 197,
+  "new_records": 6343,
+  "raw_members_sha256_verified": 595,
+  "residual_audit_rows": 595,
+  "residual_status": {
+    "historical_edition_review": 4,
+    "manual_semantic_adapter_pending": 10,
+    "matching_parallel_listing": 1,
+    "reference_document_review": 30,
+    "reference_index_or_policy_review": 212,
+    "source_navigation_indexed": 197,
+    "statistics_or_non_tourism": 25,
+    "v6_records_normalized": 116
+  },
+  "schema_version": "6.0-incremental",
+  "source_register_records": 595,
+  "type_counts": {
+    "amenity": 17,
+    "archaeological_feature": 22,
+    "award_listing": 88,
+    "business_listing": 45,
+    "case_study_listing": 35,
+    "designated_area": 279,
+    "designated_historic_area": 246,
+    "designated_natural_area": 802,
+    "experience_listing": 84,
+    "geometry_feature": 28,
+    "heritage_listing": 221,
+    "historical_change_listing": 118,
+    "historical_listing": 776,
+    "monitoring_listing": 8,
+    "organization_listing": 18,
+    "park_listing": 302,
+    "place": 10,
+    "project_listing": 2245,
+    "regional_organization": 11,
+    "regional_product": 130,
+    "regulatory_area": 37,
+    "regulatory_plan": 40,
+    "route_listing": 44,
+    "route_segment": 580,
+    "transport_listing": 157
+  },
+  "used_source_keys": 117
+}
