@@ -1,0 +1,104 @@
+{
+  "added_member_records": 2336,
+  "additional_redundant_observations": 1430,
+  "affected_candidate_groups": 5,
+  "artifacts": [
+    {
+      "bytes": 1234,
+      "member": "quality_flags.jsonl",
+      "path": "quality-flags-001.zip",
+      "records": 34,
+      "sha256": "69fed44b6200feedaa1ba0f40c744308c44441af7f69fadc3a05d24d2738673a"
+    },
+    {
+      "bytes": 397,
+      "member": "held_entities.jsonl",
+      "path": "held-entities-001.zip",
+      "records": 3,
+      "sha256": "929a67de93e8d683d8721a88d68f8b2002806f7bbfc423f6fd8a4c9d2702c4a6"
+    },
+    {
+      "bytes": 302,
+      "member": "affected_groups.jsonl",
+      "path": "affected-candidate-groups-001.zip",
+      "records": 5,
+      "sha256": "e0297668d4f69253bd3266f0526a1c1b35170a0ef6aec12cd41b98f761ebc708"
+    },
+    {
+      "bytes": 13414,
+      "member": "review.jsonl",
+      "path": "candidate-review-delta-001.zip",
+      "records": 727,
+      "sha256": "01867cf933e83f979df299f8364a19a815b9c301e39f174e5e84a1690c205958"
+    },
+    {
+      "bytes": 141051,
+      "member": "entities.jsonl",
+      "path": "entities-001.zip",
+      "records": 906,
+      "sha256": "be0601b955df476202f70a894d0f00dbee8feb13e633e520228aaa1e9c9b26e2"
+    },
+    {
+      "bytes": 40004,
+      "member": "membership.jsonl",
+      "path": "membership-001.zip",
+      "records": 2336,
+      "sha256": "8f820e5f631646e26ff2f345aa414e0505aacb8f37307198a058e4a34c3ca152"
+    },
+    {
+      "bytes": 58690,
+      "member": "evidence.jsonl",
+      "path": "evidence-001.zip",
+      "records": 2021,
+      "sha256": "2ee6c668441b42c2da40ff506fff8dd5850e7557a8c3da0a97be5ba60c852123"
+    },
+    {
+      "bytes": 9723,
+      "member": "sources.jsonl",
+      "path": "sources-001.zip",
+      "records": 72,
+      "sha256": "cab16521ac5b406090964a606cbe6e19de34fe70eb2a17a0a18e3a3ea30a91a0"
+    }
+  ],
+  "base_layer": "entity-master-v2",
+  "candidate_groups_with_new_resolution": 722,
+  "candidate_review_delta_groups": 727,
+  "candidate_review_status_after_quality": {
+    "held_or_single_remaining_observation": 5,
+    "resolved_same_catalog": 8560,
+    "review_mixed_record_types": 5376,
+    "review_name_prefecture_only": 18711,
+    "review_same_address": 5006,
+    "review_same_address_and_explicit_point": 5,
+    "review_same_explicit_point": 450
+  },
+  "cumulative_entities": 16293,
+  "cumulative_member_records": 34021,
+  "cumulative_redundant_observations": 17728,
+  "evidence_links": 2021,
+  "extended_entities": 0,
+  "held_prior_entities": 3,
+  "independent_catalog_merges": 0,
+  "municipal_artifacts_sha256_verified": 35,
+  "municipal_records_scanned": 155252,
+  "new_entities": 906,
+  "pair_decisions": {
+    "conflicting_coordinate": 37,
+    "conflicting_date": 20,
+    "conflicting_explicit_category": 9,
+    "different_catalog": 12958,
+    "different_signature": 2094,
+    "nonunique_or_conflicting_explicit_id": 5027,
+    "nonunique_signature": 6,
+    "passed_node_pair": 2021,
+    "previous_filename_scope": 7627,
+    "same_or_missing_source": 3671
+  },
+  "quality_flag_reasons": {
+    "explicit_example_worksheet": 32,
+    "placeholder_name_and_address": 2
+  },
+  "quality_flags": 34,
+  "raw_members_sha256_verified": 72,
+  "schema_version": "entity-master-v3-opaque-url-and-quality"
+}

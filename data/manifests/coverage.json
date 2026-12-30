@@ -1178,5 +1178,42 @@
     "raw_geojson_sources_sha256_verified": 4,
     "remaining_v2_strong_location_groups": 0,
     "note": "Separate shared-location associations verified against original municipal features; listing entities remain unchanged; one compound resource label retained."
+  },
+  "entity_master_v3": {
+    "added_member_records": 2336,
+    "additional_redundant_observations": 1430,
+    "affected_candidate_groups": 5,
+    "base_layer": "entity-master-v2",
+    "candidate_groups_with_new_resolution": 722,
+    "candidate_review_delta_groups": 727,
+    "candidate_review_status_after_quality": {
+      "held_or_single_remaining_observation": 5,
+      "resolved_same_catalog": 8560,
+      "review_mixed_record_types": 5376,
+      "review_name_prefecture_only": 18711,
+      "review_same_address": 5006,
+      "review_same_address_and_explicit_point": 5,
+      "review_same_explicit_point": 450
+    },
+    "cumulative_entities": 16293,
+    "cumulative_member_records": 34021,
+    "cumulative_redundant_observations": 17728,
+    "evidence_links": 2021,
+    "extended_entities": 0,
+    "held_prior_entities": 3,
+    "independent_catalog_merges": 0,
+    "municipal_artifacts_sha256_verified": 35,
+    "municipal_records_scanned": 155252,
+    "new_entities": 906,
+    "quality_flag_reasons": {
+      "explicit_example_worksheet": 32,
+      "placeholder_name_and_address": 2
+    },
+    "quality_flags": 34,
+    "raw_members_sha256_verified": 72,
+    "schema_version": "entity-master-v3-opaque-url-and-quality",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/entity-master-v3/summary.json",
+    "note": "Opaque official resource URL exact-ID same-catalog delta; example quality holds must be excluded from publication views. Historical counts include holds; not unique physical destinations."
   }
 }
