@@ -1,0 +1,1031 @@
+{
+  "adapter_audit_status": {
+    "exact_duplicate": 1,
+    "header_or_scope_review": 199,
+    "normalized": 533,
+    "normalized_shape_layers": 126
+  },
+  "artifacts": [
+    {
+      "bytes": 145209,
+      "member": "records.jsonl",
+      "path": "municipal_csv_recovery-records-001.zip",
+      "records": 3316,
+      "sha256": "c1b7cb1898e5739567e69e6001d6b2f74a758c0f1b52f1b7ff6664af7c066710"
+    },
+    {
+      "bytes": 72138,
+      "member": "records.jsonl",
+      "path": "municipal_geojson-records-001.zip",
+      "records": 1429,
+      "sha256": "4b854ec9f5675c1c6bc2fed30843497b3de35f02f88124dbf0a8ffb17aa287a2"
+    },
+    {
+      "bytes": 31899,
+      "member": "records.jsonl",
+      "path": "municipal_json-records-001.zip",
+      "records": 572,
+      "sha256": "e1b21d3e8ffd778fdee98feccc43b8c17a62d45f2e4a3783673c7552b9fb7525"
+    },
+    {
+      "bytes": 34895,
+      "member": "records.jsonl",
+      "path": "municipal_kml-records-001.zip",
+      "records": 598,
+      "sha256": "bc51301a054a3e0c9ed61622bfb2fcf38455312c61ceaf854378b82cf0c0623a"
+    },
+    {
+      "bytes": 252363,
+      "member": "records.jsonl",
+      "path": "municipal_xlsx-records-001.zip",
+      "records": 5000,
+      "sha256": "e207e607a84885156cae6cc98e4ca6aba614ab9300fee0afb4d744a5a9e42552"
+    },
+    {
+      "bytes": 226236,
+      "member": "records.jsonl",
+      "path": "municipal_xlsx-records-002.zip",
+      "records": 5000,
+      "sha256": "0dc53c7a160a08e98c4a09c3b67c69e3437d1077624c9eac109bc420d536e0bf"
+    },
+    {
+      "bytes": 235018,
+      "member": "records.jsonl",
+      "path": "municipal_xlsx-records-003.zip",
+      "records": 5000,
+      "sha256": "6d094fca14f2a459c176c02133fb34f20f87109f5177d2fd9aad4e24aa30facf"
+    },
+    {
+      "bytes": 251638,
+      "member": "records.jsonl",
+      "path": "municipal_xlsx-records-004.zip",
+      "records": 5000,
+      "sha256": "3c331e57579aa2e8013b2195fe2a9cb41c403d12ace3da2cb8d8b1aee36a99be"
+    },
+    {
+      "bytes": 242464,
+      "member": "records.jsonl",
+      "path": "municipal_xlsx-records-005.zip",
+      "records": 5000,
+      "sha256": "949f154214e528d4cd36eef28539a1add48012a18347803573f096e6bfc8586c"
+    },
+    {
+      "bytes": 242567,
+      "member": "records.jsonl",
+      "path": "municipal_xlsx-records-006.zip",
+      "records": 5000,
+      "sha256": "1c2c312840d7d7f8c791521b60c6c975dfbdd70856eb2d2a2945e860a28d211a"
+    },
+    {
+      "bytes": 37026,
+      "member": "records.jsonl",
+      "path": "municipal_xlsx-records-007.zip",
+      "records": 824,
+      "sha256": "21260996c0c97f456b29390f8082b53d31b1319a547bab48959f10994fcb67df"
+    },
+    {
+      "bytes": 94809,
+      "member": "records.jsonl",
+      "path": "giant_tree_areas-records-001.zip",
+      "records": 1045,
+      "sha256": "37420ba5d658fea61280b05034230186355d88e42e40837975cfc06076ca3571"
+    },
+    {
+      "bytes": 245058,
+      "member": "records.jsonl",
+      "path": "giant_tree_points-records-001.zip",
+      "records": 5000,
+      "sha256": "888c12d1f827432d4c559aee0d12fca2a9acdf2ffd3c0bc5a38b93482a3337b6"
+    },
+    {
+      "bytes": 234648,
+      "member": "records.jsonl",
+      "path": "giant_tree_points-records-002.zip",
+      "records": 5000,
+      "sha256": "dd73ffcbd0953e5fe78bd759014781f2e3117cc78c2360db6228c6f2501403ec"
+    },
+    {
+      "bytes": 210249,
+      "member": "records.jsonl",
+      "path": "giant_tree_points-records-003.zip",
+      "records": 5000,
+      "sha256": "cecc0e75bc948ca577b96a8a42ca2b1c6ccd2dda061f35f267a98b5c39769abb"
+    },
+    {
+      "bytes": 213279,
+      "member": "records.jsonl",
+      "path": "giant_tree_points-records-004.zip",
+      "records": 5000,
+      "sha256": "f6b361953dc6fd3ef72714e97dd3235b088a8685b61dbc2eb3c91f01b9cd40d7"
+    },
+    {
+      "bytes": 225559,
+      "member": "records.jsonl",
+      "path": "giant_tree_points-records-005.zip",
+      "records": 5000,
+      "sha256": "b5a30425a4e7264dad71f0d95f87793d06116b5446934e943e36a81b058863cb"
+    },
+    {
+      "bytes": 223718,
+      "member": "records.jsonl",
+      "path": "giant_tree_points-records-006.zip",
+      "records": 5000,
+      "sha256": "269f806851d929abbefa8768e4b6d4e3b356b0999fbb0ec0ca1f667ac5601c7f"
+    },
+    {
+      "bytes": 226639,
+      "member": "records.jsonl",
+      "path": "giant_tree_points-records-007.zip",
+      "records": 5000,
+      "sha256": "37d8970d3892919291b3b942c35e02855c70cf6eb989aef37d4212755d918d28"
+    },
+    {
+      "bytes": 84046,
+      "member": "records.jsonl",
+      "path": "giant_tree_points-records-008.zip",
+      "records": 1830,
+      "sha256": "cd9d481e8e5657193088d13e1578b836fab1b43b37d443cd120e68d719e433b1"
+    },
+    {
+      "bytes": 35039,
+      "member": "records.jsonl",
+      "path": "lakes-records-001.zip",
+      "records": 556,
+      "sha256": "da78de4d46f8b727155bb61cbc0c055cd218d7417d4a8c5f1e5e5d8cb6d4c354"
+    },
+    {
+      "bytes": 183892,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-001.zip",
+      "records": 5000,
+      "sha256": "df944c6d22e3fa49c63123ff6eb42fa6ab68ffcc6726f6e1e11fbd5c93ff22b8"
+    },
+    {
+      "bytes": 164259,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-002.zip",
+      "records": 5000,
+      "sha256": "0669626aaea1b17017e1229a852b2238afaf993686e75e0a59d11ae2855fb589"
+    },
+    {
+      "bytes": 144613,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-003.zip",
+      "records": 5000,
+      "sha256": "2c574b53aeb537bae284edbeb13038f98c4e27906ad3be7deca6ec9b49c37173"
+    },
+    {
+      "bytes": 145075,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-004.zip",
+      "records": 5000,
+      "sha256": "b06803e7105b9dcaad4cef09036b6203a11983568f221c60c361dbc64a094a0e"
+    },
+    {
+      "bytes": 143403,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-005.zip",
+      "records": 5000,
+      "sha256": "53a6c2fd45a79ac75f706e34fd528e04f249f060248998126c68282ce0a288a0"
+    },
+    {
+      "bytes": 141197,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-006.zip",
+      "records": 5000,
+      "sha256": "a5afad900660a28659152d82bc47c1f9e75f3460e9e2231a51e07421a935e480"
+    },
+    {
+      "bytes": 140725,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-007.zip",
+      "records": 5000,
+      "sha256": "c69d30c8886949153baf418d4f50520a3443ea45215a30f510fb7e1667ae80bf"
+    },
+    {
+      "bytes": 141569,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-008.zip",
+      "records": 5000,
+      "sha256": "fad7ece38a61e596f249c7e774706697e35348e92d9a14c04ecc86a8df0d12a1"
+    },
+    {
+      "bytes": 139382,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-009.zip",
+      "records": 5000,
+      "sha256": "81dd985121909d764fa41098b46de0ee76d10f239ed6db4dd7797bc4d0b70420"
+    },
+    {
+      "bytes": 139675,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-010.zip",
+      "records": 5000,
+      "sha256": "e71cad2f1f0a28018ba37927ba3ebd6ea884c0cb717a4756883d73483e09cc7b"
+    },
+    {
+      "bytes": 140051,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-011.zip",
+      "records": 5000,
+      "sha256": "e3bb41ed96419f17e462cd0465266d4b3184688c60ca72f14e25119288367822"
+    },
+    {
+      "bytes": 140068,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-012.zip",
+      "records": 5000,
+      "sha256": "a4d72ab5dbfe751cd952d86b8987eb2aba31b25fd4650456db085d63f075f43c"
+    },
+    {
+      "bytes": 36542,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-013.zip",
+      "records": 1246,
+      "sha256": "63730623aa6ba05dbdf990c73f493c65413b9a72c4ae55b40b5bc7aba76266b6"
+    },
+    {
+      "bytes": 18517,
+      "member": "records.jsonl",
+      "path": "island_areas-records-001.zip",
+      "records": 264,
+      "sha256": "41fbec0ff88ba43be0cd58b746257400b3ef32e25137074121154aca4f861ff2"
+    },
+    {
+      "bytes": 160597,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-014.zip",
+      "records": 5000,
+      "sha256": "18c2837c68f4c1c6b47802a6526ba156110baa59f890a3ae1b33a183f35bf30f"
+    },
+    {
+      "bytes": 153003,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-015.zip",
+      "records": 5000,
+      "sha256": "e22805630206b75383661b1ccb3f1718039acbe7bbde80b0aa9ad4de2f976289"
+    },
+    {
+      "bytes": 153255,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-016.zip",
+      "records": 5000,
+      "sha256": "7e53020d7339df0381280785bdd349131213201cd60e2d7de949a5996f895359"
+    },
+    {
+      "bytes": 165203,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-017.zip",
+      "records": 5000,
+      "sha256": "74b3a59db73ddef4f1ed138bdd33e0045f3d38a79524b93b71bbc965a1c65765"
+    },
+    {
+      "bytes": 160202,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-018.zip",
+      "records": 5000,
+      "sha256": "b0037634ef956b9a6a0c450c42b6c2bdd5dd202779e6f871e467f7399303a9bc"
+    },
+    {
+      "bytes": 147709,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-019.zip",
+      "records": 5000,
+      "sha256": "9a1191964ae25d2777d6932f0ae8467581ea1ea12d78176a73d7030010d049a4"
+    },
+    {
+      "bytes": 147551,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-020.zip",
+      "records": 5000,
+      "sha256": "d734bf81cc3a5b014e29a907079f2065cd0b5ef10bc38c20fc615b1b086fc955"
+    },
+    {
+      "bytes": 147118,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-021.zip",
+      "records": 5000,
+      "sha256": "e8d99cebf0eb700a9010e6f2c5b9c94cb55ecf5d7a5b57aee0e8a071ffc2da0f"
+    },
+    {
+      "bytes": 147399,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-022.zip",
+      "records": 5000,
+      "sha256": "da909d9d7a49b0098ec7f66154167870103eb3a158fd5f57891e5574694ffbb9"
+    },
+    {
+      "bytes": 147625,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-023.zip",
+      "records": 5000,
+      "sha256": "ef6348b004fbea80fff6bd0ff7813758cdabcb87ea98042093271761aa2c4930"
+    },
+    {
+      "bytes": 147896,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-024.zip",
+      "records": 5000,
+      "sha256": "52a825d4fa20a09c48c33683c3b99fb79e02f59c699da8bce08b84b264bcd535"
+    },
+    {
+      "bytes": 149007,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-025.zip",
+      "records": 5000,
+      "sha256": "92bdaa0f2c21316440968cd648fefa36f0b00d74ad1ce7630aa1dbd97e0377bd"
+    },
+    {
+      "bytes": 149554,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-026.zip",
+      "records": 5000,
+      "sha256": "0af92be9f6e98b277106e88389dee5eed128ec1a21b0a65434f54e8b3d4f8ed6"
+    },
+    {
+      "bytes": 154751,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-027.zip",
+      "records": 5000,
+      "sha256": "2fa0d3b742a531e3d1d5e75852791a7140f6078281dea6fce8c3d1a6db148b80"
+    },
+    {
+      "bytes": 61226,
+      "member": "records.jsonl",
+      "path": "coastal_habitat-records-028.zip",
+      "records": 1578,
+      "sha256": "8db0b12a9656eac7f4b256b9cae11bdbab3efabebbd44adce1fbef65e5a29c32"
+    },
+    {
+      "bytes": 8113,
+      "member": "records.jsonl",
+      "path": "airport_areas-records-001.zip",
+      "records": 108,
+      "sha256": "6950b884481db161d05c5dcd0f89f7ba4a2bdbdb0b7d4d5d9a4d01c139d463e8"
+    },
+    {
+      "bytes": 4407,
+      "member": "records.jsonl",
+      "path": "airport_reference_points-records-001.zip",
+      "records": 97,
+      "sha256": "ada3ae361d13cf375af0cb6a9c135f4f7c06bb39a41d81bdf060ae1cb82bd411"
+    },
+    {
+      "bytes": 104890,
+      "member": "records.jsonl",
+      "path": "airport_survey_features-records-001.zip",
+      "records": 3904,
+      "sha256": "2f641587dffc8309be9be912a84af95e32f6c5a0ac92015048f46e7fe5fe8ede"
+    },
+    {
+      "bytes": 4506,
+      "member": "records.jsonl",
+      "path": "airport_terminal_features-records-001.zip",
+      "records": 96,
+      "sha256": "2a4caf151447ad0ae997ff44adbdc30185c2eb0ed4ea2f8e260ef6c2131ba11a"
+    },
+    {
+      "bytes": 276201,
+      "member": "records.jsonl",
+      "path": "natural_park_areas-records-001.zip",
+      "records": 5000,
+      "sha256": "f7058860cdbdfafcdbbcde7b1c34e22bdf51a33cf62be73313e2348534c4797b"
+    },
+    {
+      "bytes": 277428,
+      "member": "records.jsonl",
+      "path": "natural_park_areas-records-002.zip",
+      "records": 5000,
+      "sha256": "5f9bb695b91639b8aa81ac19c16b9bc6e31f9df59d26510a7130b8f5e6fa90ce"
+    },
+    {
+      "bytes": 299518,
+      "member": "records.jsonl",
+      "path": "natural_park_areas-records-003.zip",
+      "records": 5000,
+      "sha256": "dc05edad68b57646cc5bf5b2525e65d029de3f1d8eb6f5e502edc5c892c8847a"
+    },
+    {
+      "bytes": 241726,
+      "member": "records.jsonl",
+      "path": "natural_park_areas-records-004.zip",
+      "records": 3961,
+      "sha256": "be574ff7f38435082c12e69ff6f29d8218e72244ef6ccfa436a5a377b74625b2"
+    },
+    {
+      "bytes": 6128,
+      "member": "records.jsonl",
+      "path": "okinawa_craft_areas-records-001.zip",
+      "records": 116,
+      "sha256": "fcd29b42376e6b66eae985167c995c3044f7d57fd6b74aa0427579262d2706a2"
+    },
+    {
+      "bytes": 1351373,
+      "member": "records.jsonl",
+      "path": "japansearch_metadata-records-001.zip",
+      "records": 2000,
+      "sha256": "4c97790bf20e88ede25605ecdff706806498371e5e3c8e15319dbf8ae4cffc3c"
+    },
+    {
+      "bytes": 1157948,
+      "member": "records.jsonl",
+      "path": "japansearch_metadata-records-002.zip",
+      "records": 1688,
+      "sha256": "3419fce6514ada1103d142182f2fbc54a91f7087d5a7398ab0834e951305673c"
+    },
+    {
+      "bytes": 32925,
+      "member": "records.jsonl",
+      "path": "satoyama_sites-records-001.zip",
+      "records": 507,
+      "sha256": "5467b699d46d528da629f5603f0a2f48adf3c0995c19fd6e56a7283228a0a204"
+    },
+    {
+      "bytes": 5755,
+      "member": "records.jsonl",
+      "path": "water_source_forests-records-001.zip",
+      "records": 100,
+      "sha256": "3782290fbd39f0a2f7e5001c64c11ae63f7a5a27348a71c106964a9872f1cb75"
+    },
+    {
+      "bytes": 6870,
+      "member": "records.jsonl",
+      "path": "water_towns-records-001.zip",
+      "records": 107,
+      "sha256": "2bdb240770bb95c14f361b4d90d3aeac3e23f836586e4aeb59d93fbfdc82ee9e"
+    },
+    {
+      "bytes": 7690,
+      "member": "records.jsonl",
+      "path": "infra_facilities-records-001.zip",
+      "records": 108,
+      "sha256": "ca9c8fdcfe3fd6493e8d8146d8248b04bc339138ad5d56d72b6df9eb6253271a"
+    },
+    {
+      "bytes": 6189,
+      "member": "records.jsonl",
+      "path": "water_history-records-001.zip",
+      "records": 64,
+      "sha256": "1aece8dbadad76769fb75c8fb1b957bf7ded8cc33969d49e82ce59b88e358360"
+    },
+    {
+      "bytes": 10831,
+      "member": "records.jsonl",
+      "path": "agriculture_gi-records-001.zip",
+      "records": 183,
+      "sha256": "9911d37c7ecce219d72b32f6528a6fe5481b154155110d41772689f81254071c"
+    },
+    {
+      "bytes": 6818,
+      "member": "records.jsonl",
+      "path": "national_park_courses-records-001.zip",
+      "records": 48,
+      "sha256": "c83639ff102ab912994b1fda57fe94ec72ea64d6a35e3204720b701738095d96"
+    },
+    {
+      "bytes": 3752,
+      "member": "records.jsonl",
+      "path": "national_park_overviews-records-001.zip",
+      "records": 35,
+      "sha256": "265c8d362f7b5518b79ccdc358e29c51259db860b073a4e12578484ebd5a59bf"
+    },
+    {
+      "bytes": 2592,
+      "member": "records.jsonl",
+      "path": "ecotourism_plans-records-001.zip",
+      "records": 31,
+      "sha256": "e9161c2142973d712e85e92a7f938ea0fa014c244ca26d74d87b11d86fefb32d"
+    },
+    {
+      "bytes": 1272,
+      "member": "records.jsonl",
+      "path": "waterfowl_centres-records-001.zip",
+      "records": 12,
+      "sha256": "db0de99f9d6e5fe4329aa252618b2220058cb9da12f2c3eed2022ea2fb1c4a11"
+    },
+    {
+      "bytes": 8108,
+      "member": "records.jsonl",
+      "path": "heritage_stories-records-001.zip",
+      "records": 102,
+      "sha256": "e1e3309ed51a313990c5ae7f3b731d1a274040242c6cc0050f3feb30e156ef46"
+    },
+    {
+      "bytes": 911,
+      "member": "records.jsonl",
+      "path": "cycle_routes-records-001.zip",
+      "records": 6,
+      "sha256": "194ca0d422a8bfe121230eeda0e22d254850392e69c4a8e61e9fc4d5f454ce5c"
+    },
+    {
+      "bytes": 544,
+      "member": "records.jsonl",
+      "path": "lighthouse_details-records-001.zip",
+      "records": 2,
+      "sha256": "7310bc9b6f2ee42c0c1b048318175b36374397b135de5f07f13d0162d480444b"
+    },
+    {
+      "bytes": 39416,
+      "member": "records.jsonl",
+      "path": "important_wetlands-records-001.zip",
+      "records": 633,
+      "sha256": "dc1a87b169c16eb29e253ab2f0c5f512c903e16f225c8503e8f22f69c2f97cba"
+    },
+    {
+      "bytes": 5755,
+      "member": "records.jsonl",
+      "path": "historical_cities-records-001.zip",
+      "records": 102,
+      "sha256": "0407f79ca67fca3d48b364fe53fbc731f7d074b1e397af943c3bd6f6bed71d3b"
+    },
+    {
+      "bytes": 160144,
+      "member": "records.jsonl",
+      "path": "long_trail_courses-records-001.zip",
+      "records": 1275,
+      "sha256": "72e36de2694edda05e9e82a8bd9cec2de1d52f9524e7a40809c32ba269daa514"
+    },
+    {
+      "bytes": 21290,
+      "member": "records.jsonl",
+      "path": "hokkaido_trail_courses-records-001.zip",
+      "records": 289,
+      "sha256": "e32849736284470d151ec8c4dbfd599d206fffc56cdbd52a90871b80fbaabb8d"
+    },
+    {
+      "bytes": 296349,
+      "member": "sources.jsonl",
+      "path": "source-register.zip",
+      "records": 2165,
+      "sha256": "38f07347920caa12333717d15eef01678cc81d7d91b5a249a13f81db35fc7885"
+    },
+    {
+      "bytes": 16594,
+      "member": "layers.jsonl",
+      "path": "geometry-layers.zip",
+      "records": 304,
+      "sha256": "0809b235abcae7fc07d831e460bfd4e85c62fb3cf956942ec40e352539378bb4"
+    },
+    {
+      "bytes": 26719,
+      "member": "audit.jsonl",
+      "path": "adapter-audit.zip",
+      "records": 859,
+      "sha256": "f430b7a1b036dde8ca04cf8bdd8c6644a56be2792f1f73741b0188c954be5f93"
+    },
+    {
+      "bytes": 295993,
+      "member": "inventory.jsonl",
+      "path": "original-inventory-01.zip",
+      "records": 5000,
+      "sha256": "db19921a20a253afecd4598da053647196f3edc6c1828781c55782dc4b70036b"
+    },
+    {
+      "bytes": 370138,
+      "member": "inventory.jsonl",
+      "path": "original-inventory-02.zip",
+      "records": 5000,
+      "sha256": "416ef5708a45adcdf084374395718448fdec15f8afd0a234e79493e77e0886ad"
+    },
+    {
+      "bytes": 399818,
+      "member": "inventory.jsonl",
+      "path": "original-inventory-03.zip",
+      "records": 5000,
+      "sha256": "83909977af3ff0740e370d67650231f3bd646fa78e15a774ae209c998073ac14"
+    },
+    {
+      "bytes": 314362,
+      "member": "inventory.jsonl",
+      "path": "original-inventory-04.zip",
+      "records": 4425,
+      "sha256": "60b04e6c1ceeed83dbf04cd72fcbf6212009910ade96c9c859bd9daa08086356"
+    }
+  ],
+  "automatic_cross_source_merges": 0,
+  "base_layers": [
+    "data/normalized/v1",
+    "data/normalized/v2"
+  ],
+  "base_records": 474478,
+  "combined_records": 713310,
+  "datasets": {
+    "agriculture_gi": {
+      "named_records": 183,
+      "records": 183,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "airport_areas": {
+      "named_records": 108,
+      "records": 108,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 108
+    },
+    "airport_reference_points": {
+      "named_records": 0,
+      "records": 97,
+      "with_address": 0,
+      "with_coordinates": 97,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "airport_survey_features": {
+      "named_records": 0,
+      "records": 3904,
+      "with_address": 0,
+      "with_coordinates": 3904,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "airport_terminal_features": {
+      "named_records": 0,
+      "records": 96,
+      "with_address": 0,
+      "with_coordinates": 96,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "coastal_habitat": {
+      "named_records": 0,
+      "records": 132824,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 61710
+    },
+    "cycle_routes": {
+      "named_records": 6,
+      "records": 6,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "ecotourism_plans": {
+      "named_records": 31,
+      "records": 31,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "giant_tree_areas": {
+      "named_records": 929,
+      "records": 1045,
+      "with_address": 1045,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 1045
+    },
+    "giant_tree_points": {
+      "named_records": 5320,
+      "records": 36830,
+      "with_address": 36830,
+      "with_coordinates": 36830,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 36830
+    },
+    "heritage_stories": {
+      "named_records": 102,
+      "records": 102,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 102
+    },
+    "historical_cities": {
+      "named_records": 102,
+      "records": 102,
+      "with_address": 102,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 102
+    },
+    "hokkaido_trail_courses": {
+      "named_records": 289,
+      "records": 289,
+      "with_address": 289,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 289
+    },
+    "important_wetlands": {
+      "named_records": 633,
+      "records": 633,
+      "with_address": 633,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 633
+    },
+    "infra_facilities": {
+      "named_records": 108,
+      "records": 108,
+      "with_address": 1,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 1
+    },
+    "island_areas": {
+      "named_records": 264,
+      "records": 264,
+      "with_address": 264,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 264
+    },
+    "japansearch_metadata": {
+      "named_records": 3688,
+      "records": 3688,
+      "with_address": 3686,
+      "with_coordinates": 3686,
+      "with_english_name": 3688,
+      "with_geometry": 0,
+      "with_prefecture": 3686
+    },
+    "lakes": {
+      "named_records": 556,
+      "records": 556,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 429
+    },
+    "lighthouse_details": {
+      "named_records": 2,
+      "records": 2,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "long_trail_courses": {
+      "named_records": 1275,
+      "records": 1275,
+      "with_address": 1206,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 1275
+    },
+    "municipal_csv_recovery": {
+      "named_records": 3316,
+      "records": 3316,
+      "with_address": 2319,
+      "with_coordinates": 928,
+      "with_english_name": 1,
+      "with_geometry": 0,
+      "with_prefecture": 784
+    },
+    "municipal_geojson": {
+      "named_records": 1429,
+      "records": 1429,
+      "with_address": 1067,
+      "with_coordinates": 1085,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 575
+    },
+    "municipal_json": {
+      "named_records": 572,
+      "records": 572,
+      "with_address": 566,
+      "with_coordinates": 354,
+      "with_english_name": 117,
+      "with_geometry": 0,
+      "with_prefecture": 568
+    },
+    "municipal_kml": {
+      "named_records": 598,
+      "records": 598,
+      "with_address": 575,
+      "with_coordinates": 596,
+      "with_english_name": 1,
+      "with_geometry": 0,
+      "with_prefecture": 573
+    },
+    "municipal_xlsx": {
+      "named_records": 30824,
+      "records": 30824,
+      "with_address": 29540,
+      "with_coordinates": 6039,
+      "with_english_name": 2133,
+      "with_geometry": 0,
+      "with_prefecture": 25341
+    },
+    "national_park_courses": {
+      "named_records": 48,
+      "records": 48,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "national_park_overviews": {
+      "named_records": 35,
+      "records": 35,
+      "with_address": 35,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 28
+    },
+    "natural_park_areas": {
+      "named_records": 3987,
+      "records": 18961,
+      "with_address": 4871,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 18961
+    },
+    "okinawa_craft_areas": {
+      "named_records": 85,
+      "records": 116,
+      "with_address": 116,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 116
+    },
+    "satoyama_sites": {
+      "named_records": 507,
+      "records": 507,
+      "with_address": 507,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 507
+    },
+    "water_history": {
+      "named_records": 64,
+      "records": 64,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "water_source_forests": {
+      "named_records": 100,
+      "records": 100,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 100
+    },
+    "water_towns": {
+      "named_records": 107,
+      "records": 107,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "waterfowl_centres": {
+      "named_records": 12,
+      "records": 12,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    }
+  },
+  "geometry_index_features": 194801,
+  "geometry_layers": 304,
+  "gis_counts": {
+    "airport_areas": 108,
+    "airport_reference_points": 97,
+    "airport_survey_features": 3904,
+    "airport_terminal_features": 96,
+    "coastal_habitat": 132824,
+    "giant_tree_areas": 1045,
+    "giant_tree_points": 36830,
+    "island_areas": 264,
+    "lakes": 556,
+    "natural_park_areas": 18961,
+    "okinawa_craft_areas": 116
+  },
+  "inventory_status": {
+    "manual_adapter_pending": 989,
+    "not_saved_content_review": 9,
+    "not_saved_duplicate_exact_bytes": 14,
+    "not_saved_failed": 223,
+    "not_saved_format_deferred": 211,
+    "not_saved_legacy_format_review": 44,
+    "not_saved_license_review": 773,
+    "not_saved_link_review": 6,
+    "not_saved_prior_exact_bytes": 41,
+    "not_saved_prior_resource": 527,
+    "not_saved_scope_deferred": 1966,
+    "other_format_review": 3,
+    "previous_layer_or_exact_original": 12007,
+    "statistics_or_non_tourism_review": 447,
+    "v3_normalized": 1965,
+    "v3_review_or_alias": 200
+  },
+  "new_records": 238832,
+  "pending_by_format": {
+    "CSV": 123,
+    "GEOJSON": 3,
+    "HTML": 814,
+    "JSON": 2,
+    "KML": 2,
+    "PDF": 132,
+    "XLS": 5,
+    "XLSX": 73,
+    "html": 7,
+    "pdf": 22,
+    "unspecified": 3,
+    "xlsx": 6
+  },
+  "pending_by_manifest": {
+    "agri_heritage": 3,
+    "bodik": 3,
+    "candidate_round": 15,
+    "culture_supplement": 7,
+    "designated_nature": 6,
+    "disaster_lore": 4,
+    "forest_tourism": 4,
+    "gsi_landforms": 10,
+    "heritage_stories": 206,
+    "historic_places": 154,
+    "ibaraki_supplement": 13,
+    "industry_round": 117,
+    "industry_supplement": 19,
+    "kawamachi": 13,
+    "lighthouses": 13,
+    "local_experience": 125,
+    "marine_round": 48,
+    "marine_tourism": 2,
+    "municipal_batch": 112,
+    "national": 35,
+    "national_park_tourism": 107,
+    "nature_round": 31,
+    "regional": 43,
+    "regional_supplement": 2,
+    "satoyama": 58,
+    "tourism_organizations": 7,
+    "tourism_routes": 9,
+    "water_heritage": 20,
+    "water_source_forests": 1,
+    "water_towns": 5
+  },
+  "raw_members_sha256_verified": 2165,
+  "schema_version": "3.0-incremental",
+  "source_register_records": 2165,
+  "type_counts": {
+    "craft_region_geometry": 116,
+    "cultural_content_metadata": 3688,
+    "designated_natural_area": 633,
+    "designated_region_geometry": 264,
+    "environmental_geometry": 132824,
+    "event_listing": 433,
+    "heritage_listing": 24356,
+    "historical_region": 102,
+    "infrastructure_listing": 108,
+    "interpretive_text": 102,
+    "municipal_listing": 4435,
+    "natural_area_feature": 556,
+    "natural_site": 607,
+    "natural_survey_feature": 37875,
+    "park_listing": 7581,
+    "place": 12,
+    "protected_area_geometry": 18961,
+    "region": 142,
+    "regional_plan": 31,
+    "regional_product": 183,
+    "route": 1618,
+    "transport_airport_feature": 4205
+  },
+  "used_source_keys": 1965,
+  "within_source_official_id_merges": [
+    "important_wetlands"
+  ]
+}

@@ -985,5 +985,36 @@
     "candidate_groups": 6554,
     "automatic_cross_source_merges": 0,
     "note": "Additive layer; source listing and GIS feature counts, not unique tourist destinations. Raw counters unchanged."
+  },
+  "normalization_v3": {
+    "schema_version": "3.0-incremental",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/v3/summary.json",
+    "new_records": 238832,
+    "combined_records": 713310,
+    "datasets": 34,
+    "geometry_index_features": 194801,
+    "geometry_layers": 304,
+    "raw_members_sha256_verified": 2165,
+    "inventory_status": {
+      "manual_adapter_pending": 989,
+      "not_saved_content_review": 9,
+      "not_saved_duplicate_exact_bytes": 14,
+      "not_saved_failed": 223,
+      "not_saved_format_deferred": 211,
+      "not_saved_legacy_format_review": 44,
+      "not_saved_license_review": 773,
+      "not_saved_link_review": 6,
+      "not_saved_prior_exact_bytes": 41,
+      "not_saved_prior_resource": 527,
+      "not_saved_scope_deferred": 1966,
+      "other_format_review": 3,
+      "previous_layer_or_exact_original": 12007,
+      "statistics_or_non_tourism_review": 447,
+      "v3_normalized": 1965,
+      "v3_review_or_alias": 200
+    },
+    "automatic_cross_source_merges": 0,
+    "note": "Additive source listing, metadata, and geometry index records, not distinct tourist destinations. Conversion is incomplete; review inventory. Raw counters unchanged."
   }
 }
