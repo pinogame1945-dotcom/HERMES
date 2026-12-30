@@ -1,7 +1,7 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 14618,
-  "original_bytes": 669850463,
+  "original_files": 15253,
+  "original_bytes": 683307181,
   "csv_rows": 192044,
   "regional_originals": 662,
   "regional_counts": {
@@ -443,11 +443,12 @@
   "tagengo_detail_01_original_files": 800,
   "tagengo_detail_01_original_bytes": 18754571,
   "tagengo_detail_01_csv_rows": 0,
-  "tagengo_detail_saved_urls": 8888,
+  "tagengo_detail_saved_urls": 9310,
   "tagengo_detail_index_unique_urls": 9314,
-  "tagengo_detail_remaining_urls": 426,
+  "tagengo_detail_remaining_urls": 4,
   "tagengo_detail_completed_nonempty_prefectures": [
     "三重県",
+    "京都府",
     "佐賀県",
     "兵庫県",
     "北海道",
@@ -813,5 +814,42 @@
   "lighthouses_card_address_fields": 161,
   "lighthouses_card_qr_location_fields": 161,
   "lighthouses_meiji_detail_pages": 2,
-  "lighthouses_deferred_pdf_urls": 2
+  "lighthouses_deferred_pdf_urls": 2,
+  "tagengo_detail_10_original_files": 422,
+  "tagengo_detail_10_original_bytes": 10028939,
+  "tagengo_detail_10_csv_rows": 0,
+  "water_source_forests_original_files": 101,
+  "water_source_forests_original_bytes": 1814892,
+  "water_source_forests_csv_rows": 0,
+  "water_source_forests_archive_parts": 1,
+  "water_source_forests_status_counts": {
+    "downloaded": 101
+  },
+  "water_source_forests_indexed_detail_urls": 100,
+  "water_source_forests_detail_urls_saved": 100,
+  "water_source_forests_deferred_document_urls": 4,
+  "water_source_forests_detail_location_label_count": 100,
+  "water_source_forests_detail_access_label_count": 100,
+  "water_source_forests_detail_forest_condition_label_count": 100,
+  "water_source_forests_detail_water_condition_label_count": 100,
+  "water_source_forests_detail_region_overview_label_count": 100,
+  "water_source_forests_detail_map_link_count": 100,
+  "water_towns_original_files": 112,
+  "water_towns_original_bytes": 1612887,
+  "water_towns_csv_rows": 0,
+  "water_towns_archive_parts": 1,
+  "water_towns_status_counts": {
+    "downloaded": 112
+  },
+  "water_towns_indexed_detail_urls": 107,
+  "water_towns_detail_urls_saved": 107,
+  "water_towns_deferred_document_urls": 9,
+  "water_towns_detail_access_label_count": 107,
+  "water_towns_detail_sightseeing_label_count": 107,
+  "water_towns_detail_festival_label_count": 107,
+  "water_towns_detail_specialty_label_count": 107,
+  "water_towns_detail_contact_label_count": 107,
+  "tagengo_detail_normal_pending_urls": 0,
+  "tagengo_detail_held_urls": 4,
+  "tagengo_detail_current_index_exhausted": true
 }

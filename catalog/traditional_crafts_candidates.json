@@ -1,0 +1,37 @@
+{
+  "scope": "経済産業省 伝統的工芸品指定品目の全国原典（未取得）",
+  "publisher": "経済産業省",
+  "checked_at": "2026-12-30T08:44:20.434437+00:00",
+  "status": "access_review",
+  "note": "公式検索結果で政策ページ・報道発表・利用規約を確認。HTTP 403のため一次資料の取得を停止。添付PDFの直接取得や再配布は行わない。",
+  "resources": [
+    {
+      "resource_url": "https://www.meti.go.jp/main/rules.html",
+      "series": "policy",
+      "status": "failed",
+      "http_status": 403
+    },
+    {
+      "resource_url": "https://www.meti.go.jp/policy/mono_info_service/mono/nichiyo-densan/index.html",
+      "series": "index",
+      "status": "failed",
+      "http_status": 403
+    },
+    {
+      "resource_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001.html",
+      "series": "designation_notice",
+      "status": "failed",
+      "http_status": 403,
+      "edition": "2025-10-27",
+      "reported_designated_items": 244,
+      "policy_url": "https://www.meti.go.jp/main/rules.html"
+    },
+    {
+      "resource_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf",
+      "series": "prefecture_designation_list",
+      "status": "scope_deferred",
+      "edition": "2025-10-27",
+      "reason": "policy and origin access review; not downloaded"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "林野庁 水源の森百選",
+  "original_files": 101,
+  "original_bytes": 1814892,
+  "csv_rows": 0,
+  "archive_parts": 1,
+  "status_counts": {
+    "downloaded": 101
+  },
+  "indexed_detail_urls": 100,
+  "detail_urls_saved": 100,
+  "deferred_document_urls": 4,
+  "detail_location_label_count": 100,
+  "detail_access_label_count": 100,
+  "detail_forest_condition_label_count": 100,
+  "detail_water_condition_label_count": 100,
+  "detail_region_overview_label_count": 100,
+  "detail_map_link_count": 100
+}

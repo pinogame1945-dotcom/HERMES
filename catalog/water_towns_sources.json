@@ -1,0 +1,985 @@
+{
+  "scope": "国土交通省 水の郷百選",
+  "index_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/ichiran.htm",
+  "index_sha256": "dd998e4b20fa3d00d7e3e9801b72546c26470cf0c24ea4940c5e49b8817af606",
+  "index_retrieved_at": "2026-12-30T08:40:59.590148+00:00",
+  "policy": [
+    {
+      "url": "https://www.mlit.go.jp/link.html",
+      "retrieved_at": "2026-12-30T08:41:33.761757+00:00",
+      "sha256": "8d73d659e9fa5f64a24499428e8a8599b160a954cb5ffb2aacac898ab19f200b",
+      "bytes": 10457,
+      "archive_member": "evidence/policy.html"
+    },
+    {
+      "url": "https://www.mlit.go.jp/page/kanbo01_hy_003657.html",
+      "retrieved_at": "2026-12-30T08:43:21.818171+00:00",
+      "sha256": "ef11713a6c7c376dc5d197ac4a7dc6ff4ed3a3dca3e309d2fbe41f6f6725b3da",
+      "bytes": 5846,
+      "archive_member": "evidence/annex.html"
+    }
+  ],
+  "resources": [
+    {
+      "series": "top",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/index.htm",
+      "cache_key": "water-top.html"
+    },
+    {
+      "series": "index",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/ichiran.htm",
+      "cache_key": "water-index.html"
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/kimobetu.htm",
+      "cache_key": "water-tohoku-kimobetu.html",
+      "index_labels": [
+        "喜茂別町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/kyogoku.htm",
+      "cache_key": "water-tohoku-kyogoku.html",
+      "index_labels": [
+        "京極町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/bifuka.htm",
+      "cache_key": "water-tohoku-bifuka.html",
+      "index_labels": [
+        "美深町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/taiki.htm",
+      "cache_key": "water-tohoku-taiki.html",
+      "index_labels": [
+        "大樹町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/turata.htm",
+      "cache_key": "water-tohoku-turata.html",
+      "index_labels": [
+        "鶴田町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/towada.htm",
+      "cache_key": "water-tohoku-towada.html",
+      "index_labels": [
+        "十和田市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/morioka.htm",
+      "cache_key": "water-tohoku-morioka.html",
+      "index_labels": [
+        "盛岡市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/isawa.htm",
+      "cache_key": "water-tohoku-isawa.html",
+      "index_labels": [
+        "胆沢町",
+        "(現奥州市胆沢区)"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/iwaizumi.htm",
+      "cache_key": "water-tohoku-iwaizumi.html",
+      "index_labels": [
+        "岩泉町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/ishinomaki.htm",
+      "cache_key": "water-tohoku-ishinomaki.html",
+      "index_labels": [
+        "石巻市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/shitigashuku.htm",
+      "cache_key": "water-tohoku-shitigashuku.html",
+      "index_labels": [
+        "七ヶ宿町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/kitaakita.htm",
+      "cache_key": "water-tohoku-kitaakita.html",
+      "index_labels": [
+        "北秋田市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/misato.htm",
+      "cache_key": "water-tohoku-misato.html",
+      "index_labels": [
+        "美郷町六郷"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/nagai.htm",
+      "cache_key": "water-tohoku-nagai.html",
+      "index_labels": [
+        "長井市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/nishikawa.htm",
+      "cache_key": "water-tohoku-nishikawa.html",
+      "index_labels": [
+        "西川町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/yuza.htm",
+      "cache_key": "water-tohoku-yuza.html",
+      "index_labels": [
+        "遊佐町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/yawata.htm",
+      "cache_key": "water-tohoku-yawata.html",
+      "index_labels": [
+        "八幡町",
+        "(現酒田市の一部)"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/koriyama.htm",
+      "cache_key": "water-tohoku-koriyama.html",
+      "index_labels": [
+        "郡山市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/tadami.htm",
+      "cache_key": "water-tohoku-tadami.html",
+      "index_labels": [
+        "只見町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/tohoku/nishigou.htm",
+      "cache_key": "water-tohoku-nishigou.html",
+      "index_labels": [
+        "西郷村"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/tuchiura.htm",
+      "cache_key": "water-kantou-tuchiura.html",
+      "index_labels": [
+        "土浦市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/daigo.htm",
+      "cache_key": "water-kantou-daigo.html",
+      "index_labels": [
+        "大子町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/motegi.htm",
+      "cache_key": "water-kantou-motegi.html",
+      "index_labels": [
+        "茂木町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/nasukarasuyama.htm",
+      "cache_key": "water-kantou-nasukarasuyama.html",
+      "index_labels": [
+        "那須烏山市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/maebashi.htm",
+      "cache_key": "water-kantou-maebashi.html",
+      "index_labels": [
+        "前橋市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/kanra.htm",
+      "cache_key": "water-kantou-kanra.html",
+      "index_labels": [
+        "甘楽町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/kazo.htm",
+      "cache_key": "water-kantou-kazo.html",
+      "index_labels": [
+        "加須市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/yorii.htm",
+      "cache_key": "water-kantou-yorii.html",
+      "index_labels": [
+        "寄居町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/kitakawabe.htm",
+      "cache_key": "water-kantou-kitakawabe.html",
+      "index_labels": [
+        "北川辺町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/sawara.htm",
+      "cache_key": "water-kantou-sawara.html",
+      "index_labels": [
+        "香取市",
+        "（佐原区）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/omigawa.htm",
+      "cache_key": "water-kantou-omigawa.html",
+      "index_labels": [
+        "香取市",
+        "（小見川区）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/sumidaku.htm",
+      "cache_key": "water-kantou-sumidaku.html",
+      "index_labels": [
+        "墨田区"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/hino.htm",
+      "cache_key": "water-kantou-hino.html",
+      "index_labels": [
+        "日野市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/minamiashigara.htm",
+      "cache_key": "water-kantou-minamiashigara.html",
+      "index_labels": [
+        "南足柄市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kantou/kiyokawa.htm",
+      "cache_key": "water-kantou-kiyokawa.html",
+      "index_labels": [
+        "清川村"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/kosuge.htm",
+      "cache_key": "water-hokuriku-kosuge.html",
+      "index_labels": [
+        "小菅村"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/niigata.htm",
+      "cache_key": "water-hokuriku-niigata.html",
+      "index_labels": [
+        "新潟市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/uonuma.htm",
+      "cache_key": "water-hokuriku-uonuma.html",
+      "index_labels": [
+        "魚沼市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/tsunan.htm",
+      "cache_key": "water-hokuriku-tsunan.html",
+      "index_labels": [
+        "津南町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/kurobe.htm",
+      "cache_key": "water-hokuriku-kurobe.html",
+      "index_labels": [
+        "黒部市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/tonamishi.htm",
+      "cache_key": "water-hokuriku-tonamishi.html",
+      "index_labels": [
+        "砺波市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/nyuzen.htm",
+      "cache_key": "water-hokuriku-nyuzen.html",
+      "index_labels": [
+        "入善町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/shougawa.htm",
+      "cache_key": "water-hokuriku-shougawa.html",
+      "index_labels": [
+        "砺波市庄川町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/komatsu.htm",
+      "cache_key": "water-hokuriku-komatsu.html",
+      "index_labels": [
+        "小松市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/wajima.htm",
+      "cache_key": "water-hokuriku-wajima.html",
+      "index_labels": [
+        "輪島市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/hakusan.htm",
+      "cache_key": "water-hokuriku-hakusan.html",
+      "index_labels": [
+        "白山市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/ohono.htm",
+      "cache_key": "water-hokuriku-ohono.html",
+      "index_labels": [
+        "大野市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/wakasa.htm",
+      "cache_key": "water-hokuriku-wakasa.html",
+      "index_labels": [
+        "若狭町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/minowa.htm",
+      "cache_key": "water-hokuriku-minowa.html",
+      "index_labels": [
+        "箕輪町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/kiso.htm",
+      "cache_key": "water-hokuriku-kiso.html",
+      "index_labels": [
+        "木曽町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/hokuriku/azumino.htm",
+      "cache_key": "water-hokuriku-azumino.html",
+      "index_labels": [
+        "安曇野市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chubu/oogaki.htm",
+      "cache_key": "water-chubu-oogaki.html",
+      "index_labels": [
+        "大垣市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chubu/kaizu.htm",
+      "cache_key": "water-chubu-kaizu.html",
+      "index_labels": [
+        "海津町",
+        "(現海津市の一部)"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chubu/gujo.htm",
+      "cache_key": "water-chubu-gujo.html",
+      "index_labels": [
+        "郡上市",
+        "(旧八幡町)"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chubu/gero.htm",
+      "cache_key": "water-chubu-gero.html",
+      "index_labels": [
+        "下呂市 馬瀬"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chubu/mishima.htm",
+      "cache_key": "water-chubu-mishima.html",
+      "index_labels": [
+        "三島市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chubu/hamamatsu.htm",
+      "cache_key": "water-chubu-hamamatsu.html",
+      "index_labels": [
+        "浜松市",
+        "（旧天竜市）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chubu/kawanegou.htm",
+      "cache_key": "water-chubu-kawanegou.html",
+      "index_labels": [
+        "かわね郷 (川根町・川根本町)"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chubu/toyota.htm",
+      "cache_key": "water-chubu-toyota.html",
+      "index_labels": [
+        "豊田市",
+        "（旭地区）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chubu/nagashima.htm",
+      "cache_key": "water-chubu-nagashima.html",
+      "index_labels": [
+        "長島町",
+        "(現桑名市の一部)"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kinki/oumihachiman.htm",
+      "cache_key": "water-kinki-oumihachiman.html",
+      "index_labels": [
+        "近江八幡市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kinki/koura.htm",
+      "cache_key": "water-kinki-koura.html",
+      "index_labels": [
+        "甲良町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kinki/maibara.htm",
+      "cache_key": "water-kinki-maibara.html",
+      "index_labels": [
+        "米原市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kinki/takashima.htm",
+      "cache_key": "water-kinki-takashima.html",
+      "index_labels": [
+        "高島市",
+        "（マキノ町）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kinki/nantan.htm",
+      "cache_key": "water-kinki-nantan.html",
+      "index_labels": [
+        "南丹市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kinki/osakasayama.htm",
+      "cache_key": "water-kinki-osakasayama.html",
+      "index_labels": [
+        "大阪狭山市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kinki/toyooka.htm",
+      "cache_key": "water-kinki-toyooka.html",
+      "index_labels": [
+        "豊岡市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kinki/kamigori.htm",
+      "cache_key": "water-kinki-kamigori.html",
+      "index_labels": [
+        "上郡町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kinki/shiso.htm",
+      "cache_key": "water-kinki-shiso.html",
+      "index_labels": [
+        "宍粟市",
+        "（旧千種町）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kinki/tenkawamura.htm",
+      "cache_key": "water-kinki-tenkawamura.html",
+      "index_labels": [
+        "天川村"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kinki/hidakagawa.htm",
+      "cache_key": "water-kinki-hidakagawa.html",
+      "index_labels": [
+        "日高川町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/yodoe.htm",
+      "cache_key": "water-chugoku-yodoe.html",
+      "index_labels": [
+        "淀江町",
+        "(現米子市の一部)"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/matsue.htm",
+      "cache_key": "water-chugoku-matsue.html",
+      "index_labels": [
+        "松江市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/gotsu.htm",
+      "cache_key": "water-chugoku-gotsu.html",
+      "index_labels": [
+        "江津市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/tsuwano.htm",
+      "cache_key": "water-chugoku-tsuwano.html",
+      "index_labels": [
+        "津和野町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/okayama.htm",
+      "cache_key": "water-chugoku-okayama.html",
+      "index_labels": [
+        "岡山市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/kamo.htm",
+      "cache_key": "water-chugoku-kamo.html",
+      "index_labels": [
+        "加茂町",
+        "(現津山市の一部)"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/hiroshima.htm",
+      "cache_key": "water-chugoku-hiroshima.html",
+      "index_labels": [
+        "広島市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/higashihiroshima.htm",
+      "cache_key": "water-chugoku-higashihiroshima.html",
+      "index_labels": [
+        "東広島市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/yamaguchi.htm",
+      "cache_key": "water-chugoku-yamaguchi.html",
+      "index_labels": [
+        "山口市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/hagi.htm",
+      "cache_key": "water-chugoku-hagi.html",
+      "index_labels": [
+        "萩市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/tokushima.htm",
+      "cache_key": "water-chugoku-tokushima.html",
+      "index_labels": [
+        "徳島市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/mannou.htm",
+      "cache_key": "water-chugoku-mannou.html",
+      "index_labels": [
+        "まんのう町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/saijyo.htm",
+      "cache_key": "water-chugoku-saijyo.html",
+      "index_labels": [
+        "西条市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/shimanto.htm",
+      "cache_key": "water-chugoku-shimanto.html",
+      "index_labels": [
+        "四万十市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/reihoku.htm",
+      "cache_key": "water-chugoku-reihoku.html",
+      "index_labels": [
+        "高知県嶺北地域 （本山町・大豊町・土佐町・大川村・いの町(旧本川村)）"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/yusuhara.htm",
+      "cache_key": "water-chugoku-yusuhara.html",
+      "index_labels": [
+        "梼原町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/chugoku/towason.htm",
+      "cache_key": "water-chugoku-towason.html",
+      "index_labels": [
+        "十和村",
+        "(現四万十町の一部)"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/yanagawa.htm",
+      "cache_key": "water-kyushu-yanagawa.html",
+      "index_labels": [
+        "柳川市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/asakura.htm",
+      "cache_key": "water-kyushu-asakura.html",
+      "index_labels": [
+        "朝倉市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/saga.htm",
+      "cache_key": "water-kyushu-saga.html",
+      "index_labels": [
+        "佐賀市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/fuji.htm",
+      "cache_key": "water-kyushu-fuji.html",
+      "index_labels": [
+        "佐賀市富士町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/kanzaki.htm",
+      "cache_key": "water-kyushu-kanzaki.html",
+      "index_labels": [
+        "神埼市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/shimabara.htm",
+      "cache_key": "water-kyushu-shimabara.html",
+      "index_labels": [
+        "島原市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/kumamoto.htm",
+      "cache_key": "water-kyushu-kumamoto.html",
+      "index_labels": [
+        "熊本市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/minamiaso.htm",
+      "cache_key": "water-kyushu-minamiaso.html",
+      "index_labels": [
+        "南阿蘇村"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/kashima.htm",
+      "cache_key": "water-kyushu-kashima.html",
+      "index_labels": [
+        "嘉島町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/yamato.htm",
+      "cache_key": "water-kyushu-yamato.html",
+      "index_labels": [
+        "山都町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/hita.htm",
+      "cache_key": "water-kyushu-hita.html",
+      "index_labels": [
+        "日田市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/taketa.htm",
+      "cache_key": "water-kyushu-taketa.html",
+      "index_labels": [
+        "竹田市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/bungo-ohno.htm",
+      "cache_key": "water-kyushu-bungo-ohno.html",
+      "index_labels": [
+        "豊後大野市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/yamakuni.htm",
+      "cache_key": "water-kyushu-yamakuni.html",
+      "index_labels": [
+        "山国町",
+        "(現中津市の一部)"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/nobeoka.htm",
+      "cache_key": "water-kyushu-nobeoka.html",
+      "index_labels": [
+        "延岡市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/aya.htm",
+      "cache_key": "water-kyushu-aya.html",
+      "index_labels": [
+        "綾町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/ibusuki.htm",
+      "cache_key": "water-kyushu-ibusuki.html",
+      "index_labels": [
+        "指宿市"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/kawanabe.htm",
+      "cache_key": "water-kyushu-kawanabe.html",
+      "index_labels": [
+        "川辺町"
+      ]
+    },
+    {
+      "series": "detail",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/shichoson/kyushu/nanjo.htm",
+      "cache_key": "water-kyushu-nanjo.html",
+      "index_labels": [
+        "南城市"
+      ]
+    },
+    {
+      "series": "program",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/abt100sen.html",
+      "cache_key": "water-abt100sen.html"
+    },
+    {
+      "series": "program",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/bunka.html",
+      "cache_key": "water-bunka.html"
+    },
+    {
+      "series": "program",
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/nintei.html",
+      "cache_key": "water-nintei.html"
+    }
+  ],
+  "held_candidates": [
+    {
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/mizubungaiyo.pdf",
+      "source_index": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/bunka.html",
+      "index_label": "概要",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/mizubunshishin.pdf",
+      "source_index": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/bunka.html",
+      "index_label": "本編",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/mizubunshishin1.pdf",
+      "source_index": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/bunka.html",
+      "index_label": "No1",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/mizubunshishin2.pdf",
+      "source_index": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/bunka.html",
+      "index_label": "No2",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/mizubunshishin3.pdf",
+      "source_index": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/bunka.html",
+      "index_label": "No3",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/mizubunsanko.pdf",
+      "source_index": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/bunka.html",
+      "index_label": "参考資料",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/mizubunsanko1.pdf",
+      "source_index": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/bunka.html",
+      "index_label": "No1",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/mizubunsanko2.pdf",
+      "source_index": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/bunka.html",
+      "index_label": "No2",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    },
+    {
+      "resource_url": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/mizubunsanko3.pdf",
+      "source_index": "https://www.mlit.go.jp/tochimizushigen/mizsei/mizusato/files/bunka.html",
+      "index_label": "No3",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review; not fetched"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "国土交通省 水の郷百選",
+  "original_files": 112,
+  "original_bytes": 1612887,
+  "csv_rows": 0,
+  "archive_parts": 1,
+  "status_counts": {
+    "downloaded": 112
+  },
+  "indexed_detail_urls": 107,
+  "detail_urls_saved": 107,
+  "deferred_document_urls": 9,
+  "detail_access_label_count": 107,
+  "detail_sightseeing_label_count": 107,
+  "detail_festival_label_count": 107,
+  "detail_specialty_label_count": 107,
+  "detail_contact_label_count": 107
+}
