@@ -1117,5 +1117,30 @@
     "unique_cross_dataset_member_records": 82379,
     "automatic_merges": 0,
     "note": "Exact NFKC name and source prefecture blocking only; no identity decision or confirmed unique destinations."
+  },
+  "entity_master_v1": {
+    "schema_version": "entity-master-v1-parallel",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/entity-master-v1/summary.json",
+    "input_records": 755779,
+    "parallel_entities": 7667,
+    "member_records": 15411,
+    "redundant_parallel_observations": 7744,
+    "parallel_families": 133,
+    "raw_members_sha256_verified": 279,
+    "candidate_review_status": {
+      "resolved_parallel_projection": 4475,
+      "review_mixed_record_types": 5252,
+      "review_name_prefecture_only": 20995,
+      "review_same_address": 6739,
+      "review_same_address_and_explicit_point": 183,
+      "review_same_explicit_point": 469
+    },
+    "candidate_partial_results": {
+      "groups_with_parallel_links": 6944,
+      "partially_resolved_groups": 2469
+    },
+    "independent_catalog_merges": 0,
+    "note": "Reversible source-listing entity master for same-publisher, same-catalog, same-file-stem parallel formats with fully matching normalized projections. Unmerged source observations remain; no unique physical destination total or public-access verification."
   }
 }

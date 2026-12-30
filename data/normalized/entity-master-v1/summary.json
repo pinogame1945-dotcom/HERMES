@@ -1,0 +1,224 @@
+{
+  "artifacts": [
+    {
+      "bytes": 150078,
+      "member": "entities.jsonl",
+      "path": "entities-001.zip",
+      "records": 1000,
+      "sha256": "179df3b919e4a9ab129b0ca59aa97f08c35cc970b6ffe97407ef288db47a4d59"
+    },
+    {
+      "bytes": 147819,
+      "member": "entities.jsonl",
+      "path": "entities-002.zip",
+      "records": 1000,
+      "sha256": "de5625c5e6edadf5c5c983ef6bf58937cc945bb282eaaf61b4065847c1ff1926"
+    },
+    {
+      "bytes": 149048,
+      "member": "entities.jsonl",
+      "path": "entities-003.zip",
+      "records": 1000,
+      "sha256": "dc19b1e8c0b55d6cbfca49cf37ce8b89de89b0e307cb963d04a01ca10824f105"
+    },
+    {
+      "bytes": 149029,
+      "member": "entities.jsonl",
+      "path": "entities-004.zip",
+      "records": 1000,
+      "sha256": "693b346e9a7f1a48f295b21574a891bb614b9cc26f8eabb5dfc833925df4fa6b"
+    },
+    {
+      "bytes": 150103,
+      "member": "entities.jsonl",
+      "path": "entities-005.zip",
+      "records": 1000,
+      "sha256": "4031f898d91274c8b3136b9ac021f012572fa9bd9dc1afc817e1fe3c8fed0793"
+    },
+    {
+      "bytes": 150165,
+      "member": "entities.jsonl",
+      "path": "entities-006.zip",
+      "records": 1000,
+      "sha256": "6cfe8b4057d66b782d346a8dbc15bbb126c929db6151997a951e694f816bb8f0"
+    },
+    {
+      "bytes": 150148,
+      "member": "entities.jsonl",
+      "path": "entities-007.zip",
+      "records": 1000,
+      "sha256": "ae02ce1fbb0181427d139a0a16004e19a9890195484e6f47d61eb73e098d9439"
+    },
+    {
+      "bytes": 100694,
+      "member": "entities.jsonl",
+      "path": "entities-008.zip",
+      "records": 667,
+      "sha256": "87a10d727bb571ff40304f457e4be896feaa00d66edf746e7e21032acb46e005"
+    },
+    {
+      "bytes": 96531,
+      "member": "membership.jsonl",
+      "path": "source-membership-001.zip",
+      "records": 5000,
+      "sha256": "3f029f3151f93d9a4264ccda9bc561d20e45a6f25f151609211c659b4a2650cd"
+    },
+    {
+      "bytes": 97918,
+      "member": "membership.jsonl",
+      "path": "source-membership-002.zip",
+      "records": 5000,
+      "sha256": "e640ccdcd5ba6391078bd5c08ceff97ad38428c66d88a981d07d3c9b0a2a7497"
+    },
+    {
+      "bytes": 97004,
+      "member": "membership.jsonl",
+      "path": "source-membership-003.zip",
+      "records": 5000,
+      "sha256": "a4b947dc2f5a1a6f26ec9a473b45518af78de28935cd938554b3f0844fd2d234"
+    },
+    {
+      "bytes": 8149,
+      "member": "membership.jsonl",
+      "path": "source-membership-004.zip",
+      "records": 411,
+      "sha256": "5b3b3f9851f1f061f6e643f7944af0a4a55b3bcf56acae2ede3adf9d7f2ec4f2"
+    },
+    {
+      "bytes": 13552,
+      "member": "pairs.jsonl",
+      "path": "parallel-source-audit-001.zip",
+      "records": 239,
+      "sha256": "76c7d479db8bd4f53f065ecd3592b6c6420aecb1b8168c0596fb860b28a4bc86"
+    },
+    {
+      "bytes": 98697,
+      "member": "review.jsonl",
+      "path": "candidate-review-001.zip",
+      "records": 5000,
+      "sha256": "06a0100f4a95a0c732efa107a29f46c375801354f6269ff24bfc1384caa1aa50"
+    },
+    {
+      "bytes": 82057,
+      "member": "review.jsonl",
+      "path": "candidate-review-002.zip",
+      "records": 5000,
+      "sha256": "77e15f51a2fab9a880c3c1760c7074250ac36b1e2550793c2e3cfa89bba4606d"
+    },
+    {
+      "bytes": 91351,
+      "member": "review.jsonl",
+      "path": "candidate-review-003.zip",
+      "records": 5000,
+      "sha256": "e380604ea331744a2419dd509985c0958eec6381aefee0b797c4688f71fd4e08"
+    },
+    {
+      "bytes": 130479,
+      "member": "review.jsonl",
+      "path": "candidate-review-004.zip",
+      "records": 5000,
+      "sha256": "8afa500b355a3dfa81dd729f290f475cd894fecf5646ed78ea6b06c89860da6a"
+    },
+    {
+      "bytes": 118611,
+      "member": "review.jsonl",
+      "path": "candidate-review-005.zip",
+      "records": 5000,
+      "sha256": "84a9777753fbc74f8259f9a3be35feae36ed6f9e1395f2f675bc28c30895a86f"
+    },
+    {
+      "bytes": 103985,
+      "member": "review.jsonl",
+      "path": "candidate-review-006.zip",
+      "records": 5000,
+      "sha256": "bc77e10fb7bba3643250e129a9393926c61333b48351b1c24829b5d7c1a32035"
+    },
+    {
+      "bytes": 112056,
+      "member": "review.jsonl",
+      "path": "candidate-review-007.zip",
+      "records": 5000,
+      "sha256": "2c53d1357902ca9b7ebe629760cd8d7031d269602da2a704b27ce9658783e9e0"
+    },
+    {
+      "bytes": 58296,
+      "member": "review.jsonl",
+      "path": "candidate-review-008.zip",
+      "records": 3113,
+      "sha256": "08eb9437a1cd54d07d5c758406d29d003c59047686d41c59743f83462d3a171d"
+    },
+    {
+      "bytes": 45378,
+      "member": "sources.jsonl",
+      "path": "source-register-001.zip",
+      "records": 279,
+      "sha256": "199e4869a2a2941bc3095e7f42cd2b9699b70941e1a1d421f385381202716e35"
+    }
+  ],
+  "candidate_partial_results": {
+    "groups_with_parallel_links": 6944,
+    "partially_resolved_groups": 2469
+  },
+  "candidate_review_status": {
+    "resolved_parallel_projection": 4475,
+    "review_mixed_record_types": 5252,
+    "review_name_prefecture_only": 20995,
+    "review_same_address": 6739,
+    "review_same_address_and_explicit_point": 183,
+    "review_same_explicit_point": 469
+  },
+  "independent_catalog_merges": 0,
+  "input_records": 755779,
+  "linked_non_resource_projection_rows_not_added": 3,
+  "member_records": 15411,
+  "municipal_record_artifacts_sha256_verified": 35,
+  "municipal_records_scanned": 155252,
+  "parallel_entities": 7667,
+  "parallel_family_candidates": 187,
+  "parallel_family_results": {
+    "families_with_entity_resolution": 133,
+    "selected_source_cliques": 133
+  },
+  "parallel_source_pair_status": {
+    "ambiguous_duplicate_projection": 1,
+    "conflicting_explicit_event_dates": 2,
+    "conflicting_source_row_id": 4,
+    "different_normalized_row_counts": 7,
+    "missing_name_prefecture_or_type_category": 16,
+    "missing_normalized_rows": 7,
+    "parallel_projection_verified": 160,
+    "projection_mismatch": 42
+  },
+  "prefecture_counts": {
+    "01": 29,
+    "05": 158,
+    "09": 275,
+    "12": 1,
+    "13": 120,
+    "17": 546,
+    "21": 3814,
+    "22": 87,
+    "23": 196,
+    "24": 8,
+    "26": 519,
+    "27": 272,
+    "29": 111,
+    "35": 1033,
+    "37": 18,
+    "40": 30,
+    "41": 7,
+    "43": 443
+  },
+  "prior_candidate_eligible_records": 210625,
+  "prior_candidate_groups": 38113,
+  "raw_members_sha256_verified": 279,
+  "redundant_parallel_observations": 7744,
+  "schema_version": "entity-master-v1-parallel",
+  "source_register_artifacts_sha256_verified": 6,
+  "type_counts": {
+    "heritage_listing": 5357,
+    "municipal_listing": 1273,
+    "park_listing": 1037
+  },
+  "used_source_keys": 279
+}
