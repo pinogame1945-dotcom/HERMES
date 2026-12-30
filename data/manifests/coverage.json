@@ -1,8 +1,8 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 5024,
-  "original_bytes": 427751759,
-  "csv_rows": 189499,
+  "original_files": 6037,
+  "original_bytes": 452313193,
+  "csv_rows": 189521,
   "regional_originals": 662,
   "regional_counts": {
     "01": 1,
@@ -443,19 +443,32 @@
   "tagengo_detail_01_original_files": 800,
   "tagengo_detail_01_original_bytes": 18754571,
   "tagengo_detail_01_csv_rows": 0,
-  "tagengo_detail_saved_urls": 892,
+  "tagengo_detail_saved_urls": 1892,
   "tagengo_detail_index_unique_urls": 9314,
-  "tagengo_detail_remaining_urls": 8422,
+  "tagengo_detail_remaining_urls": 7422,
   "tagengo_detail_completed_nonempty_prefectures": [
     "佐賀県",
     "千葉県",
     "埼玉県",
     "大阪府",
+    "宮城県",
     "富山県",
+    "山口県",
     "山形県",
+    "山梨県",
+    "徳島県",
     "愛媛県",
     "福井県",
+    "福島県",
+    "群馬県",
     "静岡県",
+    "香川県",
     "高知県"
-  ]
+  ],
+  "tagengo_detail_02_original_files": 1000,
+  "tagengo_detail_02_original_bytes": 23665292,
+  "tagengo_detail_02_csv_rows": 0,
+  "ibaraki_supplement_original_files": 13,
+  "ibaraki_supplement_original_bytes": 896142,
+  "ibaraki_supplement_csv_rows": 22
 }

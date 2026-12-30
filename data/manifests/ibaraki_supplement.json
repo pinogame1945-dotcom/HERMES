@@ -1,0 +1,20 @@
+{
+  "scope": "茨城県内自治体の観光・文化財・観光統計原本（多言語解説文DBの補完）",
+  "original_files": 13,
+  "original_bytes": 896142,
+  "csv_rows": 22,
+  "formats": {
+    "CSV": 4,
+    "PDF": 9
+  },
+  "status_counts": {
+    "prior_exact_bytes": 1,
+    "downloaded": 13,
+    "scope_deferred": 1
+  },
+  "publisher_counts": {
+    "ひたちなか市": 4,
+    "つくば市": 9
+  },
+  "pdf_pages": 12
+}

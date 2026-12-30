@@ -1,0 +1,36 @@
+{
+  "audit_date": "2026-12-30",
+  "source": "観光庁 地域観光資源の多言語解説文データベース",
+  "scope_note": "同事業で作成した解説文の収録状況であり、茨城県の観光資源の有無や県全体の多言語情報の有無を意味しない。",
+  "official_description_url": "https://www.mlit.go.jp/tagengo-db/about.html",
+  "index": {
+    "resource_url": "https://www.mlit.go.jp/tagengo-db/cgi-bin/search.cgi?area=%E8%8C%A8%E5%9F%8E%E7%9C%8C&keyword=&page_size=100&page_order=&page=1",
+    "prefecture": "茨城県",
+    "keyword": "",
+    "result_total": 0,
+    "sha256": "6ed85a3ef6ec174dfdaa3343b9c0d243716a3052c4821a2dc252882df018e439",
+    "bytes": 16323,
+    "retrieved_at": "2026-12-30T04:08:35.975303+00:00",
+    "archive": "data/archives/historic_places/originals-09.zip",
+    "archive_member": "originals/tagengo_index_08_01-tagengo_index_08_01.html"
+  },
+  "bulk_workbook_validation": {
+    "resource_url": "https://www.mlit.go.jp/tagengo-db/common/001599337.xlsm",
+    "bytes": 14391248,
+    "sha256": "0cad6a1fdd408ffea77111a03b78300392f8eb991fe82d4fcee9b693547fd81c",
+    "sheet": "Sheet1",
+    "data_rows": 9418,
+    "prefecture_field_contains_ibaraki": 0,
+    "regional_council_field_contains_ibaraki": 0,
+    "title_field_contains": {
+      "偕楽園": 0,
+      "筑波山": 0,
+      "鹿島神宮": 0,
+      "袋田の滝": 0
+    },
+    "method": "openpyxl read_only=True,data_only=True,keep_vba=False,keep_links=False。都道府県・地域協議会・日本語タイトルの文字列照合。マクロ未実行。",
+    "publication_status": "scope_deferred",
+    "reason": "画像9点とVBAを含むため公開リポジトリへ未保存（原本の書換えなし）。"
+  },
+  "follow_up": "茨城県内自治体が公開する他形式のデータを別収集。catalog/ibaraki_supplement_sources.json参照。"
+}

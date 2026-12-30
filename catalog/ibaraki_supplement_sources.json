@@ -1,0 +1,133 @@
+{
+  "resources": [
+    {
+      "source_url": "https://www.city.hitachi.lg.jp/opendata/datalist/1009223.html",
+      "resource_url": "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/009/223/082023_tourism2.csv",
+      "title": "観光施設一覧 （CSV 2.4 KB）",
+      "cache_key": "hitachi_082023_tourism2.csv",
+      "source_cache": "hitachi.html",
+      "source_key": "hitachi",
+      "prior_known_path": "data/raw/regional/08/direct/45d6bb98b9bca5b7793c8ccf.csv"
+    },
+    {
+      "source_url": "https://www.city.hitachinaka.lg.jp/opendata/1001555/1007955/1001571.html",
+      "resource_url": "https://www.city.hitachinaka.lg.jp/_res/projects/default_project/_page_/001/001/571/r7_toukei035.csv",
+      "title": "35.国営ひたち海浜公園入園者状況_2025年 （CSV 609 Bytes）",
+      "cache_key": "hitachinaka_r7_toukei035.csv",
+      "source_cache": "hitachinaka.html",
+      "source_key": "hitachinaka"
+    },
+    {
+      "source_url": "https://www.city.hitachinaka.lg.jp/opendata/1001555/1007955/1001571.html",
+      "resource_url": "https://www.city.hitachinaka.lg.jp/_res/projects/default_project/_page_/001/001/571/r7_toukei036.csv",
+      "title": "36.文化財施設入館者状況_2025年 （CSV 602 Bytes）",
+      "cache_key": "hitachinaka_r7_toukei036.csv",
+      "source_cache": "hitachinaka.html",
+      "source_key": "hitachinaka"
+    },
+    {
+      "source_url": "https://www.city.hitachinaka.lg.jp/opendata/1001555/1007955/1001571.html",
+      "resource_url": "https://www.city.hitachinaka.lg.jp/_res/projects/default_project/_page_/001/001/571/r7_toukei037.csv",
+      "title": "37.虎塚古墳一般公開観覧者状況_2025年 （CSV 226 Bytes）",
+      "cache_key": "hitachinaka_r7_toukei037.csv",
+      "source_cache": "hitachinaka.html",
+      "source_key": "hitachinaka"
+    },
+    {
+      "source_url": "https://www.city.hitachinaka.lg.jp/opendata/1001555/1007955/1001571.html",
+      "resource_url": "https://www.city.hitachinaka.lg.jp/_res/projects/default_project/_page_/001/001/571/r7_toukei038.csv",
+      "title": "38.観光レクリエーション現況入込状況_2025年 （CSV 873 Bytes）",
+      "cache_key": "hitachinaka_r7_toukei038.csv",
+      "source_cache": "hitachinaka.html",
+      "source_key": "hitachinaka"
+    },
+    {
+      "source_url": "https://www.city.kamisu.ibaraki.jp/opendata/1003195/1003197.html",
+      "resource_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/003/197/shiteibunkazaiichiran.csv",
+      "title": "指定文化財一覧表 (CSV 1.3 KB)",
+      "cache_key": "kamisu_shiteibunkazaiichiran.csv",
+      "source_cache": "kamisu.html",
+      "source_key": "kamisu"
+    },
+    {
+      "source_url": "https://www.city.tsukuba.lg.jp/tourism/facilities/10972.html",
+      "resource_url": "https://www.city.tsukuba.lg.jp/material/files/group/110/kankoshisetsuichiran0428.pdf",
+      "title": "観光施設一覧（つくば市関連） (PDFファイル: 78.2KB)",
+      "cache_key": "tsukuba_tourism_kankoshisetsuichiran0428.pdf",
+      "source_cache": "tsukuba_tourism.html",
+      "source_key": "tsukuba_tourism"
+    },
+    {
+      "source_url": "https://www.city.tsukuba.lg.jp/tourism/facilities/10976.html",
+      "resource_url": "https://www.city.tsukuba.lg.jp/material/files/group/110/shieichushajyoichiranshusei0501.pdf",
+      "title": "市営駐車場一覧（つくば市観光施設関連） (PDFファイル: 67.2KB)",
+      "cache_key": "tsukuba_parking_shieichushajyoichiranshusei0501.pdf",
+      "source_cache": "tsukuba_parking.html",
+      "source_key": "tsukuba_parking"
+    },
+    {
+      "source_url": "https://www.city.tsukuba.lg.jp/tourism/facilities/10973.html",
+      "resource_url": "https://www.city.tsukuba.lg.jp/material/files/group/110/koshutoireichiran0111.pdf",
+      "title": "公衆トイレ一覧（つくば市観光施設関連） (PDFファイル: 60.8KB)",
+      "cache_key": "tsukuba_toilets_koshutoireichiran0111.pdf",
+      "source_cache": "tsukuba_toilets.html",
+      "source_key": "tsukuba_toilets"
+    },
+    {
+      "source_url": "https://www.city.tsukuba.lg.jp/kankobunka/bunka/rekishi/1001638.html",
+      "resource_url": "https://www.city.tsukuba.lg.jp/material/files/group/156/R7_tsukuba_shiteibunkazaiichiran.pdf",
+      "title": "つくば市の指定文化財 (PDFファイル: 347.6KB)",
+      "cache_key": "tsukuba_cultural_R7_tsukuba_shiteibunkazaiichiran.pdf",
+      "source_cache": "tsukuba_cultural.html",
+      "source_key": "tsukuba_cultural"
+    },
+    {
+      "source_url": "https://www.city.tsukuba.lg.jp/kankobunka/bunka/rekishi/1001638.html",
+      "resource_url": "https://www.city.tsukuba.lg.jp/material/files/group/156/R8_tsukuba_tourokubunkazai.pdf",
+      "title": "つくば市の登録有形文化財 (PDFファイル: 48.6KB)",
+      "cache_key": "tsukuba_cultural_R8_tsukuba_tourokubunkazai.pdf",
+      "source_cache": "tsukuba_cultural.html",
+      "source_key": "tsukuba_cultural"
+    },
+    {
+      "source_url": "https://www.city.tsukuba.lg.jp/kankobunka/bunka/rekishi/1001638.html",
+      "resource_url": "https://www.city.tsukuba.lg.jp/material/files/group/156/R7_tsukuba_ninteichiikibunkazai.pdf",
+      "title": "つくば市の認定地域文化財 (PDFファイル: 80.4KB)",
+      "cache_key": "tsukuba_cultural_R7_tsukuba_ninteichiikibunkazai.pdf",
+      "source_cache": "tsukuba_cultural.html",
+      "source_key": "tsukuba_cultural"
+    },
+    {
+      "source_url": "https://www.city.tsukuba.lg.jp/kankobunka/bunka/rekishi/1001638.html",
+      "resource_url": "https://www.city.tsukuba.lg.jp/material/files/group/156/R7_tsukuba_bunkazainomori.pdf",
+      "title": "つくば市のふるさと文化財の森 (PDFファイル: 72.5KB)",
+      "cache_key": "tsukuba_cultural_R7_tsukuba_bunkazainomori.pdf",
+      "source_cache": "tsukuba_cultural.html",
+      "source_key": "tsukuba_cultural"
+    },
+    {
+      "source_url": "https://www.city.tsukuba.lg.jp/kankobunka/bunka/rekishi/1001638.html",
+      "resource_url": "https://www.city.tsukuba.lg.jp/material/files/group/156/R7_tsukuba_senteihozongijutsu.pdf",
+      "title": "つくば市の選定保存技術 (PDFファイル: 82.2KB)",
+      "cache_key": "tsukuba_cultural_R7_tsukuba_senteihozongijutsu.pdf",
+      "source_cache": "tsukuba_cultural.html",
+      "source_key": "tsukuba_cultural"
+    },
+    {
+      "source_url": "https://www.city.tsukuba.lg.jp/kankobunka/bunka/rekishi/1001638.html",
+      "resource_url": "https://www.city.tsukuba.lg.jp/material/files/group/156/t-minnzoku.pdf",
+      "title": "記録作成等の措置を講ずべき無形の民俗文化財 (PDFファイル: 35.9KB)",
+      "cache_key": "tsukuba_cultural_t-minnzoku.pdf",
+      "source_cache": "tsukuba_cultural.html",
+      "source_key": "tsukuba_cultural"
+    }
+  ],
+  "candidates": [
+    {
+      "publisher": "水戸市",
+      "source_url": "https://www.city.mito.lg.jp/site/opendata-portal/135957.html",
+      "status": "not_yet_published",
+      "reason": "市のページに公開準備中と記載、原本なし"
+    }
+  ]
+}
