@@ -968,5 +968,22 @@
     "automatic_cross_source_merges": 0,
     "prefectures_with_records": 47,
     "note": "Source listing/document records, not distinct tourist destinations. Separate derived layer; raw counters unchanged."
+  },
+  "normalization_v2": {
+    "schema_version": "2.0-incremental",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/v2/summary.json",
+    "new_records": 429195,
+    "combined_records": 474478,
+    "municipal_csv_records": 118513,
+    "rail_station_features": 10234,
+    "rail_line_features": 21933,
+    "bus_stop_features": 278515,
+    "raw_members_sha256_verified": 1399,
+    "csv_sources_reviewed": 1397,
+    "csv_sources_normalized": 1101,
+    "candidate_groups": 6554,
+    "automatic_cross_source_merges": 0,
+    "note": "Additive layer; source listing and GIS feature counts, not unique tourist destinations. Raw counters unchanged."
   }
 }

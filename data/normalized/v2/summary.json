@@ -1,0 +1,713 @@
+{
+  "artifacts": [
+    {
+      "bytes": 317009,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-001.zip",
+      "records": 5000,
+      "sha256": "6f6990e24c44777dbf719dc996da6da89adb4f5265ef76faec4fad6cf47c7b5a"
+    },
+    {
+      "bytes": 389240,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-002.zip",
+      "records": 5000,
+      "sha256": "1f964045c6b0e7ee421eff80c131fbef144875621dbfddb491760fd2071394e7"
+    },
+    {
+      "bytes": 322194,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-003.zip",
+      "records": 5000,
+      "sha256": "cc90ec9cf5ab8ff44e8acb155ee6965f53c8c7ef18f7dfd7f8b8a0c4572f9352"
+    },
+    {
+      "bytes": 326551,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-004.zip",
+      "records": 5000,
+      "sha256": "985c11e0b71968c5a915acf559f9217cc10efd08410c3265b3f211967298372e"
+    },
+    {
+      "bytes": 235533,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-005.zip",
+      "records": 5000,
+      "sha256": "8d3ed8dd2f1e5af0d4c471c749d91d8fc9d9a4bc9fa1d7337baa0fc4e02e1e37"
+    },
+    {
+      "bytes": 275879,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-006.zip",
+      "records": 5000,
+      "sha256": "86f296660a5cd0b883bda509f517649f2bbd5f9dee0903abead813c100265811"
+    },
+    {
+      "bytes": 339067,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-007.zip",
+      "records": 5000,
+      "sha256": "7c407828f5d88f04d294fe7bd05f12ed87e9602fab06ca7e9e30ca957b106b81"
+    },
+    {
+      "bytes": 337324,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-008.zip",
+      "records": 5000,
+      "sha256": "0c81fc42c1d723aee95c2bac213fee051666159bfcc6b641bf39abbd56e19651"
+    },
+    {
+      "bytes": 323632,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-009.zip",
+      "records": 5000,
+      "sha256": "9759ad413f9f6968220effc2a1bc931a363cc5a8ceb30a7ba5c2d04b4b3756e2"
+    },
+    {
+      "bytes": 347722,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-010.zip",
+      "records": 5000,
+      "sha256": "0bf55a618881d7d039ff289417a1cd39b9676431c9e9478c68f211be365bd5a4"
+    },
+    {
+      "bytes": 211586,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-011.zip",
+      "records": 5000,
+      "sha256": "07b5fc6091b135b8bc333b1f25504f5883f42da101eae259f4e86e8d3f042f7a"
+    },
+    {
+      "bytes": 313233,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-012.zip",
+      "records": 5000,
+      "sha256": "9eb6b202ad8a12d4a88da7a3ca35c5727be710f2903e430a87c135f15828b837"
+    },
+    {
+      "bytes": 330382,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-013.zip",
+      "records": 5000,
+      "sha256": "eec7551a384807b6a2b2dd673e4618a3d5bdaf6e70649916dbf4c96db3e8b2b7"
+    },
+    {
+      "bytes": 370715,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-014.zip",
+      "records": 5000,
+      "sha256": "0d6563988baa68e2bf9c2cd12c910c1f517b7a6198b57191d3d030c27e6d7ba9"
+    },
+    {
+      "bytes": 353039,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-015.zip",
+      "records": 5000,
+      "sha256": "fef4a03b7957fd6fb545dbe47958d37acaa218dcc9935dad32af01b5530a1e09"
+    },
+    {
+      "bytes": 223994,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-016.zip",
+      "records": 5000,
+      "sha256": "985b6c1c9d10fbecc8f20e0b89c0c0058ddcde02a7e5423823e1a83e28bf578e"
+    },
+    {
+      "bytes": 237862,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-017.zip",
+      "records": 5000,
+      "sha256": "1405cf14caa2ec2ddce902cab3077a985b6278818c7a558447c3d16d9748f264"
+    },
+    {
+      "bytes": 308766,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-018.zip",
+      "records": 5000,
+      "sha256": "4da1ff99f8fb80772cdb0de28d044c966b19966ef69e18d0edb925471e6c30c2"
+    },
+    {
+      "bytes": 312000,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-019.zip",
+      "records": 5000,
+      "sha256": "7761f288bb59c69855b3a1506c64d1103b2612cfdbe78252b151898e5689b235"
+    },
+    {
+      "bytes": 309040,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-020.zip",
+      "records": 5000,
+      "sha256": "7d5b72021590841a2ba805ef5d1da1794387273d44fda99c3605d25e82cd3199"
+    },
+    {
+      "bytes": 282142,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-021.zip",
+      "records": 5000,
+      "sha256": "3c47b0e43961c6fc111b748c1af0fbb3558010b7f66613a35311e91c44a40b43"
+    },
+    {
+      "bytes": 291163,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-022.zip",
+      "records": 5000,
+      "sha256": "2c9f95ede54f1e43b88e5b40ee40e00678d1722369eb98c525cc09c81df4527a"
+    },
+    {
+      "bytes": 331169,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-023.zip",
+      "records": 5000,
+      "sha256": "80b09db3388d93dd57d0f59eca2e04b9d4513b40624f2ce8847d2caa8a524220"
+    },
+    {
+      "bytes": 217926,
+      "member": "records.jsonl",
+      "path": "municipal_csv-records-024.zip",
+      "records": 3513,
+      "sha256": "3fa61211fe3503b00b5d923d280df9046e77b3d12a1282453bdfd746702215ad"
+    },
+    {
+      "bytes": 299754,
+      "member": "records.jsonl",
+      "path": "rail_stations-records-001.zip",
+      "records": 6000,
+      "sha256": "67834f2d8c708bfedb711c4525f4c768dd294fac28db65cf589964da19050f03"
+    },
+    {
+      "bytes": 219516,
+      "member": "records.jsonl",
+      "path": "rail_stations-records-002.zip",
+      "records": 4234,
+      "sha256": "48b2b86b83a421cde588a497dbfec4248aef5cdb8c1b5eefa9b8ee39e371e074"
+    },
+    {
+      "bytes": 616922,
+      "member": "records.jsonl",
+      "path": "rail_sections-records-001.zip",
+      "records": 6000,
+      "sha256": "3a4d6d74961c4c6c11554df9067fd04a1d11b764b11534d7a66a7f17e8bdfd0e"
+    },
+    {
+      "bytes": 838645,
+      "member": "records.jsonl",
+      "path": "rail_sections-records-002.zip",
+      "records": 6000,
+      "sha256": "58986bc948d83dbd0ce7b55740b12be65a93581607a7a90548a81254e6c3edcf"
+    },
+    {
+      "bytes": 822939,
+      "member": "records.jsonl",
+      "path": "rail_sections-records-003.zip",
+      "records": 6000,
+      "sha256": "5c3198a8a01b48d4f0cfb189870352ec264a0a559395dfddcb8720617486282b"
+    },
+    {
+      "bytes": 466611,
+      "member": "records.jsonl",
+      "path": "rail_sections-records-004.zip",
+      "records": 3933,
+      "sha256": "4739b64bb3fd857d89ae87e7c366883d0e513fe49bded2e187c693e9420d8198"
+    },
+    {
+      "bytes": 407999,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-001.zip",
+      "records": 10000,
+      "sha256": "d9f057d82aa285e41b1f8f3fdfc5b65c2a102fd2f0842b9f21eb184ecfdde3f6"
+    },
+    {
+      "bytes": 180896,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-002.zip",
+      "records": 4474,
+      "sha256": "23179d8f4e7bc5870790bc4fd008cf806f34f527cedd483ba28331a00bc190f5"
+    },
+    {
+      "bytes": 195659,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-003.zip",
+      "records": 5085,
+      "sha256": "e307cd0bb0762da5e5dbddf0a29f6b712a7c2b5f02b1da03459425b919482d17"
+    },
+    {
+      "bytes": 258138,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-004.zip",
+      "records": 6598,
+      "sha256": "423c5730792f2c972ae712bc3faf88d707c329b1a4e7ead5f9dc599a7cba6b05"
+    },
+    {
+      "bytes": 229635,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-005.zip",
+      "records": 5680,
+      "sha256": "ab3bb0ef028a9ed8ce6dac6285f93e3bf92019b7db28d58f374a61d7bfc3f07d"
+    },
+    {
+      "bytes": 179153,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-006.zip",
+      "records": 4905,
+      "sha256": "aaf915f343ad1a2bb261898dd6a67b671faf23ff91b78bee12b93f6854a3e795"
+    },
+    {
+      "bytes": 107915,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-007.zip",
+      "records": 2853,
+      "sha256": "2f06f809820df688cde212ae4b4b4c3adec7adbda401350975cab0a33be018ee"
+    },
+    {
+      "bytes": 223339,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-008.zip",
+      "records": 5595,
+      "sha256": "727f7b683451cf7b9d9ce00e4a184e168f37cc182ccd825ddffc099712e3f4d3"
+    },
+    {
+      "bytes": 336046,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-009.zip",
+      "records": 7604,
+      "sha256": "3083b78a2d0303b7cfb4d21e53107fb384e93da3a2d8e761b53400f7c58aefbb"
+    },
+    {
+      "bytes": 153508,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-010.zip",
+      "records": 3778,
+      "sha256": "1b2571bc48c1af902af70b501af64d9d6831272a40676644f2b8887cf509eb7e"
+    },
+    {
+      "bytes": 209135,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-011.zip",
+      "records": 5138,
+      "sha256": "226d49ec4c5423bc4af5462929ce0f35cc4bd1a1c30e747c75f888f33eb8516e"
+    },
+    {
+      "bytes": 446318,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-012.zip",
+      "records": 9988,
+      "sha256": "ea3995096ba30248d18dd21f81979d0da63cae147d0942f663c5ff5c76ff3670"
+    },
+    {
+      "bytes": 426423,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-013.zip",
+      "records": 10000,
+      "sha256": "93daa3cd9c7fd151ac46e39f6af8d58b29d08d96efb40bc105f24f80c13cea4a"
+    },
+    {
+      "bytes": 37347,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-014.zip",
+      "records": 1018,
+      "sha256": "2fe1241c5845789a9948463bae6e0dc65f665d528f5eea0daccdd0f74e43e9f4"
+    },
+    {
+      "bytes": 465480,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-015.zip",
+      "records": 10000,
+      "sha256": "6abe5b458904ac54063d6d1fa32b71ad5033af79bf34e30937edc9f64b62fd00"
+    },
+    {
+      "bytes": 102334,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-016.zip",
+      "records": 2389,
+      "sha256": "bf30f9d831922604d25bdd9fa7011c0c8e0132b938fcec2b00d0c8ffd1055a6e"
+    },
+    {
+      "bytes": 457783,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-017.zip",
+      "records": 10000,
+      "sha256": "07bcc57f2e1fa28e5b40c3009e505fc8e9f3c1c10963a1374f58919219db685b"
+    },
+    {
+      "bytes": 29681,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-018.zip",
+      "records": 706,
+      "sha256": "38cc2bbeb39e4cfbe0850c9f0324575916bdd8e5fcaa46e756d69258f88af65a"
+    },
+    {
+      "bytes": 333727,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-019.zip",
+      "records": 8653,
+      "sha256": "71de7758b47afe221d295cf39768bb3fc89ad4278a891ef2c62adf934d9444fb"
+    },
+    {
+      "bytes": 117868,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-020.zip",
+      "records": 2888,
+      "sha256": "b4ae4ed656542aed30df9a7e868e1ebd1e8af79198b63046e80fc82df76334cf"
+    },
+    {
+      "bytes": 141656,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-021.zip",
+      "records": 4054,
+      "sha256": "aa166081dd156402c6b1504fe0ca5ad0fc1503766367692fa589e0e577a83be6"
+    },
+    {
+      "bytes": 129777,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-022.zip",
+      "records": 3595,
+      "sha256": "c0d1b025960d300beb1851ad7dd9a924450cfda1df81144ed50c04931303cd1a"
+    },
+    {
+      "bytes": 138464,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-023.zip",
+      "records": 3201,
+      "sha256": "b641a8cea09a9eec937bb30507352be0b422f11dca6bc24da4bb20e83318dc12"
+    },
+    {
+      "bytes": 311842,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-024.zip",
+      "records": 8490,
+      "sha256": "c730e09f9c1e0aeeb8fb8f9c550e0791cb63ef32629c7698ee00642e5d74bb0f"
+    },
+    {
+      "bytes": 256019,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-025.zip",
+      "records": 6321,
+      "sha256": "b0f56c594e423d600b8d2013f10770429436a47095f4801e220cb566a3a29cd9"
+    },
+    {
+      "bytes": 376647,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-026.zip",
+      "records": 8845,
+      "sha256": "c1f86c244b7f39a64119bc8c502114fb9feca05ec56e89f77ebc0bdb5448e918"
+    },
+    {
+      "bytes": 404600,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-027.zip",
+      "records": 9121,
+      "sha256": "2a69e231ee4fef881529be26cc5313a1c750b5a690cb7611f281bc37bd963cd1"
+    },
+    {
+      "bytes": 210115,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-028.zip",
+      "records": 5570,
+      "sha256": "8da567c64dced1133bfca17129555ffe586670e8b1482350de2139c14d854ef3"
+    },
+    {
+      "bytes": 138550,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-029.zip",
+      "records": 3637,
+      "sha256": "8ca404407af9183ea06bd44db5a787276206477ba2455d13b7bc5549d32e130e"
+    },
+    {
+      "bytes": 182265,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-030.zip",
+      "records": 4685,
+      "sha256": "e3950a709adaffca512c3e8e0f9dd4d65aba62e6d0a6d572515bb919b35b37ef"
+    },
+    {
+      "bytes": 231338,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-031.zip",
+      "records": 5558,
+      "sha256": "e16f09dfe669724c411e68a3b0b19ac7e1990d9b5df6b4bbfee64fae4821ad75"
+    },
+    {
+      "bytes": 423318,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-032.zip",
+      "records": 10000,
+      "sha256": "44199e82fe22f2477704fea83f0f2cd11868129bb2f73db3742b840c3b8e3c9c"
+    },
+    {
+      "bytes": 14110,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-033.zip",
+      "records": 376,
+      "sha256": "1e5f14ce8e9b9f9f87bc73b222092ef1c17424174da3e2c8717567d57478a85b"
+    },
+    {
+      "bytes": 112995,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-034.zip",
+      "records": 2878,
+      "sha256": "a373153454e3917e178c49af1fc0d7136630ccfaf44684782bba6823e19b01ba"
+    },
+    {
+      "bytes": 114224,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-035.zip",
+      "records": 3111,
+      "sha256": "707f80706bc8682a778150532a345d66d43fdb9ca64dfb81bc78cc62fbb26834"
+    },
+    {
+      "bytes": 98491,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-036.zip",
+      "records": 2370,
+      "sha256": "78d0691df9d9e198c3e8619811e2c559fdb52119da3f9d6035b1eeb985dfdc45"
+    },
+    {
+      "bytes": 176188,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-037.zip",
+      "records": 4444,
+      "sha256": "67667181dcfd86cee0826523ad6d14480512c9cd6e7b28d7e843cccbbede433d"
+    },
+    {
+      "bytes": 212331,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-038.zip",
+      "records": 5679,
+      "sha256": "0c4049bc9bee3f83d111a22d68ddca8b54e0df15ebc35692af3cb016a8c4ec54"
+    },
+    {
+      "bytes": 347789,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-039.zip",
+      "records": 9078,
+      "sha256": "6ad17f65badd340c5d6a67d204d2d5eecab26f8a0f107416df3f88464702d8c9"
+    },
+    {
+      "bytes": 201143,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-040.zip",
+      "records": 4418,
+      "sha256": "1cc0fa841cb14fa228cfe68fb7dfd9beec4a2e0f7b9d3713e49b3026205bec05"
+    },
+    {
+      "bytes": 77489,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-041.zip",
+      "records": 2176,
+      "sha256": "aa8304937f56f64a3635b8dd0b3f046363d78785cc061e6f879450c1c947ac7d"
+    },
+    {
+      "bytes": 81190,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-042.zip",
+      "records": 2059,
+      "sha256": "693fde3926cc1ec6ff61985f3a4ddabd43234fa6471c0dda9935dffb75c86a17"
+    },
+    {
+      "bytes": 104794,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-043.zip",
+      "records": 2711,
+      "sha256": "8f978e951dd4da80041e0f398cab5396d7c00281b257754d82d3c398587b1c7b"
+    },
+    {
+      "bytes": 135662,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-044.zip",
+      "records": 3847,
+      "sha256": "6c18e2ae06ad371fa3ece2847293104131b88cd0f8ea34025409199d32565483"
+    },
+    {
+      "bytes": 384181,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-045.zip",
+      "records": 8490,
+      "sha256": "e14b2237e60244d6ba8c45c2a79d3e930f241898eacf1a61aef45b41b1802acd"
+    },
+    {
+      "bytes": 117145,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-046.zip",
+      "records": 3080,
+      "sha256": "db2a410efaecf5041f6c15084f28af7bd006e88b6e7cba36b41b08970f523b37"
+    },
+    {
+      "bytes": 229239,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-047.zip",
+      "records": 5193,
+      "sha256": "a83ede75690de113b4273ffe0fde97c353cef15a3862c0c186dc2023cb0a999f"
+    },
+    {
+      "bytes": 235456,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-048.zip",
+      "records": 5215,
+      "sha256": "eb66054bf6894aa7537b7052983f2e32f47227e00d1df311c7155936a5e7ca11"
+    },
+    {
+      "bytes": 300782,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-049.zip",
+      "records": 6964,
+      "sha256": "c4a6f8f7f1c054967d14c6330399e0490bdc0d2aa7a769dd2744499a5078949e"
+    },
+    {
+      "bytes": 171634,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-050.zip",
+      "records": 4065,
+      "sha256": "cbcc90df8414789cf3c49e36540613ca5ce91fb6146c61c08174f3fced3706ce"
+    },
+    {
+      "bytes": 389149,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-051.zip",
+      "records": 9058,
+      "sha256": "e1f3dbc08cbec8038f0c497e05ff6293e6d81390e435f7ae1a87a2104fad4b39"
+    },
+    {
+      "bytes": 110784,
+      "member": "records.jsonl",
+      "path": "bus_stops-records-052.zip",
+      "records": 2874,
+      "sha256": "0fdc0224c075d243c8446219da1d38ecc3d6a3e3273d7c9ce0ebc21387148529"
+    },
+    {
+      "bytes": 235226,
+      "member": "sources.jsonl",
+      "path": "source-register.zip",
+      "records": 1398,
+      "sha256": "f1df5894880afe7e9a3c6f13636b60243fdff25eb53cd6e7b85c0ed67a9a3210"
+    },
+    {
+      "bytes": 59710,
+      "member": "audit.jsonl",
+      "path": "csv-audit.zip",
+      "records": 1397,
+      "sha256": "e7fa5ae30062895835ac2bd8e8934d2cb56ab12286737712e8e6776fdd433562"
+    },
+    {
+      "bytes": 297328,
+      "member": "candidates.jsonl",
+      "path": "match-candidates.zip",
+      "records": 6554,
+      "sha256": "b172130f706d996c18ad7e5aa09b448f955bc5c0b57364bc700df43e2f3e7a0d"
+    }
+  ],
+  "automatic_cross_source_merges": 0,
+  "base_layer": "data/normalized/v1",
+  "base_records": 45283,
+  "combined_records": 474478,
+  "csv_audit_status": {
+    "exact_duplicate_source": 7,
+    "header_review": 142,
+    "normalized": 1101,
+    "out_of_scope_statistics_or_inventory": 130,
+    "scope_review": 17
+  },
+  "csv_sources_reviewed": 1397,
+  "csv_sources_with_normalized_records": 1101,
+  "datasets": {
+    "bus_stops": {
+      "named_records": 278515,
+      "records": 278515,
+      "with_address": 0,
+      "with_coordinates": 278515,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 278515
+    },
+    "municipal_csv": {
+      "named_records": 118513,
+      "records": 118513,
+      "with_address": 104623,
+      "with_coordinates": 53622,
+      "with_english_name": 7800,
+      "with_geometry": 0,
+      "with_prefecture": 112030
+    },
+    "rail_sections": {
+      "named_records": 21933,
+      "records": 21933,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 21933,
+      "with_prefecture": 0
+    },
+    "rail_stations": {
+      "named_records": 10234,
+      "records": 10234,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 10234,
+      "with_prefecture": 0
+    }
+  },
+  "exact_name_address_candidate_groups": 6554,
+  "new_records": 429195,
+  "prefectures_present": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47"
+  ],
+  "raw_members_sha256_verified": 1399,
+  "schema_version": "2.0-incremental",
+  "source_register_records": 1398,
+  "type_counts": {
+    "event_listing": 13636,
+    "heritage_listing": 59255,
+    "municipal_listing": 20405,
+    "park_listing": 25217,
+    "transport_line_feature": 21933,
+    "transport_station_feature": 10234,
+    "transport_stop_feature": 278515
+  }
+}
