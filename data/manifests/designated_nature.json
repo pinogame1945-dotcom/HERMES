@@ -1,0 +1,31 @@
+{
+  "scope": "世界遺産・ジオパーク・生物圏保存地域・エコツーリズム認定協議会・水鳥湿地センターの公式HTML索引および詳細",
+  "original_files": 49,
+  "original_bytes": 645174,
+  "csv_rows": 0,
+  "archive_parts": 1,
+  "resource_status_counts": {
+    "prior_exact_bytes": 2,
+    "license_review": 3,
+    "downloaded": 49
+  },
+  "deferred_candidates": 114,
+  "world_heritage_count": 27,
+  "world_heritage_categories": {
+    "文化": 22,
+    "自然": 5
+  },
+  "natural_heritage_japanese_listed_properties": 5,
+  "natural_heritage_english_listed_properties": 5,
+  "geopark_regions": 48,
+  "geopark_unesco_regions": 11,
+  "geopark_national_park_overlap": 29,
+  "biosphere_regions": 10,
+  "ramsar_listed_sites": 54,
+  "ecotourism_certified_councils": 31,
+  "ecotourism_detail_urls_saved": 31,
+  "ecotourism_detail_missing_urls": [],
+  "waterfowl_indexed_centers": 12,
+  "waterfowl_detail_urls_saved": 12,
+  "waterfowl_detail_missing_urls": []
+}

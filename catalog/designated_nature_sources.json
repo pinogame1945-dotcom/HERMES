@@ -1,0 +1,1290 @@
+{
+  "scope": "世界遺産・ジオパーク・生物圏保存地域・エコツーリズム認定協議会・水鳥湿地センターの公式HTML索引および詳細",
+  "policies": {
+    "環境省": {
+      "url": "https://www.env.go.jp/mail.html",
+      "cache_file": "env_policy.html"
+    },
+    "文化庁": {
+      "url": "https://www.mext.go.jp/b_menu/1351168.htm",
+      "cache_file": "bunka_policy.html"
+    },
+    "文部科学省": {
+      "url": "https://www.mext.go.jp/b_menu/1351168.htm",
+      "cache_file": "bunka_policy.html"
+    }
+  },
+  "resources": [
+    {
+      "cache_key": "bunka_list.html",
+      "resource_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "series": "world_heritage_list",
+      "publisher": "文化庁",
+      "format": "HTML"
+    },
+    {
+      "cache_key": "bunka_index.html",
+      "resource_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/",
+      "series": "world_heritage_index",
+      "publisher": "文化庁",
+      "format": "HTML"
+    },
+    {
+      "cache_key": "env_world.html",
+      "resource_url": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "series": "world_natural_heritage_index",
+      "publisher": "環境省",
+      "format": "HTML"
+    },
+    {
+      "cache_key": "env_geoparks.html",
+      "resource_url": "https://www.env.go.jp/nature/nationalparks/pick-up/geopark/",
+      "series": "geopark_list",
+      "publisher": "環境省",
+      "format": "HTML"
+    },
+    {
+      "cache_key": "biospheres.html",
+      "resource_url": "https://www.mext.go.jp/unesco/005/1341691.htm",
+      "series": "biosphere_list",
+      "publisher": "文部科学省",
+      "format": "HTML"
+    },
+    {
+      "cache_key": "ramsar_index.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "series": "ramsar_list",
+      "publisher": "環境省",
+      "format": "HTML"
+    },
+    {
+      "cache_key": "waterfowl.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "series": "waterfowl_index",
+      "publisher": "環境省",
+      "format": "HTML"
+    },
+    {
+      "cache_key": "ecotourism.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/",
+      "series": "ecotourism_index",
+      "publisher": "環境省",
+      "format": "HTML"
+    },
+    {
+      "cache_key": "eco_certification.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "series": "ecotourism_certification",
+      "publisher": "環境省",
+      "format": "HTML"
+    },
+    {
+      "cache_key": "waterfowl_detail-toufutsuko.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/toufutsuko.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "濤沸湖水鳥・湿地センター"
+    },
+    {
+      "cache_key": "waterfowl_detail-utonai.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/utonai.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "ウトナイ湖野生鳥獣保護センター"
+    },
+    {
+      "cache_key": "waterfowl_detail-miyajimanuma.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/miyajimanuma.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "宮島沼水鳥・湿地センター"
+    },
+    {
+      "cache_key": "waterfowl_detail-hamatonbetsu.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/hamatonbetsu.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "浜頓別クッチャロ湖水鳥観察館"
+    },
+    {
+      "cache_key": "waterfowl_detail-akkeshi.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/akkeshi.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "厚岸水鳥観察館"
+    },
+    {
+      "cache_key": "waterfowl_detail-hinuma.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/hinuma.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "涸沼水鳥・湿地センター"
+    },
+    {
+      "cache_key": "waterfowl_detail-sakata.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/sakata.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "佐潟水鳥・湿地センター"
+    },
+    {
+      "cache_key": "waterfowl_detail-fujimae.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/fujimae.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "藤前干潟活動センター"
+    },
+    {
+      "cache_key": "waterfowl_detail-inanaga.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/inanaga.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "稲永ビジターセンター"
+    },
+    {
+      "cache_key": "waterfowl_detail-biwako.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/biwako.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "琵琶湖水鳥・湿地センター"
+    },
+    {
+      "cache_key": "waterfowl_detail-arao.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/arao.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "荒尾干潟水鳥・湿地センター"
+    },
+    {
+      "cache_key": "waterfowl_detail-manko.html",
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/manko.html",
+      "series": "waterfowl_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/waterfowl/index.html",
+      "index_label": "漫湖水鳥・湿地センター"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-higashison.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/higashison/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "東村エコツーリズム推進協議会 2026年6月10日認定 東村エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-izumi.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/izumi/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "出水市エコツーリズム推進協議会 2026年5月12日認定 出水市エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-izuhantou.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/izuhantou/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "（一社）美しい伊豆創造センター 2026年4月15日認定 伊豆半島エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-norikuradake.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/norikuradake/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "乗鞍岳エコツーリズム推進協議会 2024年9月13日認定 乗鞍岳エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-oirase.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/oirase/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "奥入瀬渓流エコツーリズムプロジェクト実行委員会 2024年5月19日認定 奥入瀬渓流エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-kozushima.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/kozushima/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "神津島エコツーリズム推進協議会 2023年9月1日認定 神津島エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-koshikishima.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/koshikishima/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "甑󠄀島（こしきしま）ツーリズム推進協議会 2023年8月18日認定 甑󠄀島（こしきしま）エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-yakushima.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/yakushima/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "屋久島町エコツーリズム推進協議会 2023年8月4日認定 屋久島町エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-manno.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/manno/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "まんのう町エコツーリズム推進協議会 2023年6月22日認定 まんのう町エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-iriomote.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/iriomote/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "竹富町西表島エコツーリズム推進協議会 2022年12月7日認定 西表島エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-higashiomi.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/higashiomi/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "東近江市エコツーリズム推進協議会 2022年10月22日認定 東近江市エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-karuizawa.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/karuizawa/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "軽井沢町エコツーリズム推進協議会 2022年5月26日認定 軽井沢エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-shirakawa.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/shirakawa/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "白川郷まるごと体験協議会 2021年7月20日認定 白川村エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-miyajima.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/miyajima/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "宮島エコツーリズム推進協議会 2020年9月11日認定 宮島エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-kawakami.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/kawakami/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "吉野川紀の川源流ツーリズム推進協議会 2019年11月16日認定 吉野川紀の川 源流ツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-aso.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/aso/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "阿蘇ジオパーク推進協議会 2019年7月11日認定 阿蘇エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-akagi.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/akagi/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "赤城山エコツーリズム推進協議会 2018年9月10日認定 赤城山エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-gero.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/gero/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "下呂市エコツーリズム推進協議会 2018年4月6日認定 2025年4月2日変更認定 下呂市エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-hinohara.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/hinohara/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "檜原村エコツーリズム推進協議会 2018年4月6日認定 檜原村エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-amami.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/amami/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "奄美群島エコツーリズム推進協議会 2017年2月7日認定 奄美群島エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-kushima.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/kushima/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "串間エコツーリズム推進協議会 2017年2月7日認定 2023年2月14日変更認定 串間エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-ishiduchi.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/ishiduchi/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "愛媛県石鎚山系エコツーリズム推進協議会 2017年2月7日認定 2022年3月28日変更認定 石鎚山系エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-kamiichi.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/kamiichi/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "上市まちのわ推進協議会 2017年2月7日認定 上市町エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-teshikaga.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/teshikaga/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "てしかがえこまち推進協議会 2016年11月15日認定 2020年9月2日変更認定 てしかがスタイルのエコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-ogasawara.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/ogasawara/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "小笠原エコツーリズム推進協議会 2016年1月28日認定 小笠原エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-nantan.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/nantan/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "南丹市美山エコツーリズム推進協議会 2014年11月21日認定 南丹市美山エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-nabari.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/nabari/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "名張市エコツーリズム推進協議会 2014年7月9日認定 名張市エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-toba.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/toba/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "鳥羽市エコツーリズム推進協議会 2014年3月13日認定 2017年2月7日変更認定 鳥羽エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-tanigawadake.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/tanigawadake/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "谷川岳エコツーリズム推進協議会 2012年6月29日認定 谷川岳エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-kerama.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/kerama/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "渡嘉敷村エコツーリズム推進協議会 及び 座間味村エコツーリズム推進協議会 2012年6月27日認定 慶良間地域エコツーリズム推進全体構想 詳しくはこちら"
+    },
+    {
+      "cache_key": "ecotourism_certified_detail-hannou.html",
+      "resource_url": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/hannou/",
+      "series": "ecotourism_certified_detail",
+      "publisher": "環境省",
+      "format": "HTML",
+      "source_index": "https://www.env.go.jp/nature/ecotourism/try-ecotourism/certification/",
+      "index_label": "飯能市エコツーリズム推進協議会 2009年9月08日認定 2015年1月16日変更認定 2021年9月8日変更認定 里地里山の身近な自然や文化を活用した飯能市エコツーリズム 詳しくはこちら"
+    },
+    {
+      "cache_key": "biosphere_reference.html",
+      "resource_url": "https://www.mext.go.jp/unesco/005/003.htm",
+      "series": "biosphere_reference",
+      "publisher": "文部科学省",
+      "format": "HTML"
+    },
+    {
+      "cache_key": "biosphere_env_whitepaper.html",
+      "resource_url": "https://www.env.go.jp/policy/hakusyo/r08/html/hj26020203.html",
+      "series": "biosphere_env_whitepaper",
+      "publisher": "環境省",
+      "format": "HTML"
+    }
+  ],
+  "held_candidates": [
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlink1",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "法隆寺地域の仏教建造物",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlink2",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "姫路城",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlink3",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "古都京都の文化財（京都市、宇治市、大津市）",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlink4",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "白川郷・五箇山の合掌造り集落",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlink5",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "原爆ドーム",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlink6",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "厳島神社",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlink7",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "古都奈良の文化財",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlink8",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "日光の社寺",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlink9",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "琉球王国のグスク及び関連遺産群",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlinkA",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "紀伊山地の霊場と参詣道",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlinkB",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "石見銀山遺跡とその文化的景観",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlinkC",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "平泉‐仏国土（浄土）を表す建築・庭園及び考古学的遺跡群‐",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlinkD",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "富士山‐信仰の対象と芸術の源泉‐",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlinkE",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "富岡製糸場と絹産業遺産群",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlinkF",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "明治日本の産業革命遺産 製鉄・製鋼、造船、石炭産業",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlinkG",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "ル・コルビュジエの建築作品‐近代建築運動への顕著な貢献‐",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlinkH",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "「神宿る島」宗像・沖ノ島と関連遺産群",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlinkI",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "長崎と天草地方の潜伏キリシタン関連遺産",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "http://bunka.nii.ac.jp/special_content/hlinkJ",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "百舌鳥・古市古墳群‐古代日本の墳墓群‐",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "https://bunka.nii.ac.jp/special_content/hlinkK",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "北海道・北東北の縄文遺跡群",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "https://bunka.nii.ac.jp/special_content/hlinkL",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "佐渡島の金山",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "https://online.bunka.go.jp/special_content/hlink10_3",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "飛鳥・藤原の宮都",
+      "reason": "文化遺産オンライン個別の利用条件確認待ち",
+      "status": "license_review"
+    },
+    {
+      "resource_url": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/pdf/94421601_01.pdf",
+      "source_index": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html",
+      "title": "日本の世界文化遺産（地図）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331620.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "全体版 [PDF 42.0MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331441.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "表紙 [PDF 2.91MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331442.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "世界遺産とは [PDF 1.74MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331443.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "知床 (世界遺産地域の紹介) [PDF 7.14MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331444.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "知床 (普遍的価値/保護管理) [PDF 2.75KB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331445.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "白神山地 (世界遺産地域の紹介) [PDF 11.4MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331454.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "白神山地 (普遍的価値/保護管理) [PDF 1.82MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331455.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "小笠原諸島 (世界遺産地域の紹介) [PDF 2.20MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331456.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "小笠原諸島 (普遍的価値/保護管理) [PDF 1.97MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331457.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "屋久島 (世界遺産地域の紹介) [PDF 3.12MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331458.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "屋久島 (普遍的価値/保護管理) [PDF 3.46MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331459.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "奄美大島、徳之島、沖縄島北部及び西表島 (世界遺産地域の紹介) [PDF 1.81MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000331460.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "奄美大島、徳之島、沖縄島北部及び西表島 (普遍的価値/保護管理) [PDF 1.53MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333979.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Full-Text [PDF 43.9MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333522.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Cover [PDF 3.95MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333524.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "What is World Heritage? [PDF 2.84MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333525.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Shiretoko (World Heritage property) [PDF 7.39MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333526.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Shiretoko (Outstanding Universal Value/Protection and Management) [PDF 2.89MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333527.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Shirakami-Sanchi (World Heritage property) [PDF 16.1MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333528.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Shirakami-Sanchi (Outstanding Universal Value/Protection and Management) [PDF 2.79MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333529.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Ogasawara Islands (World Heritage property) [PDF 4.74MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333530.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Ogasawara Islands (Outstanding Universal Value/Protection and Management) [PDF 3.61MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333531.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Yakushima (World Heritage property) [PDF 7.39MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333532.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Yakushima (Outstanding Universal Value/Protection and Management) [PDF 5.87MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333533.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Amami-Oshima Island, Tokunoshima Island, Northern part of Okinawa Island, and Iriomote Island (World Heritage property) [PDF 3.91MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333535.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Amami-Oshima Island, Tokunoshima Island, Northern part of Okinawa Island, and Iriomote",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/content/000333535.pdf",
+      "source_index": "https://www.env.go.jp/nature/isan/worldheritage.html",
+      "title": "Island (Outstanding Universal Value/Protection and Management) [PDF 2.39MB]",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarsitej/location_map.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "日本のラムサール条約湿地の位置図（2025年7月現在54箇所）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/1_Kuccharo-ko.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "クッチャロ湖（くっちゃろこ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/2_Sarobetsu-genya.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "サロベツ原野（さろべつげんや）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/3_Tofutsu-ko.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "濤沸湖（とうふつこ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/4_Uryunuma-shitsugen.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "雨竜沼湿原（うりゅうぬましつげん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/5_Notsuke-hanto_and_Notsuke-wan.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "野付半島・ 野付湾（のつけはんとう・のつけわん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/6_Akan-ko.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "阿寒湖（あかんこ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/7_Miyajima-numa.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "宮島沼（みやじまぬま）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/8_Furen-ko_and_Shunkuni-tai.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "風蓮湖・春国岱（ふうれんこ・しゅんくにたい）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/9_Kushiro-shitsugen.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "釧路湿原（くしろしつげん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/10_Kiritappu-shitsugen.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "霧多布湿原（きりたっぷしつげん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/11_Akkeshi-ko_and_Bekanbeushi-shitsugen.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "厚岸湖・別寒辺牛湿原（あっけしこ・べかんべうししつげん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/12_Utonai-ko.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "ウトナイ湖（うとないこ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/13_Onuma.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "大沼（おおぬま）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/14_Hotokenuma.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "仏沼（ほとけぬま）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/15_Izu-numa_and_Uchi-numa.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "伊豆沼・内沼（いずぬま・うちぬま）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/16_Shizugawa-wan.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "志津川湾（しづがわわん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/17_Kabukuri-numa_and_the_surrounding_rice_paddies.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "蕪栗沼・ 周辺水田（かぶくりぬま・しゅうへんすいでん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/18_Kejo-numa.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "化女沼（けじょぬま）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/19_Oyama_Kami-ike_and_Shimo-ike.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "大山上池・下池（おおやまかみいけ・しもいけ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/54_Inawashiroko.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "猪苗代湖（いなわしろこ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/54_Inawashiroko_map.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "猪苗代湖地図",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/20_Oze.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "尾瀬（おぜ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/21_Hinuma.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "涸沼（ひぬま）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/22_Watarase-yusuichi.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "渡良瀬遊水地（わたらせゆうすいち）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/23_Oku-Nikko-shitsugen.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "奥日光の湿原（おくにっこうのしつげん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/24_Yoshigadaira_Wetlands.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "芳ヶ平湿地群（よしがだいらしっちぐん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/25_Yatsu-higata.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "谷津干潟（やつひがた）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/26_Kasai_Marine_Park.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "葛西海浜公園（かさいかいひんこうえん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/27_Hyo-ko.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "瓢湖（ひょうこ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/28_Sakata.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "佐潟（さかた）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/29_Tateyama_Midaigahara_and_Dainichidaira.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "立山弥陀ヶ原・大日平（たてやまみだがはら・だいにちだいら）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/30_Katano-kamoike.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "片野鴨池（かたのかもいけ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/31_Nakaikemi-shicchi.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "中池見湿地（なかいけみしっち）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/32_Mikata-goko.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "三方五湖（みかたごこ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/33_Fujimae-higata.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "藤前干潟（ふじまえひがた）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/34_Tokai_Hilly_land_Spring-fed_Mires.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "東海丘陵湧水湿地群（とうかいきゅうりょうゆうすいしっちぐん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/35_Biwa-ko.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "琵琶湖（びわこ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/36_Lower_Maruyama_River_and_the_surrounding_rice_paddies.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "円山川下流域・周辺水田（まるやまがわかりゅういき・しゅうへんすいでん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/37_Kushimoto_Coral_Communities.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "串本沿岸海域（くしもとえんがんかいいき）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/38_Nakaumi.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "中海（なかうみ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/39_Shinji-ko.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "宍道湖（しんじこ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/40_Miyajima.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "宮島（みやじま）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/41_Akiyoshidai_Groundwater_System.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "秋吉台地下水系（あきよしだいちかすいけい）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/42_Higashiyoka-higata.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "東よか干潟（ひがしよかひがた）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/43_Hizen_Kashima-higata.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "肥前鹿島干潟（ひぜんかしまひがた）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/44_Arao-higata.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "荒尾干潟（あらおひがた）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/45_Kuju_Bogatsuru_and_Tadewara-shitsugen.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "くじゅう坊ガツル ・タデ原湿原（くじゅうぼうがつる・たでわらしつげん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/46_Izumi_Wintering_Habitat_of_Cranes.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "出水ツルの越冬地（いずみつるのえっとうち）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/47_Imuta-ko.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "藺牟田池（いむたいけ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/48_Yakushima_Nagata-hama.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "屋久島永田浜（やくしまながたはま）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/49_Stream_in_Kume-jima.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "久米島の渓流・湿地（くめじまのけいりゅう・しっち）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/50_Keramashoto_Coral_Reef.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "慶良間諸島海域（けらましょとうかいいき）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/51_Manko.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "漫湖（まんこ）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/52_Yonaha-wan.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "与那覇湾（よなはわん）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/53_Nagura-Amparu.pdf",
+      "source_index": "https://www.env.go.jp/nature/ramsar/conv/RamsarSites_in_Japan.html",
+      "title": "名蔵アンパル（なぐらあんぱる）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/nationalparks/pick-up/geopark/pdf/bandaisan_geopark_leaflet.pdf",
+      "source_index": "https://www.env.go.jp/nature/nationalparks/pick-up/geopark/",
+      "title": "磐梯山ジオパーク パンフレット",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/nationalparks/pick-up/geopark/pdf/eboshi_volcano_handbook.pdf",
+      "source_index": "https://www.env.go.jp/nature/nationalparks/pick-up/geopark/",
+      "title": "烏帽子岳火山群ハンドブック",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.env.go.jp/nature/nationalparks/pick-up/geopark/pdf/saninkaigan_discover_geosite.pdf",
+      "source_index": "https://www.env.go.jp/nature/nationalparks/pick-up/geopark/",
+      "title": "山陰海岸国立公園 コンテンツ集＆ジオパークトレイルガイド",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.mext.go.jp/content/20201203-mxt_koktou02-100014731_1.pdf",
+      "source_index": "https://www.mext.go.jp/unesco/005/1341691.htm",
+      "title": "パンフレット「ユネスコエコパーク―自然と人の調和と共生―」（令和2（2020）年）12月作成） （PDF：1310KB）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.mext.go.jp/content/20260825-mxt_koktou02-100014729_11.pdf",
+      "source_index": "https://www.mext.go.jp/unesco/005/1341691.htm",
+      "title": "「杭州戦略行動計画」（2026-2035）（PDF）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.mext.go.jp/content/20260825-mxt_koktou02-100014729_12.pdf",
+      "source_index": "https://www.mext.go.jp/unesco/005/1341691.htm",
+      "title": "「杭州戦略行動計画」（2026-2035）〔仮訳〕 （PDF）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.mext.go.jp/content/20241213-mxt_koktou01-100014731_1.pdf",
+      "source_index": "https://www.mext.go.jp/unesco/005/1341691.htm",
+      "title": "生物圏保存地域テクニカルガイドライン（TGBR）〔仮訳〕 （PDF: 3495KB）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.mext.go.jp/content/20210510-mxt_koktou02-100014731_1.pdf",
+      "source_index": "https://www.mext.go.jp/unesco/005/1341691.htm",
+      "title": "我が国のユネスコエコパークの更なる推進に向けて-生態系の保全・持続可能な利活用を推進するモデル地域の発展-（令和3年3月25日付け日本ユネスコ国内委員会科学小委員会人間と生物圏（MAB）計画分科会）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    },
+    {
+      "resource_url": "https://www.mext.go.jp/content/20200916-mxt_koktou02-100014731_1.pdf",
+      "source_index": "https://www.mext.go.jp/unesco/005/1341691.htm",
+      "title": "ユネスコエコパーク（BR）の保護担保措置・ゾーニングに関する基本的な考え方（平成30年（2018）年7月12日付け日本ユネスコ国内委員会人間と生物圏（MAB）計画分科会） （PDF:113KB）",
+      "reason": "PDF画像等の混在確認待ち",
+      "status": "scope_deferred"
+    }
+  ]
+}
