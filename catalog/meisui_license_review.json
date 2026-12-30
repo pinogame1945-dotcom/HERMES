@@ -1,0 +1,1627 @@
+{
+  "scope": "昭和・平成の名水百選 個別利用条件再確認",
+  "reviewed_at": "2026-12-30T08:25:29.517558+00:00",
+  "site_policy_findings": [
+    {
+      "url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "sha256": "fb8ef941906aad5b0f358276a76910a8d63100cc4f461c70db8b6052305aaf94",
+      "bytes": 8690,
+      "retrieved_at": "2026-12-30T08:18:15.103793+00:00",
+      "finding": "専用サイトの著作権条項が無断転載を禁止し、利用について事前相談を求めている。一般利用規約のみでは再配布を確認できない。"
+    },
+    {
+      "url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "sha256": "ef68740003b308e6bc24041a3314bdcbb77d2c2a4535a3d48231c9cbfaa22019",
+      "bytes": 5869,
+      "retrieved_at": "2026-12-30T08:18:14.853387+00:00",
+      "finding": "専用サイトの著作権条項が無断転載を禁止し、利用について事前相談を求めている。一般利用規約のみでは再配布を確認できない。"
+    }
+  ],
+  "detail_candidates": [
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=1",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=10",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=100",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=11",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=12",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=13",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=14",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=15",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=16",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=17",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=18",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=19",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=2",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=20",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=21",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=22",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=23",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=24",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=25",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=26",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=27",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=28",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=29",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=3",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=30",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=31",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=32",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=33",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=34",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=35",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=36",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=37",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=38",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=39",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=4",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=40",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=41",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=42",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=43",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=44",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=45",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=46",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=47",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=48",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=49",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=5",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=50",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=51",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=52",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=53",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=54",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=55",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=56",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=57",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=58",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=59",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=6",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=60",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=61",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=62",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=63",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=64",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=65",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=66",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=67",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=68",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=69",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=7",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=70",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=71",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=72",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=73",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=74",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=75",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=76",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=77",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=78",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=79",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=8",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=80",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=81",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=82",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=83",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=84",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=85",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=86",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=87",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=88",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=89",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=9",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=90",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=91",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=92",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=93",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=94",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=95",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=96",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=97",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=98",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=99",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html",
+      "series": "showa",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/meisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=1",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=10",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=100",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=11",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=12",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=13",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=14",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=15",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=16",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=17",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=18",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=19",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=2",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=20",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=21",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=22",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=23",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=24",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=25",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=26",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=27",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=28",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=29",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=3",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=30",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=31",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=32",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=33",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=34",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=35",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=36",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=37",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=38",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=39",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=4",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=40",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=41",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=42",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=43",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=44",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=45",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=46",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=47",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=48",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=49",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=5",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=50",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=51",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=52",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=53",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=54",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=55",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=56",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=57",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=58",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=59",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=6",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=60",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=61",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=62",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=63",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=64",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=65",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=66",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=67",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=68",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=69",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=7",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=70",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=71",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=72",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=73",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=74",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=75",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=76",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=77",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=78",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=79",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=8",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=80",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=81",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=82",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=83",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=84",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=85",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=86",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=87",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=88",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=89",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=9",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=90",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=91",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=92",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=93",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=94",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=95",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=96",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=97",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=98",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    },
+    {
+      "resource_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/data/index.asp?info=99",
+      "source_index": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/list/index.html",
+      "series": "heisei",
+      "status": "license_review",
+      "license_evidence_url": "https://water-pub.env.go.jp/water-pub/mizu-site/newmeisui/",
+      "reason": "専用サイトの無断転載禁止。許諾確認まで詳細原本は公開保存しない。"
+    }
+  ],
+  "previous_index_archive": "data/archives/nature_round/env-01.zip",
+  "previous_commit": "07b20eeba29b1bdeb30f14b8c115e2660b61d127",
+  "active_public_originals_removed": 2,
+  "active_public_original_bytes_removed": 52268,
+  "history_rewritten": false
+}

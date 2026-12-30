@@ -1,0 +1,244 @@
+{
+  "scope": "国土地理院 全国自然災害伝承碑 2026-12-24版",
+  "data_terms": "https://www.gsi.go.jp/bousaichiri/denshouhi_datainfo.html",
+  "download_index": "https://www.gsi.go.jp/bousaichiri/denshouhi_download.html",
+  "city_index": "https://www.gsi.go.jp/bousaichiri/denshouhi_citylist.html",
+  "policies": [
+    {
+      "url": "https://www.gsi.go.jp/GSI/chosaku.htm",
+      "bytes": 29900,
+      "sha256": "c6fde38898d7a662bf586f960388ee15900db10ed9c33cb6437abb616706958e",
+      "retrieved_at": "2026-12-30T08:20:00.760021+00:00",
+      "archive_member": "evidence/linked-policy.html"
+    },
+    {
+      "url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+      "bytes": 23271,
+      "sha256": "5388d2854a05f3e7b41cb980ecfb2de75b315de68e0d9c94b9334c11e580739e",
+      "retrieved_at": "2026-12-30T08:19:36.235826+00:00",
+      "archive_member": "evidence/policy.html"
+    }
+  ],
+  "resources": [
+    {
+      "resource_url": "https://www.gsi.go.jp/bousaichiri/denshouhi_datainfo.html",
+      "cache_key": "info.html",
+      "format": "HTML",
+      "series": "data_terms",
+      "bytes": 35273,
+      "sha256": "15f00273df4162f973d13f738e9bfc199d555fb2233d6a99efd727e03ea0b50b",
+      "retrieved_at": "2026-12-30T08:20:55.538374+00:00",
+      "publisher": "国土地理院",
+      "dataset_title": "自然災害伝承碑",
+      "license_id": "国土地理院コンテンツ利用規約（PDL1.0）及び自然災害伝承碑個別利用条件",
+      "license_url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+      "license_evidence_url": "https://www.gsi.go.jp/bousaichiri/denshouhi_datainfo.html",
+      "evidence": [
+        {
+          "url": "https://www.gsi.go.jp/GSI/chosaku.htm",
+          "bytes": 29900,
+          "sha256": "c6fde38898d7a662bf586f960388ee15900db10ed9c33cb6437abb616706958e",
+          "retrieved_at": "2026-12-30T08:20:00.760021+00:00",
+          "archive_member": "evidence/linked-policy.html"
+        },
+        {
+          "url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+          "bytes": 23271,
+          "sha256": "5388d2854a05f3e7b41cb980ecfb2de75b315de68e0d9c94b9334c11e580739e",
+          "retrieved_at": "2026-12-30T08:19:36.235826+00:00",
+          "archive_member": "evidence/policy.html"
+        }
+      ],
+      "attribution": "出典：国土地理院「自然災害伝承碑」（https://www.gsi.go.jp/bousaichiri/denshouhi_datainfo.html）",
+      "original_response_unmodified": true,
+      "linked_assets_not_copied": true
+    },
+    {
+      "resource_url": "https://www.gsi.go.jp/bousaichiri/denshouhi_download.html",
+      "cache_key": "download.html",
+      "format": "HTML",
+      "series": "download_index",
+      "bytes": 32004,
+      "sha256": "f86781b35da8ee82497e5b34a639bb1ab80f8821c9527be717f0f3d143431bd8",
+      "retrieved_at": "2026-12-30T08:22:00.021711+00:00",
+      "publisher": "国土地理院",
+      "dataset_title": "自然災害伝承碑",
+      "license_id": "国土地理院コンテンツ利用規約（PDL1.0）及び自然災害伝承碑個別利用条件",
+      "license_url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+      "license_evidence_url": "https://www.gsi.go.jp/bousaichiri/denshouhi_datainfo.html",
+      "evidence": [
+        {
+          "url": "https://www.gsi.go.jp/GSI/chosaku.htm",
+          "bytes": 29900,
+          "sha256": "c6fde38898d7a662bf586f960388ee15900db10ed9c33cb6437abb616706958e",
+          "retrieved_at": "2026-12-30T08:20:00.760021+00:00",
+          "archive_member": "evidence/linked-policy.html"
+        },
+        {
+          "url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+          "bytes": 23271,
+          "sha256": "5388d2854a05f3e7b41cb980ecfb2de75b315de68e0d9c94b9334c11e580739e",
+          "retrieved_at": "2026-12-30T08:19:36.235826+00:00",
+          "archive_member": "evidence/policy.html"
+        }
+      ],
+      "attribution": "出典：国土地理院「自然災害伝承碑」（https://www.gsi.go.jp/bousaichiri/denshouhi_download.html）",
+      "original_response_unmodified": true,
+      "linked_assets_not_copied": true
+    },
+    {
+      "resource_url": "https://www.gsi.go.jp/bousaichiri/denshouhi_citylist.html",
+      "cache_key": "citylist.html",
+      "format": "HTML",
+      "series": "city_index",
+      "bytes": 33987,
+      "sha256": "d3f69fc44d92ac11e7adf0192bd50184e5fb2f1656e51445f38732d3d8611bbd",
+      "retrieved_at": "2026-12-30T08:22:50.872289+00:00",
+      "publisher": "国土地理院",
+      "dataset_title": "自然災害伝承碑",
+      "license_id": "国土地理院コンテンツ利用規約（PDL1.0）及び自然災害伝承碑個別利用条件",
+      "license_url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+      "license_evidence_url": "https://www.gsi.go.jp/bousaichiri/denshouhi_datainfo.html",
+      "evidence": [
+        {
+          "url": "https://www.gsi.go.jp/GSI/chosaku.htm",
+          "bytes": 29900,
+          "sha256": "c6fde38898d7a662bf586f960388ee15900db10ed9c33cb6437abb616706958e",
+          "retrieved_at": "2026-12-30T08:20:00.760021+00:00",
+          "archive_member": "evidence/linked-policy.html"
+        },
+        {
+          "url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+          "bytes": 23271,
+          "sha256": "5388d2854a05f3e7b41cb980ecfb2de75b315de68e0d9c94b9334c11e580739e",
+          "retrieved_at": "2026-12-30T08:19:36.235826+00:00",
+          "archive_member": "evidence/policy.html"
+        }
+      ],
+      "attribution": "出典：国土地理院「自然災害伝承碑」（https://www.gsi.go.jp/bousaichiri/denshouhi_citylist.html）",
+      "original_response_unmodified": true,
+      "linked_assets_not_copied": true
+    },
+    {
+      "resource_url": "https://www.gsi.go.jp/common/000215229.pdf",
+      "cache_key": "citylist.pdf",
+      "format": "PDF",
+      "series": "city_listing",
+      "bytes": 503042,
+      "sha256": "d486ddef9e54ebfa3bd5f92d0a54ff1460aa8e2e2fd37965b586920392c110ff",
+      "retrieved_at": "2026-12-30T08:23:15.963600+00:00",
+      "publisher": "国土地理院",
+      "dataset_title": "自然災害伝承碑",
+      "license_id": "国土地理院コンテンツ利用規約（PDL1.0）及び自然災害伝承碑個別利用条件",
+      "license_url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+      "license_evidence_url": "https://www.gsi.go.jp/bousaichiri/denshouhi_datainfo.html",
+      "evidence": [
+        {
+          "url": "https://www.gsi.go.jp/GSI/chosaku.htm",
+          "bytes": 29900,
+          "sha256": "c6fde38898d7a662bf586f960388ee15900db10ed9c33cb6437abb616706958e",
+          "retrieved_at": "2026-12-30T08:20:00.760021+00:00",
+          "archive_member": "evidence/linked-policy.html"
+        },
+        {
+          "url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+          "bytes": 23271,
+          "sha256": "5388d2854a05f3e7b41cb980ecfb2de75b315de68e0d9c94b9334c11e580739e",
+          "retrieved_at": "2026-12-30T08:19:36.235826+00:00",
+          "archive_member": "evidence/policy.html"
+        }
+      ],
+      "attribution": "出典：国土地理院「自然災害伝承碑」（https://www.gsi.go.jp/common/000215229.pdf）",
+      "original_response_unmodified": true,
+      "linked_assets_not_copied": true,
+      "pdf_pages": 14,
+      "image_objects": 0,
+      "attachments": 0
+    },
+    {
+      "resource_url": "https://www.gsi.go.jp/common/000250767.zip",
+      "cache_key": "geojson.zip",
+      "format": "GEOJSON_ZIP",
+      "series": "geojson",
+      "bytes": 418666,
+      "sha256": "6bcf4c3df19259fb78edb99bbc26c3b8a196ee515cdb9e8ae7ae1f0d67bdbd5d",
+      "retrieved_at": "2026-12-30T08:22:22.561945+00:00",
+      "publisher": "国土地理院",
+      "dataset_title": "自然災害伝承碑",
+      "license_id": "国土地理院コンテンツ利用規約（PDL1.0）及び自然災害伝承碑個別利用条件",
+      "license_url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+      "license_evidence_url": "https://www.gsi.go.jp/bousaichiri/denshouhi_datainfo.html",
+      "evidence": [
+        {
+          "url": "https://www.gsi.go.jp/GSI/chosaku.htm",
+          "bytes": 29900,
+          "sha256": "c6fde38898d7a662bf586f960388ee15900db10ed9c33cb6437abb616706958e",
+          "retrieved_at": "2026-12-30T08:20:00.760021+00:00",
+          "archive_member": "evidence/linked-policy.html"
+        },
+        {
+          "url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+          "bytes": 23271,
+          "sha256": "5388d2854a05f3e7b41cb980ecfb2de75b315de68e0d9c94b9334c11e580739e",
+          "retrieved_at": "2026-12-30T08:19:36.235826+00:00",
+          "archive_member": "evidence/policy.html"
+        }
+      ],
+      "attribution": "出典：国土地理院「自然災害伝承碑」（https://www.gsi.go.jp/common/000250767.zip）",
+      "original_response_unmodified": true,
+      "linked_assets_not_copied": true,
+      "original_members": [
+        "20261224_GeoJSON/0_はじめにお読みください（国土地理院コンテンツ利用規約）.txt",
+        "20261224_GeoJSON/1_データについて_geojson.txt",
+        "20261224_GeoJSON/20261224.geojson"
+      ],
+      "data_member": "20261224_GeoJSON/20261224.geojson",
+      "record_count": 2523,
+      "edition": "20261224",
+      "data_sha256": "906561fdf26b37c4c9b8ac18c08a36da40e58e8093ab6a2ccd31d316766c554e"
+    },
+    {
+      "resource_url": "https://www.gsi.go.jp/common/000250768.zip",
+      "cache_key": "csv.zip",
+      "format": "CSV_ZIP",
+      "series": "csv",
+      "bytes": 371476,
+      "sha256": "28b41f53036218695667422e752422eaf1aa011200e5bc9fd4e6b9e5924dec7f",
+      "retrieved_at": "2026-12-30T08:22:40.122144+00:00",
+      "publisher": "国土地理院",
+      "dataset_title": "自然災害伝承碑",
+      "license_id": "国土地理院コンテンツ利用規約（PDL1.0）及び自然災害伝承碑個別利用条件",
+      "license_url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+      "license_evidence_url": "https://www.gsi.go.jp/bousaichiri/denshouhi_datainfo.html",
+      "evidence": [
+        {
+          "url": "https://www.gsi.go.jp/GSI/chosaku.htm",
+          "bytes": 29900,
+          "sha256": "c6fde38898d7a662bf586f960388ee15900db10ed9c33cb6437abb616706958e",
+          "retrieved_at": "2026-12-30T08:20:00.760021+00:00",
+          "archive_member": "evidence/linked-policy.html"
+        },
+        {
+          "url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+          "bytes": 23271,
+          "sha256": "5388d2854a05f3e7b41cb980ecfb2de75b315de68e0d9c94b9334c11e580739e",
+          "retrieved_at": "2026-12-30T08:19:36.235826+00:00",
+          "archive_member": "evidence/policy.html"
+        }
+      ],
+      "attribution": "出典：国土地理院「自然災害伝承碑」（https://www.gsi.go.jp/common/000250768.zip）",
+      "original_response_unmodified": true,
+      "linked_assets_not_copied": true,
+      "original_members": [
+        "20261224CSV/0_はじめにお読みください（国土地理院コンテンツ利用規約）.txt",
+        "20261224CSV/1_データについて_csv.txt",
+        "20261224CSV/20261224.csv"
+      ],
+      "data_member": "20261224CSV/20261224.csv",
+      "record_count": 2523,
+      "edition": "20261224",
+      "data_sha256": "b8c252c0cba36b779e57f042e1fc5e57d5bd11ad6e472154be581b8e3e32c73f"
+    }
+  ],
+  "rights_review": "個別規約は写真の再利用条件を明示。市区町村一覧PDFの写真の二次利用欄で一般的な二次利用申請記載の自治体を照合。写真本体・地図タイルは取得せず、立入・見学条件は原文のまま保持。"
+}

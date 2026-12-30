@@ -1,0 +1,114 @@
+{
+  "scope": "海上保安庁 灯台公式一覧・灯台カード配布場所",
+  "index_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/index.html",
+  "index_sha256": "f26fc0e35bc958556454d453823c22abdc4ea63264799fc65317bc4d7a050e13",
+  "index_retrieved_at": "2026-12-30T08:25:59.286953+00:00",
+  "card_index_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/card/info.html",
+  "card_index_sha256": "b3011c14edb4653ecd1b1461fcc064926e25bc12164706410ad96b4cfec64438",
+  "card_index_retrieved_at": "2026-12-30T08:26:21.746711+00:00",
+  "policy": {
+    "url": "https://www.kaiho.mlit.go.jp/questions/post-1.html",
+    "retrieved_at": "2026-12-30T08:25:59.218403+00:00",
+    "sha256": "b6f2354d3158561add6bae007fb282e5189705ab17ee177c6416c96fa7bac4a7",
+    "bytes": 31669,
+    "archive_member": "evidence/policy.html"
+  },
+  "resources": [
+    {
+      "series": "index",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/index.html",
+      "cache_key": "index.html"
+    },
+    {
+      "series": "visitable",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/kengaku.html",
+      "cache_key": "visit.html"
+    },
+    {
+      "series": "meiji",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/meiji/top.html",
+      "cache_key": "meiji.html"
+    },
+    {
+      "series": "meiji_legacy",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/top.html",
+      "cache_key": "legacy.html"
+    },
+    {
+      "series": "design",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/design-top.html",
+      "cache_key": "design.html"
+    },
+    {
+      "series": "card_info",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/card/info.html",
+      "cache_key": "card-info.html"
+    },
+    {
+      "series": "panorama_index",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/onetapview.html",
+      "cache_key": "onetap.html"
+    },
+    {
+      "series": "anniversary",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/lighthouse-anniversary.html",
+      "cache_key": "anniversary.html"
+    },
+    {
+      "series": "card_location",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/card/map01.html",
+      "cache_key": "map01.html"
+    },
+    {
+      "series": "card_location",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/card/map02.html",
+      "cache_key": "map02.html"
+    },
+    {
+      "series": "card_location",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/card/map03.html",
+      "cache_key": "map03.html"
+    },
+    {
+      "series": "card_location",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/card/map04.html",
+      "cache_key": "map04.html"
+    },
+    {
+      "series": "card_location",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/card/map05.html",
+      "cache_key": "map05.html"
+    },
+    {
+      "series": "card_location",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/card/map06.html",
+      "cache_key": "map06.html"
+    },
+    {
+      "series": "meiji_detail",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/meiji/himeshima.html",
+      "cache_key": "himeshima.html"
+    },
+    {
+      "series": "meiji_detail",
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/meiji/10-yakushima.html",
+      "cache_key": "yakushima.html"
+    }
+  ],
+  "held_candidates": [
+    {
+      "resource_url": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/event/event.pdf",
+      "source_index": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/toudai/kengaku.html",
+      "index_label": "灯台記念日に際する一般公開等イベント一覧(PDF:135KB)",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review, not retrieved"
+    },
+    {
+      "resource_url": "https://www.kaiho.mlit.go.jp/doc/jpam.pdf",
+      "source_index": "https://www.kaiho.mlit.go.jp/soshiki/koutsuu/top.html",
+      "index_label": "海上保安庁パンフレット",
+      "status": "scope_deferred",
+      "reason": "image/individual rights review, not retrieved"
+    }
+  ]
+}

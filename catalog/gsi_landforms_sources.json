@@ -1,0 +1,170 @@
+{
+  "scope": "国土地理院 日本の典型地形、都道府県別一覧",
+  "index_url": "https://www.gsi.go.jp/kikaku/tenkei_top.html",
+  "index_sha256": "e92d287f5f0a27913b159540a9c5efa6512facd7cd4b7e66f753ba58431c6e33",
+  "index_retrieved_at": "2026-12-30T08:19:29.345263+00:00",
+  "policy": [
+    {
+      "url": "https://www.gsi.go.jp/GSI/chosaku.htm",
+      "retrieved_at": "2026-12-30T08:20:00.760021+00:00",
+      "sha256": "c6fde38898d7a662bf586f960388ee15900db10ed9c33cb6437abb616706958e",
+      "bytes": 29900,
+      "archive_member": "evidence/linked-policy.html"
+    },
+    {
+      "url": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+      "retrieved_at": "2026-12-30T08:19:36.235826+00:00",
+      "sha256": "5388d2854a05f3e7b41cb980ecfb2de75b315de68e0d9c94b9334c11e580739e",
+      "bytes": 23271,
+      "archive_member": "evidence/policy.html"
+    }
+  ],
+  "resources": [
+    {
+      "series": "index",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_top.html",
+      "cache_key": "index.html"
+    },
+    {
+      "series": "survey",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_chosa.html",
+      "cache_key": "survey.html",
+      "index_label": "日本の典型的地形に関する調査",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "wide_landform",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_daichikei.html",
+      "cache_key": "daichikei.html",
+      "index_label": "大地形（広域の地形）",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "classification_index",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_kasho.html",
+      "cache_key": "kasho.html",
+      "index_label": "索引",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "category",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_chikaku.html",
+      "cache_key": "chikaku.html",
+      "index_label": "１．地殻の変動による地形",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "category",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_kazan.html",
+      "cache_key": "kazan.html",
+      "index_label": "２．火山の活動による地形",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "category",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_chishitsu.html",
+      "cache_key": "chishitsu.html",
+      "index_label": "３．地質を反映した地形",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "category",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_kasen.html",
+      "cache_key": "kasen.html",
+      "index_label": "４．河川の作用による地形",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "category",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_umi.html",
+      "cache_key": "umi.html",
+      "index_label": "５．海の作用による地形",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "category",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_hyoga.html",
+      "cache_key": "hyoga.html",
+      "index_label": "６．氷河・周氷河作用による地形",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "category",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_sonota.html",
+      "cache_key": "sonota.html",
+      "index_label": "７．その他の地形",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_hokkai.html",
+      "cache_key": "hokkai.html",
+      "index_label": "北海道",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_tohoku.html",
+      "cache_key": "tohoku.html",
+      "index_label": "東北地方",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_kanto.html",
+      "cache_key": "kanto.html",
+      "index_label": "関東地方",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_hokuriku.html",
+      "cache_key": "hokuriku.html",
+      "index_label": "北陸地方",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_chubu.html",
+      "cache_key": "chubu.html",
+      "index_label": "中部地方",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_kinki.html",
+      "cache_key": "kinki.html",
+      "index_label": "近畿地方",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_chugoku.html",
+      "cache_key": "chugoku.html",
+      "index_label": "中国地方",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_shikoku.html",
+      "cache_key": "shikoku.html",
+      "index_label": "四国地方",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_kyushu.html",
+      "cache_key": "kyushu.html",
+      "index_label": "九州地方",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    },
+    {
+      "series": "region",
+      "resource_url": "https://www.gsi.go.jp/kikaku/tenkei_okinawa.html",
+      "cache_key": "okinawa.html",
+      "index_label": "沖縄県",
+      "source_index": "https://www.gsi.go.jp/kikaku/tenkei_top.html"
+    }
+  ],
+  "held_candidates": []
+}

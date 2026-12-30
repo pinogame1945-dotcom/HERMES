@@ -4,7 +4,7 @@
 
 ## 現在の段階: 原本収集
 
-累計（2026-12-30、`data/manifests/coverage.json`）：原本 13,579 ファイル、641,025,034 バイト、CSVデータ行 189,521 行。
+累計（2026-12-30、`data/manifests/coverage.json`）：原本 14,618 ファイル、669,850,463 バイト、CSVデータ行 192,044 行。
 
 - `catalog/prefectures.json` — 47都道府県の一次調査台帳（全自治体を網羅したものではない）
 - `catalog/*_discovery.json` — 各公式カタログのデータセット・リソース・利用条件
@@ -16,7 +16,7 @@
 - `catalog/candidate_round_audit.json` — DATA-Nの発見台帳、候補の形式・タイトルによる絞り込み、および到達できなかったカタログの試行記録。
 - `data/archives/municipal_batch/` — 現行自治体カタログの観光施設・文化財等の原本。全リソース単位の取得結果と出典は `data/manifests/municipal_batch_records.zip` を参照。
 - `data/archives/candidate_round/` — DATA-N等で発見した公式データカタログの文化財・観光施設等の原本、国際観光ホテル整備法の登録施設（2018年版日英CSV、現行の公式PDF）。取得結果・出典・利用条件は `data/manifests/candidate_round_records.zip` を参照。
-- `data/archives/nature_round/` — 環境省の第6回巨樹・巨木林調査の都道府県別GIS原本、林野庁の森林一覧と環境省の名水一覧（HTML原本・画像ファイルなし）、国土地理院の山岳標高CSV。調査年代・出典・地物数・取得結果は `data/manifests/nature_round_records.zip` を参照。古い自然資源調査の位置は現状・立入可否を保証しない。
+- `data/archives/nature_round/` — 環境省の第6回巨樹・巨木林調査の都道府県別GIS原本、林野庁の森林一覧、国土地理院の山岳標高CSV。名水百選・平成の名水百選の索引2原本は個別サイトの利用条件確認により現行公開対象から除外し、200詳細URLを確認待ち台帳（`catalog/meisui_license_review.json`）に記録。過去のコミット履歴は改変していない。調査年代・出典・地物数・取得結果は `data/manifests/nature_round_records.zip` を参照。古い自然資源調査の位置は現状・立入可否を保証しない。
 - `data/archives/water_heritage/` — 国土数値情報の全国湖沼GIS（2005年版、原本は `data/raw/national/mlit/W09-05_GML.zip`）、重要湿地の都道府県別一覧・景観選定一覧、棚田・ため池・ダムカード一覧、日本遺産のストーリーおよび構成文化財の公式検索結果（段階取得）、文化庁の認定変更一覧。出典・利用条件・取得結果は `data/manifests/water_heritage_records.zip`。GIS地物や文化財レコードは一意な観光地数ではない。
 - `data/archives/heritage_catalog/` — 日本遺産の構成文化財検索結果の続き。全ページの到達・ID重複・件数を検証した結果は `data/manifests/heritage_catalog.json`、原本別証跡は `data/manifests/heritage_catalog_records.zip`。写真と詳細ページは対象外。
 - `data/archives/heritage_stories/` — 文化庁日本遺産の公式索引104ストーリーと実リンクを照合し、ストーリー詳細102件、基本情報103件、構成文化財一覧ページ103件（構成文化財ID延べ4,651、ユニーク4,651）。3種揃ったストーリー102件。個別権利等の確認待ち4件、検証・取得失敗0件。個別文化財詳細・民間施設などは未保存。画像・動画本体・添付資料なし。今回の構成文化財IDは全4,651件が既存の全国索引4,687件に一致しており、新規の一意ID数ではない。構成文化財ID数は全国の一意観光地数ではない。原本別証跡：`data/manifests/heritage_stories_records.zip`、出典台帳：`catalog/heritage_stories_sources.json`。
@@ -35,10 +35,14 @@
 - `data/archives/tagengo_details/batch-06/` — 観光庁の多言語解説文詳細HTML追加1,000原本（権利確認待ち0件は未保存、取得失敗0件）。全収集済み詳細URL5,891/9,314、未取得3,423件。全URL取得済みの非空都道府県：36。全件XLSM・参照画像・添付資料は未保存。原本別証跡：`data/manifests/tagengo_detail_06_records.zip`、県別進捗：`data/manifests/tagengo_detail_06.json`。
 - `data/archives/tagengo_details/batch-07/` — 観光庁の多言語解説文詳細HTML追加1,000原本（権利確認待ち0件、取得失敗0件）。全収集済み詳細URL6,891/9,314、未取得2,423件。全URL取得済みの非空都道府県：40。全件XLSM・参照画像・添付資料は未保存。原本別証跡：`data/manifests/tagengo_detail_07_records.zip`、県別進捗：`data/manifests/tagengo_detail_07.json`。
 - `data/archives/tagengo_details/batch-08/` — 観光庁の多言語解説文詳細HTML追加997原本（権利確認待ち3件、取得失敗0件）。全収集済み詳細URL7,888/9,314、未取得1,426件。全URL取得済みの非空都道府県：41。全件XLSM・参照画像・添付資料は未保存。原本別証跡：`data/manifests/tagengo_detail_08_records.zip`、県別進捗：`data/manifests/tagengo_detail_08.json`。
+- `data/archives/tagengo_details/batch-09/` — 観光庁の多言語解説文詳細HTML追加1,000原本（権利確認待ち0件、取得失敗0件）。全収集済み詳細URL8,888/9,314、未取得426件。全URL取得済みの非空都道府県：42。全件XLSM・参照画像・添付資料は未保存。原本別証跡：`data/manifests/tagengo_detail_09_records.zip`、県別進捗：`data/manifests/tagengo_detail_09.json`。
 - `data/archives/forest_tourism/` — 林野庁「日本美しの森 お薦め国有林」日英公式索引各94掲載、日英詳細各94ページ、ID対応94組、所在地欄あり188詳細、相互言語リンク188詳細、外部地図iframe参照187詳細。所在地・活動・施設・アクセス本文を含む公式HTMLを原本のまま保存。写真・PDF・外部地図・動画本体は未取得。索引の94掲載は当初の93選定箇所と別集計（屋久島の地区別掲載を含む）。原本別証跡：`data/manifests/forest_tourism_records.zip`、出典台帳：`catalog/forest_tourism_sources.json`。
 - `data/archives/tourism_organizations/` — 観光庁の2026年12月15日現在の登録DMO一覧PDF（331掲載行、再掲16行、固有315法人）・候補DMO一覧PDF（18法人）。両PDFとも画像・添付ファイルなし。DMO形成・確立計画HTML索引には319PDFリンク（登録法人総数とは別集計）、認定観光圏11地域・公式サイト11リンク・整備計画PDF11リンク。個別PDF・外部サイトは権利等の確認待ち候補、原本未保存。原本別証跡：`data/manifests/tourism_organizations_records.zip`、出典台帳：`catalog/tourism_organizations_sources.json`。
 - `data/archives/satoyama/` — 環境省の2015年選定「重要里地里山500」。47都道府県索引と地域索引、選定地詳細URL507件（索引名称500件、複数県掲載6名称、超過掲載7URL）を照合。詳細原典507URL、所在地欄507件、選定理由欄507件、保全活用状況欄507件。権利確認待ち0件、取得・検証失敗0件。画像・位置図・PDF・動画本体を未取得。選定地は生物多様性保全上の区域であり、一般公開や観光利用・立入の可否を保証しない。原本別証跡：`data/manifests/satoyama_records.zip`、候補台帳：`catalog/satoyama_sources.json`。
 - `data/archives/agri_heritage/` — 農林水産省の世界農業遺産・日本農業遺産の概要ページ4件（新規原本3件、既存SHA一致1件）。地域詳細URL31件のうち0件保存。写真等の個別記載がある31件は確認待ち（第三者権利があるとの確定判断ではない）、PDF192候補は未取得。原本別証跡：`data/manifests/agri_heritage_records.zip`、候補台帳：`catalog/agri_heritage_sources.json`。
+- `data/archives/gsi_landforms/` — 国土地理院「日本の典型地形」。47都道府県、地域別索引10ページの地形3,923固有ID、所在地・座標リンク各3,922件。分類別6ページも保存、第三者資料の出典記載がある分類1ページは確認待ち。地形IDはユニークな観光施設数ではない。原本別証跡：`data/manifests/gsi_landforms_records.zip`。
+- `data/archives/disaster_lore/` — 国土地理院 全国自然災害伝承碑（2026-12-24版）。原本CSV・GeoJSONの2,523固有ID・座標の一致を検証。利用条件・立入制限欄も保存（写真再利用制限199件、立入制限6件）。写真本体未取得、一般公開を保証しない。原本別証跡：`data/manifests/disaster_lore_records.zip`。
+- `data/archives/lighthouses/` — 海上保安庁の明治期灯台一覧64掲載、旧一覧64掲載、デザイン灯台一覧41掲載、灯台カード配布場所6地域161掲載（住所欄・QR設置場所欄あり）、明治期詳細2ページ。重複を含む掲載数であり、灯台カード画像やパノラマ本体は未取得。参観灯台一覧1ページは連絡先表記確認待ち。原本別証跡：`data/manifests/lighthouses_records.zip`。
 - `data/archives/designated_nature/` — 環境省の世界自然遺産の日英索引（各5件）、ジオパーク48地域（ユネスコ世界ジオパーク11、国立公園重複29）、環境白書によるユネスコエコパーク10地域、エコツーリズム全体構想認定協議会31件・詳細31件、水鳥・湿地センター12件・詳細12件。文化庁の世界遺産一覧27件（文化22・自然5）、ラムサール条約湿地一覧54件は既取得原本とSHA一致のため再保存なし。写真の権利表記があるHTML3件、画像混在確認待ちPDF等114候補は未保存。原本別証跡：`data/manifests/designated_nature_records.zip`、候補台帳：`catalog/designated_nature_sources.json`。掲載・認定数は一意の観光地数ではない。
 - `data/archives/national_park_tourism/` — 環境省の国立公園観光案内（日本語35・英語35公園概要、見どころ35公園の詳細項目1,164件、スライダーから直接参照される項目1,162件、参照のない項目2件。アクセス34公園、体験紹介34公園、モデルコース詳細URL48件）、かおり風景100選100件。掲載情報は固有観光施設数や最新の通行・営業可否を保証しない。瀬戸内海国立公園のアクセス案内は公式リンク404、日高山脈襟裳十勝の体験紹介は公式索引にリンクなし。フォトスポットは写真収集工程へ保留、音風景の画像混在PDFは未保存。モデルコースHTMLの単純な三角形ナビゲーションSVGのみ残置し、写真・地図・動画は取得対象外。原本別証跡は `data/manifests/national_park_tourism_records.zip`。
 - `data/archives/tourism_routes/` — 国交省日本風景街道の日英ルートマスタ（149ルート、座標項目あり149、日英ID一致：True）、詳細JSON149件。ナショナルサイクルルート既存6ルートと2026年第3次指定6ルートの告知。環境省長距離自然歩道の全10路線索引、8地域HTMLで1,275コース掲載、北海道の23路線詳細で289計画・整備区間等の掲載。いずれも掲載件数であり現在の通行可能性・固有観光地数を保証しない。原本別証跡：`data/manifests/tourism_routes_records.zip`。写真用JSON、リンク画像・地図・動画は取得対象外。画像を内包する風景街道PDFは未保存。
@@ -79,12 +83,15 @@ python3 scripts/collect_industry_supplement.py
 python3 scripts/collect_local_experience.py
 python3 scripts/collect_historic_places.py
 # 多言語解説文の新バッチは未使用の番号を指定（取得済み原本の重複保存なし）
-python3 scripts/collect_tagengo_details.py --batch 09 --limit 1000
+python3 scripts/collect_tagengo_details.py --batch 10 --limit 1000
 python3 scripts/collect_forest_tourism.py
 python3 scripts/collect_tourism_organizations.py
 python3 scripts/collect_designated_nature.py
 python3 scripts/collect_satoyama.py
 python3 scripts/collect_agri_heritage.py
+python3 scripts/collect_gsi_landforms.py
+python3 scripts/collect_disaster_lore.py
+python3 scripts/collect_lighthouses.py
 python3 scripts/collect_national_park_tourism.py
 python3 scripts/collect_tourism_routes.py
 python3 scripts/collect_ibaraki_supplement.py

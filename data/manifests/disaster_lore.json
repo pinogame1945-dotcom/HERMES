@@ -1,0 +1,20 @@
+{
+  "scope": "国土地理院 全国自然災害伝承碑 2026-12-24版",
+  "original_files": 6,
+  "original_bytes": 1394448,
+  "csv_rows": 2523,
+  "archive_parts": 1,
+  "status_counts": {
+    "downloaded": 6
+  },
+  "edition": "2026-12-24",
+  "csv_record_count": 2523,
+  "geojson_point_features": 2523,
+  "unique_ids": 2523,
+  "id_coordinate_sets_match": true,
+  "restriction_fields": 205,
+  "photo_reuse_restriction_fields": 199,
+  "generic_photo_reuse_fields_checked": 17,
+  "access_restriction_fields": 6,
+  "city_pdf_image_objects": 0
+}

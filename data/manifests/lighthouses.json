@@ -1,0 +1,23 @@
+{
+  "scope": "海上保安庁 灯台公式一覧・灯台カード配布場所",
+  "original_files": 15,
+  "original_bytes": 257340,
+  "csv_rows": 0,
+  "archive_parts": 1,
+  "status_counts": {
+    "downloaded": 15,
+    "license_review": 1
+  },
+  "meiji_listings": 64,
+  "legacy_meiji_listings": 64,
+  "design_listings": 41,
+  "visitable_listings_saved": 0,
+  "card_location_pages": 6,
+  "card_location_rows": 161,
+  "card_table_data_rows": 161,
+  "card_unique_names": 161,
+  "card_address_fields": 161,
+  "card_qr_location_fields": 161,
+  "meiji_detail_pages": 2,
+  "deferred_pdf_urls": 2
+}

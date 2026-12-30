@@ -102,9 +102,8 @@ def main():
         for n,u in links(pages['mountain'],MOUNTAIN):
             if u.endswith('.csv') and '１００３山' in n:
                 records.append(record('gsi','日本の主な山岳標高一覧（1003山）',u,'CSV',MOUNTAIN,edition='2026-03-31',note='GSI technical publication listing facts, source explicitly refers to GSI content policy; original survey map/grid and GeoJSON excluded pending review.'))
-        for n,slug in [('名水百選（昭和60年）','meisui'),('平成の名水百選','newmeisui')]:
-            u='https://water-pub.env.go.jp/water-pub/mizu-site/'+slug+'/list/index.html'
-            records.append(record('env',n,u,'HTML',E+'/water/meisui/index.html',source_reported_count=100,caution='Selection does not establish potability.'))
+        # The dedicated site's terms prohibit unauthorized republication. Keep as candidates.
+        spring_hold=[dict(record('env',n,'https://water-pub.env.go.jp/water-pub/mizu-site/'+slug+'/list/index.html','HTML',E+'/water/meisui/index.html',source_reported_count=100,caution='Selection does not establish potability.'), status='license_review',license_id='専用サイトの利用条件確認待ち',license_url='https://water-pub.env.go.jp/water-pub/mizu-site/'+slug+'/',license_evidence_url='https://water-pub.env.go.jp/water-pub/mizu-site/'+slug+'/',reason='Dedicated site prohibits unauthorized republication; do not mirror.') for n,slug in [('名水百選（昭和60年）','meisui'),('平成の名水百選','newmeisui')]]
         out=list(ex.map(collect,records))
     # Cross-stage exact original identity.
     prior=set()
@@ -142,8 +141,8 @@ def main():
         {'source':'gsi','dataset_title':'日本の主な山岳標高 GeoJSON・地名集日本','dataset_url':MOUNTAIN,'status':'license_review','reason':'Separate survey-product and third-party rights review before public mirror','locator':'https://www.gsi.go.jp/kihonjohochousa/gazetteer.html'},
         {'source':'bunka','dataset_title':'全国の登録博物館等リスト','dataset_url':'https://museum.bunka.go.jp/guide/','status':'license_review','reason':'Portal-specific terms require clarification for full republication.'},
         {'source':'biodic','dataset_title':'第4回巨樹・巨木林調査','dataset_url':B+'/shapedata/big.html','status':'scope_deferred','reason':'Older 1988 survey; prioritize 1999–2000 edition.'}]
-    allr+=hold
-    info=dict(retrieved_at=now(),scope='Official historical natural-resource GIS, forest and spring list HTML, mountain CSV. No images or site normalization. GIS features and HTML table rows are not counts of unique tourist destinations.',original_files=len(ok),original_bytes=sum(r['bytes'] for r in ok),csv_rows=sum(r.get('rows',0) for r in ok),gis_features=sum(r.get('features',0) for r in ok),giant_tree_point_features=sum(r.get('point_features',0) for r in ok),giant_tree_area_features=sum(r.get('area_features',0) for r in ok),source_counts=dict(collections.Counter(r['source'] for r in ok)),status_counts=dict(collections.Counter(r['status'] for r in allr)),formats=dict(collections.Counter(r['format'] for r in ok)),resources=allr)
+    allr+=hold+spring_hold
+    info=dict(retrieved_at=now(),scope='Official historical natural-resource GIS, forest list HTML, mountain CSV. Spring lists held for specific license review. No images or site normalization. GIS features and HTML table rows are not counts of unique tourist destinations.',original_files=len(ok),original_bytes=sum(r['bytes'] for r in ok),csv_rows=sum(r.get('rows',0) for r in ok),gis_features=sum(r.get('features',0) for r in ok),giant_tree_point_features=sum(r.get('point_features',0) for r in ok),giant_tree_area_features=sum(r.get('area_features',0) for r in ok),source_counts=dict(collections.Counter(r['source'] for r in ok)),status_counts=dict(collections.Counter(r['status'] for r in allr)),formats=dict(collections.Counter(r['format'] for r in ok)),resources=allr)
     raw=json.dumps(info,ensure_ascii=False,indent=2).encode()
     path=MD/'nature_round_records.zip'
     with zipfile.ZipFile(path,'w') as z:stable_write(z,'nature_round_records.json',raw)
