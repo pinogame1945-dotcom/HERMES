@@ -1,8 +1,8 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 3227,
-  "original_bytes": 349596831,
-  "csv_rows": 182712,
+  "original_files": 3527,
+  "original_bytes": 359159019,
+  "csv_rows": 182820,
   "regional_originals": 662,
   "regional_counts": {
     "01": 1,
@@ -361,5 +361,25 @@
   "marine_tourism_gis_features": 71578,
   "marine_tourism_oasis_catalog_items": 160,
   "marine_tourism_ferry_operator_external_links": 196,
-  "marine_round_fishing_port_complete": true
+  "marine_round_fishing_port_complete": true,
+  "industry_round_original_files": 300,
+  "industry_round_original_bytes": 9562188,
+  "industry_round_csv_rows": 108,
+  "industry_round_gi_index_registration_ids": 183,
+  "industry_round_gi_detail_ids": 183,
+  "industry_round_gi_missing_ids": [],
+  "industry_round_gi_eliminated_detail_ids": 3,
+  "industry_round_farmstay_list_rows": 666,
+  "industry_round_farmstay_rows_by_region": {
+    "中国四国": 101,
+    "九州": 102,
+    "北海道": 55,
+    "北陸": 66,
+    "東北": 92,
+    "東海": 52,
+    "近畿": 64,
+    "関東": 134
+  },
+  "industry_round_liquor_gi_designations": 36,
+  "industry_round_brewery_company_table_rows": 351
 }

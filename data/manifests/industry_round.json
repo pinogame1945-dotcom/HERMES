@@ -1,0 +1,51 @@
+{
+  "retrieved_at": "2026-12-30T03:12:17.661721+00:00",
+  "scope": "Industrial tourism; official GI, farmstay, brewery indexes and craft/experience open data. No downloaded photos, logos, or normalization.",
+  "original_files": 300,
+  "original_bytes": 9562188,
+  "csv_rows": 108,
+  "formats": {
+    "HTML": 293,
+    "CSV": 7
+  },
+  "series_counts": {
+    "agriculture_gi_index": 1,
+    "agriculture_gi_detail": 183,
+    "farmstay_index": 4,
+    "farmstay_region_list": 17,
+    "allotment_index": 1,
+    "liquor_gi_index": 3,
+    "liquor_gi_standard": 58,
+    "brewery_map_index": 22,
+    "brewery_company_list": 4,
+    "craft_list": 5,
+    "farm_experience_list": 2
+  },
+  "status_counts": {
+    "downloaded": 300,
+    "prior_exact_bytes": 1,
+    "failed": 4,
+    "license_review": 11
+  },
+  "gi_index_registration_ids": 183,
+  "gi_detail_ids": 183,
+  "gi_missing_ids": [],
+  "gi_eliminated_detail_ids": 3,
+  "farmstay_list_rows": 666,
+  "farmstay_rows_by_region": {
+    "中国四国": 101,
+    "九州": 102,
+    "北海道": 55,
+    "北陸": 66,
+    "東北": 92,
+    "東海": 52,
+    "近畿": 64,
+    "関東": 134
+  },
+  "liquor_gi_designations": 36,
+  "brewery_company_table_rows": 351,
+  "records_archive": "data/manifests/industry_round_records.zip",
+  "records_member": "industry_round_records.json",
+  "records_sha256": "6caaa3ea18156de74cb6a366ebb3505bb11e4e3de5aa17bc8b4b461ee670c911",
+  "record_count": 316
+}
