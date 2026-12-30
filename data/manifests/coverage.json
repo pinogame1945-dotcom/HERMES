@@ -1,7 +1,7 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 2641,
-  "original_bytes": 227185069,
+  "original_files": 3144,
+  "original_bytes": 300889072,
   "csv_rows": 182712,
   "regional_originals": 662,
   "regional_counts": {
@@ -330,5 +330,16 @@
   },
   "water_heritage_story_catalog_items": 104,
   "water_heritage_culture_catalog_items": 200,
-  "water_heritage_important_wetland_catalog_items": 633
+  "water_heritage_important_wetland_catalog_items": 633,
+  "heritage_catalog_original_files": 449,
+  "heritage_catalog_original_bytes": 69301759,
+  "heritage_catalog_csv_rows": 0,
+  "heritage_catalog_unique_items": 4687,
+  "heritage_catalog_verified_pages": 469,
+  "heritage_catalog_complete": true,
+  "culture_supplement_original_files": 54,
+  "culture_supplement_original_bytes": 4402244,
+  "culture_supplement_csv_rows": 0,
+  "culture_supplement_cuisine_catalog_items": 1365,
+  "culture_supplement_cuisine_prefectures": 47
 }

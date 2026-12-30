@@ -1,0 +1,25 @@
+{
+  "retrieved_at": "2026-12-30T01:03:59.895666+00:00",
+  "scope": "Public official Japan Heritage cultural-property catalog result pages. No detail pages, photos, or normalization; many entries are intangible objects and not visitable sites.",
+  "original_files": 449,
+  "original_bytes": 69301759,
+  "csv_rows": 0,
+  "new_catalog_items": 4487,
+  "prior_catalog_items": 200,
+  "unique_catalog_items": 4687,
+  "source_reported_total": 4687,
+  "expected_pages": 469,
+  "new_pages": 449,
+  "total_verified_pages": 469,
+  "missing_pages": [],
+  "duplicate_ids": [],
+  "complete": true,
+  "robots_status": "HTTP 403; no robots instructions retrieved; do not circumvent content-level denial",
+  "status_counts": {
+    "downloaded": 449
+  },
+  "records_archive": "data/manifests/heritage_catalog_records.zip",
+  "records_member": "heritage_catalog_records.json",
+  "records_sha256": "1b2940e86e1375baa7ac131f7c778764a45002a4c6049ba938b2bf9a540643bb",
+  "record_count": 449
+}
