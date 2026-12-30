@@ -1,0 +1,518 @@
+{
+  "artifacts": [
+    {
+      "bytes": 17070,
+      "member": "records.jsonl",
+      "path": "agri_food_experience_listings-records-001.zip",
+      "records": 181,
+      "sha256": "215f82fe904ed0c4b8841eb285d09cf1877d616a194d4ba3553bb3607874e465"
+    },
+    {
+      "bytes": 18592,
+      "member": "records.jsonl",
+      "path": "brewery_listings-records-001.zip",
+      "records": 344,
+      "sha256": "fc7ce257bb2c138508ba76d1aa71f41f42f832ac32c8df82a2797d8df9c7da57"
+    },
+    {
+      "bytes": 5143,
+      "member": "records.jsonl",
+      "path": "cultural_landscapes-records-001.zip",
+      "records": 73,
+      "sha256": "614c5f5c2ff97190c11b92b2457ac8403a649bbab2cb595cb09d5ab8674a0e5d"
+    },
+    {
+      "bytes": 42683,
+      "member": "records.jsonl",
+      "path": "farmstay_regions-records-001.zip",
+      "records": 666,
+      "sha256": "dad95ad8bd611efb6c2ee5341f1b7c208f714ca682746c384fb81f3457b6393e"
+    },
+    {
+      "bytes": 12112,
+      "member": "records.jsonl",
+      "path": "ferry_operator_links-records-001.zip",
+      "records": 204,
+      "sha256": "9f8369b4fc302b3facbdef1d574ccc3e14e3f772c7b6a8ac6fb2bd6fcf955d4c"
+    },
+    {
+      "bytes": 108487,
+      "member": "records.jsonl",
+      "path": "fishing_ports-records-001.zip",
+      "records": 2768,
+      "sha256": "e1a56f4a8b92335367dcf18d6175606249dd777144a194bd0151f9d01f7a4947"
+    },
+    {
+      "bytes": 9360,
+      "member": "records.jsonl",
+      "path": "food_culture_museums-records-001.zip",
+      "records": 149,
+      "sha256": "2b49452ae6195302b5ddb3704996501a2ae26038f0aea1dddd488d0317a64fac"
+    },
+    {
+      "bytes": 8515,
+      "member": "records.jsonl",
+      "path": "forest_service_regions-records-001.zip",
+      "records": 60,
+      "sha256": "36246428720a757941d0aee55b7c74d0aef59cdeff27b7649390138fd3bac468"
+    },
+    {
+      "bytes": 56736,
+      "member": "records.jsonl",
+      "path": "heritage_story_access-records-001.zip",
+      "records": 103,
+      "sha256": "3932fd69c8ff44c5d1cad652bdf361d8a8a44abc3c96f352c94f64b669460cb1"
+    },
+    {
+      "bytes": 109602,
+      "member": "records.jsonl",
+      "path": "historic_buildings-records-001.zip",
+      "records": 2038,
+      "sha256": "3250fc39ae4a0e358b3f98ca14ac03db1a39d8e442d140c8a145cf5ac268caa4"
+    },
+    {
+      "bytes": 56085,
+      "member": "records.jsonl",
+      "path": "historic_landscape_items-records-001.zip",
+      "records": 913,
+      "sha256": "c826e8156e48b77682ac03d66673b2bd937d1c29e30f9686a98f34f648ccdbed"
+    },
+    {
+      "bytes": 11679,
+      "member": "records.jsonl",
+      "path": "historic_priority_areas-records-001.zip",
+      "records": 164,
+      "sha256": "5b08483b548813fdd10ba2819b392d73e04c0f4334bbd05706298f862ba93f55"
+    },
+    {
+      "bytes": 17329,
+      "member": "records.jsonl",
+      "path": "hundred_year_food-records-001.zip",
+      "records": 329,
+      "sha256": "bf6f8ba4a6b891f6982cb5b9ab7c7090ab1b56939d992a27529451d2295392df"
+    },
+    {
+      "bytes": 34325,
+      "member": "records.jsonl",
+      "path": "infrastructure_tours-records-001.zip",
+      "records": 491,
+      "sha256": "d564cb0bf9d009844f4aef6fcfb455e4fbef5e6377459fbed6cdf2f188b91455"
+    },
+    {
+      "bytes": 4085,
+      "member": "records.jsonl",
+      "path": "irrigation_heritage-records-001.zip",
+      "records": 60,
+      "sha256": "f227436fc4c7279eaa191dbb0128f451e1952cb49d2e9d2ffbf31ab18ea4d32f"
+    },
+    {
+      "bytes": 20578,
+      "member": "records.jsonl",
+      "path": "kanto_agri_experience-records-001.zip",
+      "records": 228,
+      "sha256": "e393031fc8f27494a7bd01e197a5a9d908beb6076b2e76e1b8130c2106ce0e64"
+    },
+    {
+      "bytes": 2497,
+      "member": "records.jsonl",
+      "path": "liquor_gi_documents-records-001.zip",
+      "records": 33,
+      "sha256": "86b17ced0809140efcd7111bdc035db89ff4b0d0f436d0500f4780072a2a83d8"
+    },
+    {
+      "bytes": 15169,
+      "member": "records.jsonl",
+      "path": "meiji_civil_works-records-001.zip",
+      "records": 292,
+      "sha256": "7c07dbe1199ec3f0dcff7cca6af429d800e4be275bef43d81ca454e9b4c645a7"
+    },
+    {
+      "bytes": 2407,
+      "member": "records.jsonl",
+      "path": "national_park_english_names-records-001.zip",
+      "records": 35,
+      "sha256": "d836fa7745fbf27c06a3c17bbcc0b79085c328a4e6494d4971c76d651adb7d40"
+    },
+    {
+      "bytes": 10185,
+      "member": "records.jsonl",
+      "path": "port_oases-records-001.zip",
+      "records": 172,
+      "sha256": "19030a5c1043859e79286e91f38ea090466916aaf0ac70e3fe0323e6eb476a96"
+    },
+    {
+      "bytes": 78678,
+      "member": "records.jsonl",
+      "path": "roadside_stations-records-001.zip",
+      "records": 1234,
+      "sha256": "4fd0b9833ea555d1a9a1efc26c7b1374fabd98f0b3ba2710453e958258145a2a"
+    },
+    {
+      "bytes": 24590,
+      "member": "records.jsonl",
+      "path": "scent_landscapes-records-001.zip",
+      "records": 100,
+      "sha256": "fba4da9862d57abd30dbc51a04bd83e91dbcef6f8e5e4152371e9504441ba787"
+    },
+    {
+      "bytes": 8562,
+      "member": "records.jsonl",
+      "path": "sea_industry_regions-records-001.zip",
+      "records": 105,
+      "sha256": "6d22d1c65c5dfc12232264a3e8463c300ff0e299dbc524e3a4da48c5b59f1c15"
+    },
+    {
+      "bytes": 232759,
+      "member": "records.jsonl",
+      "path": "sixth_industry_plans-records-001.zip",
+      "records": 2653,
+      "sha256": "010dfef8b63cadb4bb2593ba42051440e4935a8d354be113a9c612e245c920a5"
+    },
+    {
+      "bytes": 21967,
+      "member": "records.jsonl",
+      "path": "tourism_dmo-records-001.zip",
+      "records": 331,
+      "sha256": "7be49eefdfb3ae117f5ef4377fd7e64fa6e3c6f4c50cb46182bbb6ed3e5d94f4"
+    },
+    {
+      "bytes": 1799,
+      "member": "records.jsonl",
+      "path": "tourism_dmo_candidates-records-001.zip",
+      "records": 18,
+      "sha256": "583ac381af2c862dfdbdc492b00a594a67751b4394645392f07e1427692c76f8"
+    },
+    {
+      "bytes": 8915,
+      "member": "records.jsonl",
+      "path": "traditional_districts-records-001.zip",
+      "records": 131,
+      "sha256": "e2f9c063d64d35ead7eaf59e2269b0c68c164427267ab01e1e3b49e206a97beb"
+    },
+    {
+      "bytes": 50423,
+      "member": "records.jsonl",
+      "path": "wholesale_markets-records-001.zip",
+      "records": 819,
+      "sha256": "a7f6b39fa8fcffa4478b7391ff7f80189a66aa94bd125f3109c6a787180a550d"
+    },
+    {
+      "bytes": 30784,
+      "member": "relationships.jsonl",
+      "path": "heritage-relationships.zip",
+      "records": 4651,
+      "sha256": "71ef5bab962677d7924533e94ca017540f830b43636af5d5de4f10005918ef09"
+    },
+    {
+      "bytes": 114426,
+      "member": "audit.jsonl",
+      "path": "residual-audit.zip",
+      "records": 1192,
+      "sha256": "4f0df0d6c7f0e302bf83b3dcf40b8de111b71fc6085fb479340b27af8544e218"
+    },
+    {
+      "bytes": 164055,
+      "member": "sources.jsonl",
+      "path": "source-register.zip",
+      "records": 1192,
+      "sha256": "b83a16556da6a543a6560d6a407022061204fffee7c1545c10293d560f026b25"
+    }
+  ],
+  "automatic_cross_source_merges": 0,
+  "base_layers": [
+    "v1",
+    "v2",
+    "v3"
+  ],
+  "base_records": 713310,
+  "combined_records": 728004,
+  "datasets": {
+    "agri_food_experience_listings": {
+      "named_records": 181,
+      "records": 181,
+      "with_address": 147,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 79
+    },
+    "brewery_listings": {
+      "named_records": 344,
+      "records": 344,
+      "with_address": 190,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 344
+    },
+    "cultural_landscapes": {
+      "named_records": 73,
+      "records": 73,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "farmstay_regions": {
+      "named_records": 666,
+      "records": 666,
+      "with_address": 666,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 666
+    },
+    "ferry_operator_links": {
+      "named_records": 204,
+      "records": 204,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "fishing_ports": {
+      "named_records": 2768,
+      "records": 2768,
+      "with_address": 2765,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 2768
+    },
+    "food_culture_museums": {
+      "named_records": 149,
+      "records": 149,
+      "with_address": 149,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 149
+    },
+    "forest_service_regions": {
+      "named_records": 60,
+      "records": 60,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 60
+    },
+    "heritage_story_access": {
+      "named_records": 103,
+      "records": 103,
+      "with_address": 103,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 102
+    },
+    "historic_buildings": {
+      "named_records": 2038,
+      "records": 2038,
+      "with_address": 2038,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 2038
+    },
+    "historic_landscape_items": {
+      "named_records": 913,
+      "records": 913,
+      "with_address": 913,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 913
+    },
+    "historic_priority_areas": {
+      "named_records": 164,
+      "records": 164,
+      "with_address": 164,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 164
+    },
+    "hundred_year_food": {
+      "named_records": 329,
+      "records": 329,
+      "with_address": 329,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 329
+    },
+    "infrastructure_tours": {
+      "named_records": 491,
+      "records": 491,
+      "with_address": 491,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 491
+    },
+    "irrigation_heritage": {
+      "named_records": 60,
+      "records": 60,
+      "with_address": 60,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 60
+    },
+    "kanto_agri_experience": {
+      "named_records": 228,
+      "records": 228,
+      "with_address": 226,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 228
+    },
+    "liquor_gi_documents": {
+      "named_records": 33,
+      "records": 33,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "meiji_civil_works": {
+      "named_records": 292,
+      "records": 292,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "national_park_english_names": {
+      "named_records": 35,
+      "records": 35,
+      "with_address": 0,
+      "with_coordinates": 0,
+      "with_english_name": 35,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "port_oases": {
+      "named_records": 172,
+      "records": 172,
+      "with_address": 172,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 172
+    },
+    "roadside_stations": {
+      "named_records": 1234,
+      "records": 1234,
+      "with_address": 1234,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 1234
+    },
+    "scent_landscapes": {
+      "named_records": 100,
+      "records": 100,
+      "with_address": 100,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 100
+    },
+    "sea_industry_regions": {
+      "named_records": 105,
+      "records": 105,
+      "with_address": 105,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 105
+    },
+    "sixth_industry_plans": {
+      "named_records": 2653,
+      "records": 2653,
+      "with_address": 2653,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 2653
+    },
+    "tourism_dmo": {
+      "named_records": 331,
+      "records": 331,
+      "with_address": 331,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 329
+    },
+    "tourism_dmo_candidates": {
+      "named_records": 18,
+      "records": 18,
+      "with_address": 18,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 18
+    },
+    "traditional_districts": {
+      "named_records": 131,
+      "records": 131,
+      "with_address": 131,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 123
+    },
+    "wholesale_markets": {
+      "named_records": 819,
+      "records": 819,
+      "with_address": 819,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 775
+    }
+  },
+  "heavy_pdf_skipped": false,
+  "new_records": 14694,
+  "raw_members_sha256_verified": 1192,
+  "relationship_rows": 4651,
+  "residual_audit_rows": 1192,
+  "residual_status": {
+    "exact_bytes_already_normalized": 1,
+    "manual_semantic_adapter_pending": 568,
+    "reference_index_or_policy_review": 212,
+    "v4_records_normalized": 308,
+    "v4_relationships_normalized": 103
+  },
+  "schema_version": "4.0-incremental",
+  "source_register_records": 1192,
+  "type_counts": {
+    "designated_historic_area": 204,
+    "experience_listing": 900,
+    "food_culture": 329,
+    "heritage_listing": 2390,
+    "historical_listing": 913,
+    "historical_region": 164,
+    "industry_project": 2653,
+    "interpretive_information": 138,
+    "market_listing": 819,
+    "museum_listing": 149,
+    "organization_listing": 344,
+    "place": 1506,
+    "region": 60,
+    "regional_organization": 1015,
+    "regional_plan": 105,
+    "regional_product_standard": 33,
+    "transport_operator": 204,
+    "transport_port": 2768
+  },
+  "used_source_keys": 411
+}

@@ -1016,5 +1016,25 @@
     },
     "automatic_cross_source_merges": 0,
     "note": "Additive source listing, metadata, and geometry index records, not distinct tourist destinations. Conversion is incomplete; review inventory. Raw counters unchanged."
+  },
+  "normalization_v4": {
+    "schema_version": "4.0-incremental",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/v4/summary.json",
+    "new_records": 14694,
+    "combined_records": 728004,
+    "datasets": 28,
+    "relationship_rows": 4651,
+    "raw_members_sha256_verified": 1192,
+    "residual_audit_rows": 1192,
+    "residual_status": {
+      "exact_bytes_already_normalized": 1,
+      "manual_semantic_adapter_pending": 568,
+      "reference_index_or_policy_review": 212,
+      "v4_records_normalized": 308,
+      "v4_relationships_normalized": 103
+    },
+    "automatic_cross_source_merges": 0,
+    "note": "Additive source listing, metadata, administrative plan, and relationship data. Relationship rows excluded from combined record count. Remaining semantic conversion and reference review listed. Raw counters unchanged."
   }
 }
