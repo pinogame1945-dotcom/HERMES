@@ -1,0 +1,253 @@
+{
+  "artifacts": [
+    {
+      "bytes": 128075,
+      "path": "candidates-001.zip",
+      "records": 2000,
+      "sha256": "4c4e0cc2123c53b26fc3c28025daaa68bcafd8e5b95de939fefab63afbb9f297"
+    },
+    {
+      "bytes": 117617,
+      "path": "candidates-002.zip",
+      "records": 2000,
+      "sha256": "25b7944a25fba6ffdf5b655c75f87d386c297c798b1bf2b5e0c198dd612a9c16"
+    },
+    {
+      "bytes": 101634,
+      "path": "candidates-003.zip",
+      "records": 2000,
+      "sha256": "97b96445162b8a3d94406208822bfea6558e49a3d4eddaf4dc247819f087b59f"
+    },
+    {
+      "bytes": 97192,
+      "path": "candidates-004.zip",
+      "records": 2000,
+      "sha256": "e73fe02af269433f6254703871592f756ea0c8a41a5f8f0800180a72f0a7afbd"
+    },
+    {
+      "bytes": 96830,
+      "path": "candidates-005.zip",
+      "records": 2000,
+      "sha256": "64262bc7e30e3589301342be5752a5a01df94ec8f6ce80008796cd79b899b74d"
+    },
+    {
+      "bytes": 96224,
+      "path": "candidates-006.zip",
+      "records": 2000,
+      "sha256": "cddc985993c68923dada8af0b429dfc876b240b0441375f4521508322d093872"
+    },
+    {
+      "bytes": 109788,
+      "path": "candidates-007.zip",
+      "records": 2000,
+      "sha256": "e66af68053106834c1759bac393df6c0c6b2380928ed9defcf7b02eeb006aa08"
+    },
+    {
+      "bytes": 121250,
+      "path": "candidates-008.zip",
+      "records": 2000,
+      "sha256": "5fc4013c8f5f0c8ca83d1ef2f8ce58b88958efb45b64d126eea0e299db90a197"
+    },
+    {
+      "bytes": 124171,
+      "path": "candidates-009.zip",
+      "records": 2000,
+      "sha256": "d4e9bd43f57e2a9b6c95bf3903a00dd20712a98f8fb7c9234a73661a18bc84a8"
+    },
+    {
+      "bytes": 109927,
+      "path": "candidates-010.zip",
+      "records": 2000,
+      "sha256": "93f00dac76a132096e99e3efe95af8d1d7421cc54f6ee3c19ed6c22757f527c1"
+    },
+    {
+      "bytes": 110226,
+      "path": "candidates-011.zip",
+      "records": 2000,
+      "sha256": "56fe9ce51cc0bd681a35d888cb1c4185fe2dd9fcbc170ddc77ae504b322f3fb7"
+    },
+    {
+      "bytes": 114873,
+      "path": "candidates-012.zip",
+      "records": 2000,
+      "sha256": "d297595422fd72facb170e14f7c1dda7cfa4a94eb46718ca407a277d6f072c12"
+    },
+    {
+      "bytes": 124308,
+      "path": "candidates-013.zip",
+      "records": 2000,
+      "sha256": "ef97ed0a0b4437f58849179a51ecbe945089df179cfe6233a0df78e85ec1d109"
+    },
+    {
+      "bytes": 136069,
+      "path": "candidates-014.zip",
+      "records": 2000,
+      "sha256": "556a3aa3b4c06611af38be4a59ddd05e18dd663234b3ff6aa9d39be1323ae279"
+    },
+    {
+      "bytes": 122614,
+      "path": "candidates-015.zip",
+      "records": 2000,
+      "sha256": "c71bf01fa2a862eb9576037568655191dce1cc63904843d43a7cd4df4e6b7674"
+    },
+    {
+      "bytes": 110307,
+      "path": "candidates-016.zip",
+      "records": 2000,
+      "sha256": "ac19d0b628f8e8bc44ab0c57ae806d5333096462f961649bc7f8603fa0854615"
+    },
+    {
+      "bytes": 124459,
+      "path": "candidates-017.zip",
+      "records": 2000,
+      "sha256": "1c5efd0448270175a12bae0ae77504dd629cce357faa29127d926d05bb9594bd"
+    },
+    {
+      "bytes": 113648,
+      "path": "candidates-018.zip",
+      "records": 2000,
+      "sha256": "2926a3d125c3af79e7d97524acf0537a6deaee7c853b93f923d6aa1ecf2d9bbf"
+    },
+    {
+      "bytes": 115613,
+      "path": "candidates-019.zip",
+      "records": 2000,
+      "sha256": "2a05635e5914016bf60d28e5bf86b59ee972a4dbc97243b54755d8ee469de949"
+    },
+    {
+      "bytes": 7222,
+      "path": "candidates-020.zip",
+      "records": 113,
+      "sha256": "a5013df3aac14d74b3635602ff8ac378979a5d6d8f287c634edbd98577e19bd8"
+    }
+  ],
+  "automatic_merges": 0,
+  "candidate_stats": {
+    "candidate_groups": 38113,
+    "cross_dataset_groups": 29891,
+    "group_member_occurrences": 106620,
+    "groups_with_exact_address_evidence": 9185,
+    "groups_with_exact_coordinate_evidence": 785,
+    "groups_with_multi_prefecture_members": 370,
+    "groups_with_multiple_record_types": 5877,
+    "within_dataset_only_groups": 8222
+  },
+  "coverage": {
+    "eligible_records": 210625,
+    "excluded_no_japanese_name": 38174,
+    "excluded_no_prefecture": 26884,
+    "excluded_record_type": 480096
+  },
+  "input_layers": {
+    "v1": 45283,
+    "v2": 429195,
+    "v3": 238832,
+    "v4": 14694,
+    "v5": 21076,
+    "v6": 6343,
+    "v7": 356
+  },
+  "input_record_artifacts_sha256_verified": 289,
+  "input_record_types": {
+    "amenity": 17,
+    "archaeological_feature": 22,
+    "area": 386,
+    "award_listing": 88,
+    "award_region_listing": 32,
+    "business_listing": 1467,
+    "case_study_listing": 35,
+    "craft_region_geometry": 116,
+    "cultural_content_metadata": 3688,
+    "designated_area": 552,
+    "designated_historic_area": 450,
+    "designated_natural_area": 1489,
+    "designated_region_geometry": 264,
+    "designated_region_listing": 255,
+    "distribution_listing": 1027,
+    "environmental_geometry": 132824,
+    "event_listing": 14138,
+    "experience_listing": 1074,
+    "food_culture": 1694,
+    "geometry_feature": 28,
+    "heritage_component": 4687,
+    "heritage_listing": 88049,
+    "historical_change_listing": 118,
+    "historical_listing": 26835,
+    "historical_region": 266,
+    "industry_project": 2653,
+    "infrastructure_listing": 108,
+    "interpretive_information": 138,
+    "interpretive_text": 9412,
+    "land_parcel_listing": 398,
+    "market_listing": 855,
+    "monitoring_listing": 8,
+    "municipal_listing": 24840,
+    "museum_listing": 149,
+    "natural_area_feature": 556,
+    "natural_feature": 5055,
+    "natural_feature_listing": 33,
+    "natural_site": 607,
+    "natural_survey_feature": 37875,
+    "organization_listing": 410,
+    "park_listing": 43544,
+    "place": 5444,
+    "project_listing": 2245,
+    "protected_area_geometry": 18961,
+    "region": 202,
+    "regional_organization": 1026,
+    "regional_plan": 136,
+    "regional_product": 382,
+    "regional_product_standard": 33,
+    "regulatory_area": 37,
+    "regulatory_plan": 40,
+    "route": 2391,
+    "route_listing": 44,
+    "route_segment": 580,
+    "transport_airport_feature": 4205,
+    "transport_line_feature": 21933,
+    "transport_listing": 157,
+    "transport_operator": 204,
+    "transport_port": 2768,
+    "transport_station_feature": 10234,
+    "transport_stop_feature": 278515
+  },
+  "input_records": 755779,
+  "schema_version": "match-candidate-v1",
+  "scope_record_types": [
+    "amenity",
+    "archaeological_feature",
+    "area",
+    "business_listing",
+    "cultural_content_metadata",
+    "designated_area",
+    "designated_historic_area",
+    "designated_natural_area",
+    "designated_region_geometry",
+    "designated_region_listing",
+    "experience_listing",
+    "heritage_component",
+    "heritage_listing",
+    "historical_listing",
+    "historical_region",
+    "infrastructure_listing",
+    "interpretive_information",
+    "interpretive_text",
+    "market_listing",
+    "municipal_listing",
+    "museum_listing",
+    "natural_area_feature",
+    "natural_feature",
+    "natural_feature_listing",
+    "natural_site",
+    "natural_survey_feature",
+    "park_listing",
+    "place",
+    "region",
+    "transport_airport_feature",
+    "transport_listing",
+    "transport_port",
+    "transport_station_feature"
+  ],
+  "unique_candidate_member_records": 106254,
+  "unique_cross_dataset_member_records": 82379
+}

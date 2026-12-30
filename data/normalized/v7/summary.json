@@ -1,0 +1,137 @@
+{
+  "artifacts": [
+    {
+      "bytes": 2529,
+      "member": "records.jsonl",
+      "path": "gsi_broad_landform_examples-records-001.zip",
+      "records": 33,
+      "sha256": "5fe14a50c134f122b2f291f39eb41ccc5943f9360f672d5bc4f4735453f58bff"
+    },
+    {
+      "bytes": 11104,
+      "member": "records.jsonl",
+      "path": "island_designation_2026-records-001.zip",
+      "records": 255,
+      "sha256": "6251e0598fb7634d4c5a300b48ecd23c4f32c5812da17f092b6a53d92f5f0528"
+    },
+    {
+      "bytes": 2420,
+      "member": "records.jsonl",
+      "path": "rural_award_region_selections_2026-records-001.zip",
+      "records": 32,
+      "sha256": "e59bace806c9da28ce9e0f6d6efb1ff955a6fc5fa2f5e463e705260635efbf20"
+    },
+    {
+      "bytes": 2894,
+      "member": "records.jsonl",
+      "path": "wholesale_market_visual_transcriptions-records-001.zip",
+      "records": 36,
+      "sha256": "b5c35c22e8bd3b3ee1d8324403922e16c40116f1cc936712a025a8b4cdd5b010"
+    },
+    {
+      "bytes": 36752,
+      "member": "listings.jsonl",
+      "path": "parallel-editions.zip",
+      "records": 1514,
+      "sha256": "377e5e924a2a4e77a9f462b22dfe144b926b06a23ff5b62cb590c6504add95de"
+    },
+    {
+      "bytes": 21319,
+      "member": "historical.jsonl",
+      "path": "historical-editions.zip",
+      "records": 883,
+      "sha256": "38aef90a2601735ce00da9125f0f95729da669044111469ef8a4c9a19c490660"
+    },
+    {
+      "bytes": 2705,
+      "member": "audit.jsonl",
+      "path": "residual-audit.zip",
+      "records": 14,
+      "sha256": "1621bbebc61d848334893a8ef9e192d54da41661bf6030a854819eb8e584316a"
+    },
+    {
+      "bytes": 2948,
+      "member": "sources.jsonl",
+      "path": "source-register.zip",
+      "records": 14,
+      "sha256": "29aca64c32664d5d680835035853a3c64ab3e1ccce7b2e4412d3e6cabe8ef8a6"
+    }
+  ],
+  "automatic_cross_source_merges": 0,
+  "base_layers": [
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "base_records": 755423,
+  "combined_records": 755779,
+  "datasets": {
+    "gsi_broad_landform_examples": {
+      "named_records": 33,
+      "records": 33,
+      "with_address": 0,
+      "with_coordinates": 33,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 0
+    },
+    "island_designation_2026": {
+      "named_records": 255,
+      "records": 255,
+      "with_address": 255,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 255
+    },
+    "rural_award_region_selections_2026": {
+      "named_records": 32,
+      "records": 32,
+      "with_address": 32,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 32
+    },
+    "wholesale_market_visual_transcriptions": {
+      "named_records": 36,
+      "records": 36,
+      "with_address": 36,
+      "with_coordinates": 0,
+      "with_english_name": 0,
+      "with_geometry": 0,
+      "with_prefecture": 36
+    }
+  },
+  "historical_rows": 883,
+  "new_records": 356,
+  "parallel_candidates": {
+    "cuisine_edition": {
+      "no_exact_candidate": 15,
+      "unique_candidate": 1350
+    },
+    "museum_edition": {
+      "no_exact_candidate": 1,
+      "unique_candidate": 148
+    }
+  },
+  "parallel_rows": 1514,
+  "raw_members_sha256_verified": 14,
+  "residual_audit_rows": 14,
+  "residual_status": {
+    "historical_edition_indexed": 4,
+    "parallel_edition_indexed": 4,
+    "v7_records_normalized": 6
+  },
+  "schema_version": "7.0-incremental",
+  "source_register_records": 14,
+  "type_counts": {
+    "award_region_listing": 32,
+    "designated_region_listing": 255,
+    "market_listing": 36,
+    "natural_feature_listing": 33
+  }
+}

@@ -1078,5 +1078,44 @@
     },
     "automatic_cross_source_merges": 0,
     "note": "Additive source listings, projects, historical/regulatory documents, and geometry; not unique destinations. Navigation metadata counted separately; unresolved sources and fields remain. Raw counters unchanged."
+  },
+  "normalization_v7": {
+    "schema_version": "7.0-incremental",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/v7/summary.json",
+    "new_records": 356,
+    "combined_records": 755779,
+    "datasets": 4,
+    "raw_members_sha256_verified": 14,
+    "parallel_rows": 1514,
+    "historical_rows": 883,
+    "residual_status": {
+      "historical_edition_indexed": 4,
+      "parallel_edition_indexed": 4,
+      "v7_records_normalized": 6
+    },
+    "automatic_cross_source_merges": 0,
+    "note": "All 14 specifically pending v6 sources indexed at selected field level; parallel and historical rows excluded from cumulative count. Other reference review and partial fields remain. Raw counters unchanged."
+  },
+  "matching_v1": {
+    "schema_version": "match-candidate-v1",
+    "snapshot": "2026-12-30",
+    "summary_path": "data/normalized/matching-v1/summary.json",
+    "input_records": 755779,
+    "eligible_records": 210625,
+    "candidate_stats": {
+      "candidate_groups": 38113,
+      "cross_dataset_groups": 29891,
+      "group_member_occurrences": 106620,
+      "groups_with_exact_address_evidence": 9185,
+      "groups_with_exact_coordinate_evidence": 785,
+      "groups_with_multi_prefecture_members": 370,
+      "groups_with_multiple_record_types": 5877,
+      "within_dataset_only_groups": 8222
+    },
+    "unique_candidate_member_records": 106254,
+    "unique_cross_dataset_member_records": 82379,
+    "automatic_merges": 0,
+    "note": "Exact NFKC name and source prefecture blocking only; no identity decision or confirmed unique destinations."
   }
 }
