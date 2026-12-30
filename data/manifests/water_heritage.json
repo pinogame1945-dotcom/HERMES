@@ -1,0 +1,50 @@
+{
+  "retrieved_at": "2026-12-30T00:48:53.158386+00:00",
+  "scope": "Official MLIT national lake GIS (2005), prefectural protected wetland name lists, public scenic registers and heritage catalog result pages; older Biodic lake/wetland ZIPs held for specific permission review. No photos or normalization. Geometry features are not unique attractions. Heritage properties include intangible items.",
+  "original_files": 88,
+  "original_bytes": 17265852,
+  "csv_rows": 0,
+  "gis_features": 556,
+  "gis_by_series": {
+    "lake": 0,
+    "wetland": 0,
+    "ksj_lake": 556
+  },
+  "source_counts": {
+    "env": 51,
+    "maff": 2,
+    "mlit": 3,
+    "bunka": 11,
+    "heritage": 21
+  },
+  "series_counts": {
+    "env": 3,
+    "maff": 2,
+    "mlit": 2,
+    "bunka": 11,
+    "heritage": 21,
+    "important_wetland": 47,
+    "important_wetland_index": 1,
+    "ksj_lake": 1
+  },
+  "formats": {
+    "HTML": 73,
+    "PDF": 13,
+    "XLSX": 1,
+    "SHAPE_ZIP": 1
+  },
+  "status_counts": {
+    "downloaded": 88,
+    "prior_exact_bytes": 2,
+    "license_review": 103,
+    "scope_deferred": 2
+  },
+  "story_catalog_items": 104,
+  "culture_catalog_items": 200,
+  "culture_source_reported_total": 4687,
+  "records_archive": "data/manifests/water_heritage_records.zip",
+  "records_member": "water_heritage_records.json",
+  "records_sha256": "388f0d954f965a00a2d36b3109bd99985076122f578b600aca94336f3704867e",
+  "record_count": 195,
+  "important_wetland_catalog_items": 633
+}
