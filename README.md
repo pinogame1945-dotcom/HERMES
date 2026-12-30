@@ -4,7 +4,7 @@
 
 ## 現在の段階: 原本収集
 
-累計（2026-12-30、`data/manifests/coverage.json`）：原本 9,507 ファイル、542,593,232 バイト、CSVデータ行 189,521 行。
+累計（2026-12-30、`data/manifests/coverage.json`）：原本 10,706 ファイル、573,114,924 バイト、CSVデータ行 189,521 行。
 
 - `catalog/prefectures.json` — 47都道府県の一次調査台帳（全自治体を網羅したものではない）
 - `catalog/*_discovery.json` — 各公式カタログのデータセット・リソース・利用条件
@@ -31,6 +31,9 @@
 - `data/archives/tagengo_details/batch-03/` — 観光庁の多言語解説文詳細HTML追加1,000原本。前回分を含む収集済み詳細URL2,892/9,314（索引上の一意URL）。索引に掲載がある都道府県のうち全URL取得済み：佐賀県、千葉県、和歌山県、埼玉県、大阪府、宮城県、富山県、山口県、山形県、山梨県、岡山県、徳島県、愛媛県、愛知県、石川県、神奈川県、福井県、福島県、群馬県、静岡県、香川県、高知県、鳥取県。全件XLSM・参照画像・添付資料は今回も未保存。英語本文の存在、出典URL、利用条件証跡、SHA-256、取得結果は `data/manifests/tagengo_detail_03_records.zip`、県別進捗は `data/manifests/tagengo_detail_03.json`。データは解説文であり、観光地数や現在の施設情報ではない。
 - `data/archives/tagengo_details/batch-04/` — 観光庁の多言語解説文詳細HTML追加1,000原本。前回分を含む収集済み詳細URL3,892/9,314（索引上の一意URL）。索引に掲載がある都道府県のうち全URL取得済み：三重県、佐賀県、千葉県、和歌山県、埼玉県、大阪府、宮城県、富山県、山口県、山形県、山梨県、岡山県、島根県、徳島県、愛媛県、愛知県、栃木県、石川県、神奈川県、福井県、福岡県、福島県、群馬県、青森県、静岡県、香川県、高知県、鳥取県。全件XLSM・参照画像・添付資料は今回も未保存。英語本文の存在、出典URL、利用条件証跡、SHA-256、取得結果は `data/manifests/tagengo_detail_04_records.zip`、県別進捗は `data/manifests/tagengo_detail_04.json`。データは解説文であり、観光地数や現在の施設情報ではない。
 - `data/archives/tagengo_details/batch-05/` — 観光庁の多言語解説文詳細HTML追加999原本（権利確認待ち1件は未保存、取得失敗0件）。全収集済み詳細URL4,891/9,314、未取得4,423件。全URL取得済みの非空都道府県：33。全件XLSM・参照画像・添付資料は未保存。原本別証跡：`data/manifests/tagengo_detail_05_records.zip`、県別進捗：`data/manifests/tagengo_detail_05.json`。
+- `data/archives/tagengo_details/batch-06/` — 観光庁の多言語解説文詳細HTML追加1,000原本（権利確認待ち0件は未保存、取得失敗0件）。全収集済み詳細URL5,891/9,314、未取得3,423件。全URL取得済みの非空都道府県：36。全件XLSM・参照画像・添付資料は未保存。原本別証跡：`data/manifests/tagengo_detail_06_records.zip`、県別進捗：`data/manifests/tagengo_detail_06.json`。
+- `data/archives/forest_tourism/` — 林野庁「日本美しの森 お薦め国有林」日英公式索引各94掲載、日英詳細各94ページ、ID対応94組、所在地欄あり188詳細、相互言語リンク188詳細、外部地図iframe参照187詳細。所在地・活動・施設・アクセス本文を含む公式HTMLを原本のまま保存。写真・PDF・外部地図・動画本体は未取得。索引の94掲載は当初の93選定箇所と別集計（屋久島の地区別掲載を含む）。原本別証跡：`data/manifests/forest_tourism_records.zip`、出典台帳：`catalog/forest_tourism_sources.json`。
+- `data/archives/tourism_organizations/` — 観光庁の2026年12月15日現在の登録DMO一覧PDF（331掲載行、再掲16行、固有315法人）・候補DMO一覧PDF（18法人）。両PDFとも画像・添付ファイルなし。DMO形成・確立計画HTML索引には319PDFリンク（登録法人総数とは別集計）、認定観光圏11地域・公式サイト11リンク・整備計画PDF11リンク。個別PDF・外部サイトは権利等の確認待ち候補、原本未保存。原本別証跡：`data/manifests/tourism_organizations_records.zip`、出典台帳：`catalog/tourism_organizations_sources.json`。
 - `data/archives/designated_nature/` — 環境省の世界自然遺産の日英索引（各5件）、ジオパーク48地域（ユネスコ世界ジオパーク11、国立公園重複29）、環境白書によるユネスコエコパーク10地域、エコツーリズム全体構想認定協議会31件・詳細31件、水鳥・湿地センター12件・詳細12件。文化庁の世界遺産一覧27件（文化22・自然5）、ラムサール条約湿地一覧54件は既取得原本とSHA一致のため再保存なし。写真の権利表記があるHTML3件、画像混在確認待ちPDF等114候補は未保存。原本別証跡：`data/manifests/designated_nature_records.zip`、候補台帳：`catalog/designated_nature_sources.json`。掲載・認定数は一意の観光地数ではない。
 - `data/archives/national_park_tourism/` — 環境省の国立公園観光案内（日本語35・英語35公園概要、見どころ35公園の詳細項目1,164件、スライダーから直接参照される項目1,162件、参照のない項目2件。アクセス34公園、体験紹介34公園、モデルコース詳細URL48件）、かおり風景100選100件。掲載情報は固有観光施設数や最新の通行・営業可否を保証しない。瀬戸内海国立公園のアクセス案内は公式リンク404、日高山脈襟裳十勝の体験紹介は公式索引にリンクなし。フォトスポットは写真収集工程へ保留、音風景の画像混在PDFは未保存。モデルコースHTMLの単純な三角形ナビゲーションSVGのみ残置し、写真・地図・動画は取得対象外。原本別証跡は `data/manifests/national_park_tourism_records.zip`。
 - `data/archives/tourism_routes/` — 国交省日本風景街道の日英ルートマスタ（149ルート、座標項目あり149、日英ID一致：True）、詳細JSON149件。ナショナルサイクルルート既存6ルートと2026年第3次指定6ルートの告知。環境省長距離自然歩道の全10路線索引、8地域HTMLで1,275コース掲載、北海道の23路線詳細で289計画・整備区間等の掲載。いずれも掲載件数であり現在の通行可能性・固有観光地数を保証しない。原本別証跡：`data/manifests/tourism_routes_records.zip`。写真用JSON、リンク画像・地図・動画は取得対象外。画像を内包する風景街道PDFは未保存。
@@ -70,7 +73,9 @@ python3 scripts/collect_industry_supplement.py
 python3 scripts/collect_local_experience.py
 python3 scripts/collect_historic_places.py
 # 多言語解説文の新バッチは未使用の番号を指定（取得済み原本の重複保存なし）
-python3 scripts/collect_tagengo_details.py --batch 06 --limit 1000
+python3 scripts/collect_tagengo_details.py --batch 07 --limit 1000
+python3 scripts/collect_forest_tourism.py
+python3 scripts/collect_tourism_organizations.py
 python3 scripts/collect_designated_nature.py
 python3 scripts/collect_national_park_tourism.py
 python3 scripts/collect_tourism_routes.py

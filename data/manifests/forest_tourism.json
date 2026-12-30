@@ -1,0 +1,29 @@
+{
+  "scope": "林野庁「日本美しの森 お薦め国有林」の日英公式索引と詳細HTML",
+  "original_files": 192,
+  "original_bytes": 6733719,
+  "csv_rows": 0,
+  "archive_parts": 2,
+  "resource_status_counts": {
+    "downloaded": 192
+  },
+  "japanese_index_listings": 94,
+  "english_index_listings": 94,
+  "japanese_detail_saved": 94,
+  "english_detail_saved": 94,
+  "paired_details": 94,
+  "japanese_missing_ids": [],
+  "english_missing_ids": [],
+  "japanese_region_counts": {
+    "北海道": 20,
+    "東北": 11,
+    "関東": 15,
+    "中部": 10,
+    "近畿中国": 20,
+    "四国": 5,
+    "九州": 13
+  },
+  "details_with_location_label": 188,
+  "details_with_language_link": 188,
+  "details_with_external_map_iframe": 187
+}

@@ -1,0 +1,56 @@
+{
+  "scope": "観光庁の登録・候補DMOと認定観光圏の公式索引、2026年12月15日登録一覧PDF",
+  "policy": {
+    "url": "https://www.mlit.go.jp/kankocho/site-policy.html",
+    "license_id": "公共データ利用規約（第1.0版）",
+    "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
+  },
+  "resources": [
+    {
+      "series": "dmo_index",
+      "format": "HTML",
+      "cache_key": "dmo_index.html",
+      "resource_url": "https://www.mlit.go.jp/kankocho/seisaku_seido/dmo/ichiran.html"
+    },
+    {
+      "series": "dmo_registered",
+      "format": "HTML",
+      "cache_key": "dmo_registered.html",
+      "resource_url": "https://www.mlit.go.jp/kankocho/seisaku_seido/dmo/ichiran/toroku_dmo.html"
+    },
+    {
+      "series": "area_cert",
+      "format": "HTML",
+      "cache_key": "area_cert.html",
+      "resource_url": "https://www.mlit.go.jp/kankocho/page04_00025.html"
+    },
+    {
+      "series": "area_websites",
+      "format": "HTML",
+      "cache_key": "area_websites.html",
+      "resource_url": "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/jizoku_kankochi/dmo/kankoken/kakusite.html"
+    },
+    {
+      "series": "area_plan",
+      "format": "HTML",
+      "cache_key": "area_plan.html",
+      "resource_url": "https://www.mlit.go.jp/kankocho/page04_00028.html"
+    },
+    {
+      "series": "registered_list",
+      "format": "PDF",
+      "cache_key": "registered_list.pdf",
+      "resource_url": "https://www.mlit.go.jp/kankocho/content/002046496.pdf"
+    },
+    {
+      "series": "candidate_list",
+      "format": "PDF",
+      "cache_key": "candidate_list.pdf",
+      "resource_url": "https://www.mlit.go.jp/kankocho/content/002046503.pdf"
+    }
+  ],
+  "exclusions": [
+    "DMO個別形成・確立計画PDFと観光圏整備計画PDFは画像・第三者権利等の確認待ち。外部観光圏ウェブサイトは利用条件の個別確認待ち。",
+    "登録一覧PDFの315法人と形成確立計画索引のリンク数は別の集計。"
+  ]
+}

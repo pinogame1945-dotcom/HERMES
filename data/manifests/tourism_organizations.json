@@ -1,0 +1,19 @@
+{
+  "scope": "観光庁の登録・候補DMOと認定観光圏の公式索引、2026年12月15日登録一覧PDF",
+  "original_files": 7,
+  "original_bytes": 517601,
+  "csv_rows": 0,
+  "archive_parts": 1,
+  "resource_status_counts": {
+    "downloaded": 7
+  },
+  "registered_dmo_unique_organizations": 315,
+  "registered_dmo_row_occurrences": 331,
+  "registered_dmo_relisted_rows": 16,
+  "candidate_dmo_unique_organizations": 18,
+  "dmo_formation_plan_unique_links": 319,
+  "certified_tourism_areas": 11,
+  "tourism_area_website_links": 11,
+  "tourism_area_plan_pdf_links": 11,
+  "held_candidates": 341
+}
