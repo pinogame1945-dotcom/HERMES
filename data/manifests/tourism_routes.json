@@ -1,0 +1,48 @@
+{
+  "scope": "日本風景街道、ナショナルサイクルルート、長距離自然歩道および北海道自然歩道の公式原本",
+  "original_files": 197,
+  "original_bytes": 6641970,
+  "csv_rows": 0,
+  "formats": {
+    "HTML": 46,
+    "JSON": 151
+  },
+  "status_counts": {
+    "downloaded": 197,
+    "scope_deferred": 1
+  },
+  "series_counts": {
+    "scenic_index": 1,
+    "scenic_template": 1,
+    "scenic_master": 2,
+    "scenic_detail": 149,
+    "cycle_index": 1,
+    "trail_index": 1,
+    "cycle_2026_notice": 2,
+    "cycle_detail": 6,
+    "trail_region": 8,
+    "trail_mct": 1,
+    "hokkaido_index": 1,
+    "hokkaido_status": 1,
+    "hokkaido_detail": 23
+  },
+  "scenic_master_records": 149,
+  "scenic_master_coordinate_records": 149,
+  "scenic_japanese_english_ids_match": true,
+  "scenic_detail_routes": 149,
+  "scenic_detail_missing_ids": [],
+  "scenic_detail_name_mismatches": 0,
+  "major_trails": 10,
+  "regional_trail_pages": 8,
+  "regional_trail_course_listings": 1275,
+  "hokkaido_planned_route_listings": 23,
+  "hokkaido_detail_pages": 23,
+  "hokkaido_course_listings": 289,
+  "hokkaido_source_reported_course_total": 289,
+  "hokkaido_course_count_matches": true,
+  "hokkaido_numbered_course_listings": 244,
+  "hokkaido_lettered_course_listings": 45,
+  "cycle_existing_routes": 6,
+  "cycle_2026_new_routes": 6,
+  "archive_parts": 2
+}
