@@ -1,8 +1,8 @@
 {
   "coverage_prefectures": 47,
-  "original_files": 3721,
-  "original_bytes": 371155921,
-  "csv_rows": 182820,
+  "original_files": 3872,
+  "original_bytes": 383589468,
+  "csv_rows": 185188,
   "regional_originals": 662,
   "regional_counts": {
     "01": 1,
@@ -396,5 +396,19 @@
   "industry_supplement_water_history_index_links": 65,
   "industry_supplement_water_history_details": 64,
   "industry_supplement_rural_treasure_13th_national_rows": 30,
-  "industry_supplement_okinawa_craft_gis_features": 116
+  "industry_supplement_okinawa_craft_gis_features": 116,
+  "local_experience_original_files": 151,
+  "local_experience_original_bytes": 12433547,
+  "local_experience_csv_rows": 2368,
+  "local_experience_market_prefecture_pdfs": 44,
+  "local_experience_market_central_pdf": 1,
+  "local_experience_forest_service_regions": 60,
+  "local_experience_sea_districts": 109,
+  "local_experience_sea_trial_areas": 10,
+  "local_experience_sea_model_areas": 12,
+  "local_experience_sixth_certified_cumulative_source_only": 2654,
+  "local_experience_kanto_experience_listings": 228,
+  "local_experience_kanto_prefecture_pages": 10,
+  "local_experience_sixth_listing_date_rows": 2653,
+  "local_experience_archive_parts": 11
 }

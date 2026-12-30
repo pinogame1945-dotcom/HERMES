@@ -1,0 +1,5319 @@
+{
+  "source": "https://search.ckan.jp/backend/api/package_search",
+  "cross_count": 483,
+  "cross_query_counts": {
+    "直売所": 18,
+    "農産物販売": 16,
+    "物産館": 1,
+    "物産展": 1,
+    "物産センター": 0,
+    "特産品": 4,
+    "観光農園": 1,
+    "観光果樹園": 0,
+    "農業体験": 2,
+    "体験農園": 0,
+    "収穫体験": 0,
+    "味覚狩り": 0,
+    "いちご狩り": 0,
+    "工場見学": 1,
+    "体験施設": 2,
+    "体験観光": 0,
+    "産業観光": 4,
+    "地産地消": 9,
+    "朝市": 6,
+    "市場": 409,
+    "農家レストラン": 0,
+    "農産物直売": 12,
+    "農村体験": 0,
+    "漁業体験": 0,
+    "伝統工芸": 7,
+    "アンテナショップ": 0,
+    "地域産品": 0,
+    "市民農園": 4,
+    "体験学習": 0,
+    "森林体験": 0,
+    "観光牧場": 0,
+    "農泊": 0,
+    "グリーンツーリズム": 0
+  },
+  "cross_errors": [],
+  "official_portal_searches": {
+    "bodik_search": {
+      "source": "https://data.bodik.jp",
+      "unique": 113,
+      "counts": {
+        "直売所": 6,
+        "農産物販売": 9,
+        "物産館": 0,
+        "物産展": 0,
+        "物産センター": 0,
+        "特産品": 0,
+        "観光農園": 1,
+        "観光果樹園": 0,
+        "農業体験": 1,
+        "体験農園": 0,
+        "収穫体験": 0,
+        "味覚狩り": 0,
+        "いちご狩り": 0,
+        "工場見学": 0,
+        "体験施設": 0,
+        "体験観光": 0,
+        "産業観光": 1,
+        "地産地消": 3,
+        "朝市": 1,
+        "市場": 87,
+        "農家レストラン": 0,
+        "農産物直売": 2,
+        "農村体験": 0,
+        "漁業体験": 0,
+        "伝統工芸": 5,
+        "アンテナショップ": 0,
+        "地域産品": 0,
+        "市民農園": 0,
+        "体験学習": 0,
+        "森林体験": 0,
+        "観光牧場": 0,
+        "農泊": 0,
+        "グリーンツーリズム": 0
+      },
+      "errors": []
+    },
+    "utsunomiya_search": {
+      "source": "https://catalog.city.utsunomiya.tochigi.jp",
+      "unique": 3,
+      "counts": {
+        "直売所": 0,
+        "農産物販売": 1,
+        "物産館": 0,
+        "物産展": 0,
+        "物産センター": 0,
+        "特産品": 0,
+        "観光農園": 0,
+        "観光果樹園": 0,
+        "農業体験": 0,
+        "体験農園": 0,
+        "収穫体験": 0,
+        "味覚狩り": 0,
+        "いちご狩り": 0,
+        "工場見学": 0,
+        "体験施設": 0,
+        "体験観光": 0,
+        "産業観光": 0,
+        "地産地消": 1,
+        "朝市": 0,
+        "市場": 1,
+        "農家レストラン": 0,
+        "農産物直売": 0,
+        "農村体験": 0,
+        "漁業体験": 0,
+        "伝統工芸": 0,
+        "アンテナショップ": 0,
+        "地域産品": 0,
+        "市民農園": 0,
+        "体験学習": 0,
+        "森林体験": 0,
+        "観光牧場": 0,
+        "農泊": 0,
+        "グリーンツーリズム": 0
+      },
+      "errors": []
+    },
+    "hoda_search": {
+      "source": "https://ckan.hoda.jp",
+      "unique": 0,
+      "counts": {
+        "直売所": 0,
+        "農産物販売": 0,
+        "物産館": 0,
+        "物産展": 0,
+        "物産センター": 0,
+        "特産品": 0,
+        "観光農園": 0,
+        "観光果樹園": 0,
+        "農業体験": 0,
+        "体験農園": 0,
+        "収穫体験": 0,
+        "味覚狩り": 0,
+        "いちご狩り": 0,
+        "工場見学": 0,
+        "体験施設": 0,
+        "体験観光": 0,
+        "産業観光": 0,
+        "地産地消": 0,
+        "朝市": 0,
+        "市場": 0,
+        "農家レストラン": 0,
+        "農産物直売": 0,
+        "農村体験": 0,
+        "漁業体験": 0,
+        "伝統工芸": 0,
+        "アンテナショップ": 0,
+        "地域産品": 0,
+        "市民農園": 0,
+        "体験学習": 0,
+        "森林体験": 0,
+        "観光牧場": 0,
+        "農泊": 0,
+        "グリーンツーリズム": 0
+      },
+      "errors": []
+    },
+    "yokohama_search": {
+      "source": "https://data.city.yokohama.lg.jp",
+      "unique": 15,
+      "counts": {
+        "直売所": 0,
+        "農産物販売": 0,
+        "物産館": 0,
+        "物産展": 0,
+        "物産センター": 0,
+        "特産品": 0,
+        "観光農園": 0,
+        "観光果樹園": 0,
+        "農業体験": 0,
+        "体験農園": 0,
+        "収穫体験": 0,
+        "味覚狩り": 0,
+        "いちご狩り": 0,
+        "工場見学": 0,
+        "体験施設": 0,
+        "体験観光": 0,
+        "産業観光": 0,
+        "地産地消": 0,
+        "朝市": 0,
+        "市場": 15,
+        "農家レストラン": 0,
+        "農産物直売": 0,
+        "農村体験": 0,
+        "漁業体験": 0,
+        "伝統工芸": 0,
+        "アンテナショップ": 0,
+        "地域産品": 0,
+        "市民農園": 0,
+        "体験学習": 0,
+        "森林体験": 0,
+        "観光牧場": 0,
+        "農泊": 0,
+        "グリーンツーリズム": 0
+      },
+      "errors": []
+    },
+    "machida_search": {
+      "source": "https://opendata.city.machida.tokyo.jp",
+      "unique": 0,
+      "counts": {
+        "直売所": 0,
+        "農産物販売": 0,
+        "物産館": 0,
+        "物産展": 0,
+        "物産センター": 0,
+        "特産品": 0,
+        "観光農園": 0,
+        "観光果樹園": 0,
+        "農業体験": 0,
+        "体験農園": 0,
+        "収穫体験": 0,
+        "味覚狩り": 0,
+        "いちご狩り": 0,
+        "工場見学": 0,
+        "体験施設": 0,
+        "体験観光": 0,
+        "産業観光": 0,
+        "地産地消": 0,
+        "朝市": 0,
+        "市場": 0,
+        "農家レストラン": 0,
+        "農産物直売": 0,
+        "農村体験": 0,
+        "漁業体験": 0,
+        "伝統工芸": 0,
+        "アンテナショップ": 0,
+        "地域産品": 0,
+        "市民農園": 0,
+        "体験学習": 0,
+        "森林体験": 0,
+        "観光牧場": 0,
+        "農泊": 0,
+        "グリーンツーリズム": 0
+      },
+      "errors": []
+    },
+    "odp_search": {
+      "source": "https://ckan.odp.jig.jp",
+      "unique": 0,
+      "counts": {
+        "直売所": 0,
+        "農産物販売": 0,
+        "物産館": 0
+      },
+      "errors": [
+        [
+          "直売所",
+          "HTTP Error 409: Conflict"
+        ],
+        [
+          "農産物販売",
+          "HTTP Error 409: Conflict"
+        ],
+        [
+          "物産館",
+          "HTTP Error 409: Conflict"
+        ]
+      ]
+    },
+    "ishikawa_search": {
+      "source": "https://ckan.opendata.pref.ishikawa.lg.jp",
+      "unique": 0,
+      "counts": {
+        "直売所": 0,
+        "農産物販売": 0,
+        "物産館": 0,
+        "物産展": 0,
+        "物産センター": 0,
+        "特産品": 0,
+        "観光農園": 0,
+        "観光果樹園": 0,
+        "農業体験": 0,
+        "体験農園": 0,
+        "収穫体験": 0,
+        "味覚狩り": 0,
+        "いちご狩り": 0,
+        "工場見学": 0,
+        "体験施設": 0,
+        "体験観光": 0,
+        "産業観光": 0,
+        "地産地消": 0,
+        "朝市": 0,
+        "市場": 0,
+        "農家レストラン": 0,
+        "農産物直売": 0,
+        "農村体験": 0,
+        "漁業体験": 0,
+        "伝統工芸": 0,
+        "アンテナショップ": 0,
+        "地域産品": 0,
+        "市民農園": 0,
+        "体験学習": 0,
+        "森林体験": 0,
+        "観光牧場": 0,
+        "農泊": 0,
+        "グリーンツーリズム": 0
+      },
+      "errors": []
+    },
+    "imizu_search": {
+      "source": "https://opendata.city.imizu.toyama.jp",
+      "unique": 2,
+      "counts": {
+        "直売所": 0,
+        "農産物販売": 0,
+        "物産館": 0,
+        "物産展": 0,
+        "物産センター": 0,
+        "特産品": 1,
+        "観光農園": 0,
+        "観光果樹園": 0,
+        "農業体験": 0,
+        "体験農園": 0,
+        "収穫体験": 0,
+        "味覚狩り": 0,
+        "いちご狩り": 0,
+        "工場見学": 0,
+        "体験施設": 1,
+        "体験観光": 0,
+        "産業観光": 0,
+        "地産地消": 0,
+        "朝市": 0,
+        "市場": 0,
+        "農家レストラン": 0,
+        "農産物直売": 0,
+        "農村体験": 0,
+        "漁業体験": 0,
+        "伝統工芸": 0,
+        "アンテナショップ": 0,
+        "地域産品": 0,
+        "市民農園": 0,
+        "体験学習": 0,
+        "森林体験": 0,
+        "観光牧場": 0,
+        "農泊": 0,
+        "グリーンツーリズム": 0
+      },
+      "errors": []
+    },
+    "sagamihara_search": {
+      "source": "https://opendata.city.sagamihara.kanagawa.jp",
+      "unique": 0,
+      "counts": {
+        "直売所": 0,
+        "農産物販売": 0,
+        "物産館": 0
+      },
+      "errors": [
+        [
+          "直売所",
+          "HTTP Error 403: Forbidden"
+        ],
+        [
+          "農産物販売",
+          "HTTP Error 403: Forbidden"
+        ],
+        [
+          "物産館",
+          "HTTP Error 403: Forbidden"
+        ]
+      ]
+    },
+    "eye_shimane": {
+      "source": "https://shimane-opendata.jp",
+      "resources": 2,
+      "errors": []
+    },
+    "eye_iwate": {
+      "source": "https://iwate.dataeye.jp",
+      "resources": 0,
+      "errors": []
+    },
+    "eye_miyagi": {
+      "source": "https://miyagi.dataeye.jp",
+      "resources": 0,
+      "errors": []
+    },
+    "eye_saitama": {
+      "source": "https://opendata.pref.saitama.lg.jp",
+      "resources": 0,
+      "errors": []
+    },
+    "eye_hiroshima": {
+      "source": "https://hiroshima-opendata.dataeye.jp",
+      "resources": 1,
+      "errors": []
+    },
+    "eye_okayama": {
+      "source": "https://www.okayama-opendata.jp",
+      "resources": 0,
+      "errors": []
+    }
+  },
+  "candidates": [
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-gis_kurashibosai_od-gis_farmstand",
+      "title": "GIS　農産物直売所",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-gis_kurashibosai_od-gis_farmstand",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "ZIP"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:e99ac20e-88bd-4788-9547-093a7fce0a99",
+      "title": "農産物直売所",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/e99ac20e-88bd-4788-9547-093a7fce0a99",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:c6281aa1-0d64-45b3-b9ea-e9c492ca5daf",
+      "title": "水産物直売所",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/c6281aa1-0d64-45b3-b9ea-e9c492ca5daf",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:fe4cae0e-9306-4de4-9d79-133a220574c1",
+      "title": "焼津市_O00008_工場併設直売所一覧",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/fe4cae0e-9306-4de4-9d79-133a220574c1",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:f527a0e9-b295-4bf4-acc0-77cab261a9fd",
+      "title": "農産物直売所",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/f527a0e9-b295-4bf4-acc0-77cab261a9fd",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:debcbb05-90fb-49ff-a714-04a783cf40b8",
+      "title": "島田市内農産物直売所",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/debcbb05-90fb-49ff-a714-04a783cf40b8",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0009400_00009",
+      "title": "久留米市の農産物直売所一覧",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0009400_00009",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:450006_1008",
+      "title": "農林水産物直売所一覧",
+      "dataset_url": "https://data.bodik.jp/dataset/450006_1008",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:420000_tyokubaisyo",
+      "title": "直売所一覧",
+      "dataset_url": "https://data.bodik.jp/dataset/420000_tyokubaisyo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:c6423831-0b9f-4ec3-812b-76dff72cc206",
+      "title": "農産物直売所",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/c6423831-0b9f-4ec3-812b-76dff72cc206",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:132063-057",
+      "title": "132063_東京都_府中市_府中産農産物直売所マップ（平成29年11月現在）",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/132063-057",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "CC-BY4.0",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:052035-014",
+      "title": "052035_秋田県_横手市_横手市農産物直売所",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/052035-014",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "CC-BY2.1",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:45404-003",
+      "title": "45404_宮崎県_木城町_農産物直売所",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/45404-003",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:18207-110",
+      "title": "18207_福井県_鯖江市_農産物直売所",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/18207-110",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "CC-BY-2.1",
+      "formats": [
+        "CSV",
+        "XML"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:090000_nousanbutsu-chokubai",
+      "title": "農産物直売所一覧",
+      "dataset_url": "https://data.bodik.jp/dataset/090000_nousanbutsu-chokubai",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Public Data License 1.0",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:272078_asaichityokubaijyo",
+      "title": "朝市・直売所",
+      "dataset_url": "https://data.bodik.jp/dataset/272078_asaichityokubaijyo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:092096_26277",
+      "title": "真岡市直売所",
+      "dataset_url": "https://data.bodik.jp/dataset/092096_26277",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 2.1 JP",
+      "formats": [
+        "CSV",
+        "JSON",
+        "RDF",
+        "XML"
+      ]
+    },
+    {
+      "catalog_id": "ckan.odp.jig.jp__dataset:jp-fukui-797-odp",
+      "title": "農産物直売所(福井県)",
+      "dataset_url": "https://ckan.odp.jig.jp/dataset/jp-fukui-797-odp",
+      "publisher_catalog": "ODP データカタログ",
+      "indexed_license": "CC-BY-2.1",
+      "formats": [
+        "CSV",
+        "linked RDF"
+      ]
+    },
+    {
+      "catalog_id": "www.pref.ehime.jp__opendata-catalog__dataset:4245b811-e34d-41ad-8e40-d55e7e574302",
+      "title": "（農林業センサス）市町別・農産物販売金額規模別経営体数",
+      "dataset_url": "https://www.pref.ehime.jp/opendata-catalog/dataset/2357.html",
+      "publisher_catalog": "愛媛県オープンデータ",
+      "indexed_license": null,
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "www.pref.ehime.jp__opendata-catalog__dataset:3e459d5c-c6ea-46c2-8c09-5fd02bc7d8d0",
+      "title": "（農林業センサス）市町別・農産物販売金額規模別農家数（平成27年で終了）",
+      "dataset_url": "https://www.pref.ehime.jp/opendata-catalog/dataset/dataland-180.html",
+      "publisher_catalog": "愛媛県オープンデータ",
+      "indexed_license": null,
+      "formats": [
+        "XLS",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "catalog.city.utsunomiya.tochigi.jp__dataset:nousanbutsuhanbaigakubetsunoukasuunosuii",
+      "title": "農産物販売額別農家数の推移（販売農家）",
+      "dataset_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/nousanbutsuhanbaigakubetsunoukasuunosuii",
+      "publisher_catalog": "宇都宮市オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata-nasu.opendatastack.jp__dataset:hanbaikibobetu-noukasuu-ohtawara",
+      "title": "【大田原市】農産物販売金額規模別農家数の推移(販売農家)",
+      "dataset_url": "http://opendata-nasu.opendatastack.jp/dataset/hanbaikibobetu-noukasuu-ohtawara",
+      "publisher_catalog": "OpenData 那須 | 那須地域定住自立圏オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:452025_hannbaikibokeieitaisuu_toukeisyo",
+      "title": "都城市の農産物販売金額規模別農業経営体数_統計書",
+      "dataset_url": "https://data.bodik.jp/dataset/452025_hannbaikibokeieitaisuu_toukeisyo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:452025_hannbai_toukeisyo",
+      "title": "都城市の農産物販売1位部門別農業経営体数_統計書",
+      "dataset_url": "https://data.bodik.jp/dataset/452025_hannbai_toukeisyo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:272132_toukei_5_2_4",
+      "title": "【大阪府泉佐野市】農産物販売金額１位の部門別経営体数",
+      "dataset_url": "https://data.bodik.jp/dataset/272132_toukei_5_2_4",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:272132_toukei_5_2_3",
+      "title": "【大阪府泉佐野市】農産物販売金額規模別経営体数",
+      "dataset_url": "https://data.bodik.jp/dataset/272132_toukei_5_2_3",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:census-agriculture-susono-002",
+      "title": "農産物販売金額規模別経営体数",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/census-agriculture-susono-002",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "独自利用規約",
+      "formats": [
+        "CSV",
+        "GeoJSON"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:472115_5_11_shityosonbetsu_nousanbutsu_hanbaikingaku_20200201",
+      "title": "沖縄市統計書_分野5_農業・水産業 11．市町村別農産物販売金額１位の部門別農業経営体数",
+      "dataset_url": "https://data.bodik.jp/dataset/472115_5_11_shityosonbetsu_nousanbutsu_hanbaikingaku_20200201",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:442101_public32",
+      "title": "農産物販売金額規模別経営体数",
+      "dataset_url": "https://data.bodik.jp/dataset/442101_public32",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:442101_public33",
+      "title": "農産物販売金額１位の部門別経営体数",
+      "dataset_url": "https://data.bodik.jp/dataset/442101_public33",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:142018_04_04_10",
+      "title": "【横須賀市】統計書　4.農業および水産業 農産物販売金額規模別経営体数",
+      "dataset_url": "https://data.bodik.jp/dataset/142018_04_04_10",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:472115_5_4_nousanbutsu_hanbaikingakukibobetsu_20200201",
+      "title": "沖縄市統計書_分野5_農業・水産業 4．農産物販売金額規模別 農業経営体数",
+      "dataset_url": "https://data.bodik.jp/dataset/472115_5_4_nousanbutsu_hanbaikingakukibobetsu_20200201",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t132080d3100001156",
+      "title": "(平成28年)農産物販売金額規模別経営体数",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t132080d3100001156",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "opendata.pref.tokushima.lg.jp__dataset:960d6263-25e5-4e01-bada-1582f9458c5d",
+      "title": "46 市町村・農産物販売規模別販売農家数（平成24年 徳島県統計書）",
+      "dataset_url": "https://opendata.pref.tokushima.lg.jp/dataset/89.html",
+      "publisher_catalog": "Our Open Data 徳島",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:092045-070",
+      "title": "092045_栃木県_佐野市_物産館一覧",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/092045-070",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-01450-0004956641",
+      "title": "三島町生活工芸館 (福島県建築文化省受賞) ; 子どもたちのための「ものづくり教室」 ; 三島町生活工芸品展 ; 三島町物産展",
+      "dataset_url": "https://opac.ll.chiba-u.jp/da/curator/107325/",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:16375c22-2d22-4c42-b7e3-e7bcd61e0d84",
+      "title": "特産品 その他の写真",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/16375c22-2d22-4c42-b7e3-e7bcd61e0d84",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:32206-013",
+      "title": "3220632_島根県_安来市_特産品",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/32206-013",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:092100-006",
+      "title": "092100_栃木県_大田原市_市特産品の加盟店情報等",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/092100-006",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "KML"
+      ]
+    },
+    {
+      "catalog_id": "opendata-nasu.opendatastack.jp__dataset:shisetu-tokusannhinn-kameitenn-ohtawara",
+      "title": "【大田原市】市特産品の加盟店情報等",
+      "dataset_url": "http://opendata-nasu.opendatastack.jp/dataset/shisetu-tokusannhinn-kameitenn-ohtawara",
+      "publisher_catalog": "OpenData 那須 | 那須地域定住自立圏オープンデータカタログ",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "KML"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:412015_kankounouen1",
+      "title": "佐賀市にある観光農園一覧",
+      "dataset_url": "https://data.bodik.jp/dataset/412015_kankounouen1",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "CSV",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0009400_00011",
+      "title": "農業体験受入先一覧",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0009400_00011",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:37201-019",
+      "title": "37201_香川県_高松市_農業体験施設",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/37201-019",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "TXT",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:factorytour",
+      "title": "工場見学",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/factorytour",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "クリエイティブ・コモンズ CCZero",
+      "formats": [
+        "RDF"
+      ]
+    },
+    {
+      "catalog_id": "odp-pref-tottori.tori-info.co.jp__dataset:68b95fd3-118e-49d0-8d66-f9a2b288cf53",
+      "title": "お試し定住体験施設",
+      "dataset_url": "https://odp-pref-tottori.tori-info.co.jp/dataset/1665.html",
+      "publisher_catalog": "鳥取県オープンデータ",
+      "indexed_license": null,
+      "formats": [
+        "CSV",
+        "ZIP"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:252034_shisei9",
+      "title": "産業観光（市政のあらまし　第9章）",
+      "dataset_url": "https://data.bodik.jp/dataset/252034_shisei9",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "opendata-nasu.opendatastack.jp__dataset:shisetu-onnsenn-sanngyoukankoukennsetu-siobarasisyo",
+      "title": "【那須塩原市】温泉 産業観光建設（塩原支所）",
+      "dataset_url": "http://opendata-nasu.opendatastack.jp/dataset/shisetu-onnsenn-sanngyoukankoukennsetu-siobarasisyo",
+      "publisher_catalog": "OpenData 那須 | 那須地域定住自立圏オープンデータカタログ",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "KML"
+      ]
+    },
+    {
+      "catalog_id": "opendata-nasu.opendatastack.jp__dataset:shisetu-kannkouspot-sanngyoukankoukennsetu-siobarasisyo",
+      "title": "【那須塩原市】観光スポットセレクション 産業観光建設（塩原支所）",
+      "dataset_url": "http://opendata-nasu.opendatastack.jp/dataset/shisetu-kannkouspot-sanngyoukankoukennsetu-siobarasisyo",
+      "publisher_catalog": "OpenData 那須 | 那須地域定住自立圏オープンデータカタログ",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "KML"
+      ]
+    },
+    {
+      "catalog_id": "opendata-nasu.opendatastack.jp__dataset:shisetu-kannkou-sanngyoukankoukennsetu-siobarasisyo",
+      "title": "【那須塩原市】観光施設 産業観光建設（塩原支所）",
+      "dataset_url": "http://opendata-nasu.opendatastack.jp/dataset/shisetu-kannkou-sanngyoukankoukennsetu-siobarasisyo",
+      "publisher_catalog": "OpenData 那須 | 那須地域定住自立圏オープンデータカタログ",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV",
+        "GeoJSON",
+        "KML"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-gis_kurashibosai_od-gis_chisan_inshok",
+      "title": "GIS　地産地消推進の店（飲食店）",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-gis_kurashibosai_od-gis_chisan_inshok",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "ZIP"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-gis_kurashibosai_od-gis_chisan_kouri",
+      "title": "GIS　地産地消推進の店（小売店）",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-gis_kurashibosai_od-gis_chisan_kouri",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "ZIP"
+      ]
+    },
+    {
+      "catalog_id": "catalog.city.utsunomiya.tochigi.jp__dataset:utsunomiyachisanchishousuishintenichiran",
+      "title": "うつのみや地産地消推進店一覧",
+      "dataset_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/utsunomiyachisanchishousuishintenichiran",
+      "publisher_catalog": "宇都宮市オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.data4citizen.jp__dataset:10380002",
+      "title": "あいづわかまつ地産地消推進プラン",
+      "dataset_url": "https://data.data4citizen.jp/dataset/10380002",
+      "publisher_catalog": "DATA for CITIZEN（会津若松市）",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0009400_00002",
+      "title": "地産地消推進店一覧",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0009400_00002",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:450006_1012",
+      "title": "宮崎県食育・地産地消推進計画に基づく目標の達成度",
+      "dataset_url": "https://data.bodik.jp/dataset/450006_1012",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:450006_1011",
+      "title": "宮崎県食育・地産地消推進計画に基づく事業実施状況",
+      "dataset_url": "https://data.bodik.jp/dataset/450006_1011",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:env_20170508_0206",
+      "title": "いわて発戦略的地産地消型リン資源循環システムの研究_岩手県工業技術センター_菅原　龍江_平成24年度_環境研究総合推進費終了成果報告書(K2415)",
+      "dataset_url": "https://www.data.go.jp/data/dataset/env_20170508_0206",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "HTML",
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "opendata.pref.tokushima.lg.jp__dataset:561fcb0b-4ff6-418a-adcc-0b30b88bb91f",
+      "title": "地産地消協力店一覧",
+      "dataset_url": "https://opendata.pref.tokushima.lg.jp/dataset/1549.html",
+      "publisher_catalog": "Our Open Data 徳島",
+      "indexed_license": null,
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-gis_kurashibosai_od-gis_asaichi",
+      "title": "GIS　朝市",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-gis_kurashibosai_od-gis_asaichi",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "ZIP"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.sagamihara.kanagawa.jp__dataset:asaichi",
+      "title": "朝市／野菜等販売所情報",
+      "dataset_url": "http://opendata.city.sagamihara.kanagawa.jp/dataset/asaichi",
+      "publisher_catalog": "相模原市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:68355b58-0f4e-4c5a-b6de-7f444def3cdf",
+      "title": "藤の里朝市グループ会員リスト",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/68355b58-0f4e-4c5a-b6de-7f444def3cdf",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "DOC",
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:052035-015",
+      "title": "052035_秋田県_横手市_横手市の朝市",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/052035-015",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "CC-BY2.1",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:142166-001",
+      "title": "142166_神奈川県_座間市_朝市・野菜等販売所情報",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/142166-001",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "CC-BY4.0",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:e02446bc-8c0f-46c1-9c3f-963e8bd1fa14",
+      "title": "静岡市中央卸売市場統計データ（R06月報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/e02446bc-8c0f-46c1-9c3f-963e8bd1fa14",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-h31geppo",
+      "title": "静岡市中央卸売市場統計データ（H31月報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-h31geppo",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-r02geppo",
+      "title": "静岡市中央卸売市場統計データ（R02月報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-r02geppo",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-h30geppo",
+      "title": "静岡市中央卸売市場統計データ（H30月報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-h30geppo",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "od.city.otsu.lg.jp__dataset:j5",
+      "title": "卸売市場取扱状況（大津市統計年鑑　平成29年版）",
+      "dataset_url": "http://od.city.otsu.lg.jp/dataset/j5",
+      "publisher_catalog": "大津市オープンデータカタログサイト",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-h28geppo",
+      "title": "静岡市中央卸売市場統計データ（H28月報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-h28geppo",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:1645071201",
+      "title": "静岡市中央卸売市場統計データ（R04月報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/1645071201",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-h29geppo",
+      "title": "静岡市中央卸売市場統計データ（H29月報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-h29geppo",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-h27geppo",
+      "title": "静岡市中央卸売市場統計データ（H27月報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-h27geppo",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-r03geppo",
+      "title": "静岡市中央卸売市場統計データ（R03月報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-r03geppo",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.city.utsunomiya.tochigi.jp__dataset:tyuuouorosiurisizyou_toriatukaizyoukyou",
+      "title": "中央卸売市場取扱状況",
+      "dataset_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/tyuuouorosiurisizyou_toriatukaizyoukyou",
+      "publisher_catalog": "宇都宮市オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pf-sapporo.jp__dataset:sapporo-market",
+      "title": "札幌市中央卸売市場市況統計",
+      "dataset_url": "https://ckan.pf-sapporo.jp/dataset/sapporo-market",
+      "publisher_catalog": "DATA-SMART CITY SAPPORO",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:8b89d479-06c4-4c88-9325-8c11c098c4f9",
+      "title": "青果物品目別産地別取扱高（浜松市中央卸売市場）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/8b89d479-06c4-4c88-9325-8c11c098c4f9",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:3aa2595f-8fc9-4aff-9c99-e7ea303af31c",
+      "title": "水産物品目別産地別取扱高（浜松市中央卸売市場）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/3aa2595f-8fc9-4aff-9c99-e7ea303af31c",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:24a14ecb-265c-435f-85e6-5c84e86bce90",
+      "title": "静岡市中央卸売市場統計データ（R04月報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/24a14ecb-265c-435f-85e6-5c84e86bce90",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0230",
+      "title": "平成29年青果物卸売市場調査（産地別）_3/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0230",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20191106_0028",
+      "title": "住宅市場動向調査_2018年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20191106_0028",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20140918_0428",
+      "title": "国際協力に関する調査・分析_日本食・食産業の海外市場の新規開拓支援検討調査事業(平成25年度)",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20140918_0428",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20140919_2850",
+      "title": "住宅市場動向調査_2010年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20140919_2850",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20170824_0027",
+      "title": "平成27年青果物卸売市場調査報告_3/4",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20170824_0027",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0129",
+      "title": "平成25年青果物卸売市場調査報告_2/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0129",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20220721_0057",
+      "title": "令和２年青果物卸売市場調査_産地別",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20220721_0057",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0226",
+      "title": "平成28年青果物卸売市場調査（産地別）_5/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0226",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-nendoho",
+      "title": "静岡市中央卸売市場統計データ（年度報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-nendoho",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:cao_20150903_0095",
+      "title": "市場開放問題における対日直接投資に関する調査研究報告書_平成15年度内閣府調査",
+      "dataset_url": "https://www.data.go.jp/data/dataset/cao_20150903_0095",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20190516_0004",
+      "title": "平成29年青果物卸売市場調査報告_2/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20190516_0004",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20211008_0011",
+      "title": "令和元年青果物卸売市場調査（産地別）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20211008_0011",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20170824_0026",
+      "title": "平成27年青果物卸売市場調査報告_2/4",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20170824_0026",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20200813_0081",
+      "title": "平成30年青果物卸売市場調査（産地別）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20200813_0081",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20200813_0079",
+      "title": "平成30年青果物卸売市場調査報告",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20200813_0079",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20160201_0007",
+      "title": "平成25年青果物卸売市場調査報告（産地別）1-1～1-8",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20160201_0007",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20160204_0023",
+      "title": "平成26年青果物卸売市場調査報告（産地別）2-1～2-12",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20160204_0023",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20140919_2848",
+      "title": "住宅市場動向調査_2012年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20140919_2848",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0228",
+      "title": "平成29年青果物卸売市場調査（産地別）_1/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0228",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20160204_0020",
+      "title": "平成25年青果物卸売市場調査報告（産地別）2-1～2-12",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20160204_0020",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20190201_0003",
+      "title": "平成29年青果物卸売市場調査報告_1/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20190201_0003",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0231",
+      "title": "平成29年青果物卸売市場調査（産地別）_4/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0231",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20211008_0012",
+      "title": "令和元年青果物卸売市場調査（産地別）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20211008_0012",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20170824_0028",
+      "title": "平成27年青果物卸売市場調査報告_4/4",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20170824_0028",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20150223_0034",
+      "title": "平成24年青果物卸売市場調査報告（産地別）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20150223_0034",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0123",
+      "title": "平成23年青果物卸売市場調査報告_2/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0123",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20211008_0009",
+      "title": "令和元年青果物卸売市場調査（産地別）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20211008_0009",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20211008_0013",
+      "title": "令和元年青果物卸売市場調査（産地別）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20211008_0013",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0122",
+      "title": "平成23年青果物卸売市場調査報告_1/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0122",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0224",
+      "title": "平成28年青果物卸売市場調査（産地別）_3/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0224",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20160204_0022",
+      "title": "平成26年青果物卸売市場調査報告（産地別）1-9～1-15",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20160204_0022",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0124",
+      "title": "平成23年青果物卸売市場調査報告_3/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0124",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20160204_0019",
+      "title": "平成25年青果物卸売市場調査報告（産地別）1-9～1-15",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20160204_0019",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20211008_0014",
+      "title": "令和元年青果物卸売市場調査報告",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20211008_0014",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0232",
+      "title": "平成29年青果物卸売市場調査（産地別）_5/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0232",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20200813_0080",
+      "title": "平成30年青果物卸売市場調査（産地別）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20200813_0080",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0136",
+      "title": "平成28年青果物卸売市場調査報告_3/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0136",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0133",
+      "title": "平成26年青果物卸売市場調査報告_3/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0133",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:jftc_20220422_0009",
+      "title": "公表事例において隣接市場からの競争圧力の有無について検討を行った例",
+      "dataset_url": "https://www.data.go.jp/data/dataset/jftc_20220422_0009",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00002",
+      "title": "久留米市中央卸売市場　水産物部取扱高推移",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00002",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00004",
+      "title": "久留米市中央卸売市場　水産物部統計（水産物品目別数量）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00004",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00007",
+      "title": "久留米市中央卸売市場　水産物部統計（水産物産地別金額）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00007",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00014",
+      "title": "久留米市中央卸売市場　果実部統計（果実産地別数量）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00014",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00015",
+      "title": "久留米市中央卸売市場　果実部統計（果実産地別金額）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00015",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:422029_oroshiurigaiyo",
+      "title": "卸売市場概要（佐世保市）",
+      "dataset_url": "https://data.bodik.jp/dataset/422029_oroshiurigaiyo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00006",
+      "title": "久留米市中央卸売市場　水産物部統計（水産物産地別数量）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00006",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00005",
+      "title": "久留米市中央卸売市場　水産物部統計（水産物品目別金額）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00005",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20221124_0001",
+      "title": "住宅市場動向調査_2021年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20221124_0001",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20180907_0008",
+      "title": "住宅市場動向調査_2017年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20180907_0008",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:6ab0b2c7-65eb-4ae7-8c0d-92d7216d7e03",
+      "title": "静岡市中央卸売市場統計データ（年報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/6ab0b2c7-65eb-4ae7-8c0d-92d7216d7e03",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-r05geppo",
+      "title": "静岡市中央卸売市場統計データ（R05月報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-r05geppo",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:1385f935-f469-4f6e-9a4b-f35f824f380c",
+      "title": "静岡市中央卸売市場統計データ（R03月報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/1385f935-f469-4f6e-9a4b-f35f824f380c",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:f7c7af9f-c39b-4d20-a09f-f6d07261e2d4",
+      "title": "静岡市中央卸売市場統計データ（R02月報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/f7c7af9f-c39b-4d20-a09f-f6d07261e2d4",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:6d72e807-daad-40e4-a0dd-ee9d68cd443b",
+      "title": "静岡市中央卸売市場統計データ（年度報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/6d72e807-daad-40e4-a0dd-ee9d68cd443b",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:34fc9440-6d09-4545-968b-d878fdf6a48a",
+      "title": "静岡市中央卸売市場統計データ（H31月報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/34fc9440-6d09-4545-968b-d878fdf6a48a",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:b023cea4-af1d-47b5-92b1-0d231c0a16d0",
+      "title": "静岡市中央卸売市場統計データ（H30月報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/b023cea4-af1d-47b5-92b1-0d231c0a16d0",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:cd6d2dc7-8c05-4f33-9484-5444961a65a8",
+      "title": "静岡市中央卸売市場統計データ（H29月報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/cd6d2dc7-8c05-4f33-9484-5444961a65a8",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:70de72a4-3c6a-4111-b292-85cf5646bf08",
+      "title": "静岡市中央卸売市場統計データ（H28月報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/70de72a4-3c6a-4111-b292-85cf5646bf08",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:684e73a0-f136-4e96-88ef-5d8ff1d3fd37",
+      "title": "静岡市中央卸売市場統計データ（H27月報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/684e73a0-f136-4e96-88ef-5d8ff1d3fd37",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:7fce2587-04b3-47aa-b912-fa0cb0f3e554",
+      "title": "静岡市中央卸売市場統計データ（R05月報）",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/7fce2587-04b3-47aa-b912-fa0cb0f3e554",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20170824_0025",
+      "title": "平成27年青果物卸売市場調査報告_1/4",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20170824_0025",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0128",
+      "title": "平成25年青果物卸売市場調査報告_1/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0128",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20200813_0082",
+      "title": "平成30年青果物卸売市場調査（産地別）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20200813_0082",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20211008_0015",
+      "title": "令和元年青果物卸売市場調査報告",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20211008_0015",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20190201_0004",
+      "title": "平成29年青果物卸売市場調査報告_2/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20190201_0004",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20211008_0010",
+      "title": "令和元年青果物卸売市場調査（産地別）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20211008_0010",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0132",
+      "title": "平成26年青果物卸売市場調査報告_2/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0132",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0225",
+      "title": "平成28年青果物卸売市場調査（産地別）_4/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0225",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20161206_0003",
+      "title": "住宅市場動向調査_2015年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20161206_0003",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20211007_0034",
+      "title": "住宅市場動向調査_2020年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20211007_0034",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0227",
+      "title": "平成28年青果物卸売市場調査（産地別）_6/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0227",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0229",
+      "title": "平成29年青果物卸売市場調査（産地別）_2/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0229",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20160204_0021",
+      "title": "平成26年青果物卸売市場調査報告（産地別）1-1～1-8",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20160204_0021",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20190201_0005",
+      "title": "平成29年青果物卸売市場調査報告_3/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20190201_0005",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0223",
+      "title": "平成28年青果物卸売市場調査（産地別）_2/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0223",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20170824_0023",
+      "title": "平成27年青果物卸売市場調査報告（産地別）_1/2",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20170824_0023",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20220721_0061",
+      "title": "令和２年青果物卸売市場調査_産地別",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20220721_0061",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20140919_2849",
+      "title": "住宅市場動向調査_2011年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20140919_2849",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20220721_0059",
+      "title": "令和２年青果物卸売市場調査_産地別",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20220721_0059",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20161206_0002",
+      "title": "住宅市場動向調査_2014年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20161206_0002",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20170902_0015",
+      "title": "住宅市場動向調査_2016年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20170902_0015",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20200608_0006",
+      "title": "住宅市場動向調査_2019年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20200608_0006",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:mlit_20161206_0001",
+      "title": "住宅市場動向調査_2013年度",
+      "dataset_url": "https://www.data.go.jp/data/dataset/mlit_20161206_0001",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20200813_0083",
+      "title": "平成30年青果物卸売市場調査（産地別）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20200813_0083",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0222",
+      "title": "平成28年青果物卸売市場調査（産地別）_1/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0222",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20200813_0078",
+      "title": "平成30年青果物卸売市場調査報告",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20200813_0078",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20220721_0058",
+      "title": "令和２年青果物卸売市場調査_産地別",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20220721_0058",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0127",
+      "title": "平成24年青果物卸売市場調査報告_3/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0127",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0233",
+      "title": "平成29年青果物卸売市場調査（産地別）_6/6",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0233",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0131",
+      "title": "平成26年青果物卸売市場調査報告_1/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0131",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0125",
+      "title": "平成24年青果物卸売市場調査報告_1/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0125",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20170824_0024",
+      "title": "平成27年青果物卸売市場調査報告（産地別）_2/2",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20170824_0024",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0130",
+      "title": "平成25年青果物卸売市場調査報告_3/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0130",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20220721_0056",
+      "title": "令和２年青果物卸売市場調査_産地別",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20220721_0056",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0135",
+      "title": "平成28年青果物卸売市場調査報告_2/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0135",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20220721_0060",
+      "title": "令和２年青果物卸売市場調査_産地別",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20220721_0060",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0126",
+      "title": "平成24年青果物卸売市場調査報告_2/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0126",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20200813_0077",
+      "title": "平成30年青果物卸売市場調査報告",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20200813_0077",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20180911_0134",
+      "title": "平成28年青果物卸売市場調査報告_1/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20180911_0134",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20190516_0005",
+      "title": "平成29年青果物卸売市場調査報告_3/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20190516_0005",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20190516_0003",
+      "title": "平成29年青果物卸売市場調査報告_1/3",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20190516_0003",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20221226_0129",
+      "title": "令和３年青果物卸売市場調査報告",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20221226_0129",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20220831_0128",
+      "title": "令和３年青果物卸売市場調査報告（産地別）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20220831_0128",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20220318_0080",
+      "title": "令和２年青果物卸売市場調査報告",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20220318_0080",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:aist_shape_201",
+      "title": "地質図　大屋市場（Shapefile）",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/aist_shape_201",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "政府標準利用規約",
+      "formats": [
+        "SHP"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:37201-017",
+      "title": "37201_香川県_高松市_市場等",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/37201-017",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "TXT",
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:aist_tiff_835",
+      "title": "地質図　大屋市場（GeoTIFF、KMZ）",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/aist_tiff_835",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "政府標準利用規約",
+      "formats": [
+        "ZIP"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:tyuuouorosiuriichiba_nenpou",
+      "title": "宮崎市中央卸売市場　令和５年度市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/tyuuouorosiuriichiba_nenpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:clb_20220509_0013",
+      "title": "市場価格調査を目的とした参考見積提供依頼",
+      "dataset_url": "https://www.data.go.jp/data/dataset/clb_20220509_0013",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_h27sengyoshijounennpou",
+      "title": "福岡市　平成２７年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_h27sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_h28sengyoshijounennpou",
+      "title": "福岡市　平成２８年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_h28sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r04sengyoshijounennpou",
+      "title": "福岡市　令和４年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r04sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r02sengyoshijounennpou",
+      "title": "福岡市　令和２年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r02sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r01sengyoshijounennpou",
+      "title": "福岡市　令和元年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r01sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_h30sengyoshijounennpou",
+      "title": "福岡市　平成３０年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_h30sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_h29sengyoshijounennpou",
+      "title": "福岡市　平成２９年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_h29sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_h23sengyoshijounennpou",
+      "title": "福岡市　平成２３年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_h23sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_h24sengyoshijounennpou",
+      "title": "福岡市　平成２４年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_h24sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_h25sengyoshijounennpou",
+      "title": "福岡市　平成２５年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_h25sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_h26sengyoshijounennpou",
+      "title": "福岡市　平成２６年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_h26sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-r06geppo",
+      "title": "静岡市中央卸売市場統計データ（R06月報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-r06geppo",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-nenpo",
+      "title": "静岡市中央卸売市場統計データ（年報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-nenpo",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r05sengyoshijounennpou",
+      "title": "福岡市　令和５年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r05sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_29seikashijounennpou",
+      "title": "福岡市　平成２９年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_29seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_29syokunikushijounennpou",
+      "title": "福岡市　平成２９年度食肉市場（食肉部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_29syokunikushijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_30syokunikushijounennpou",
+      "title": "福岡市　平成３０年度食肉市場（食肉部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_30syokunikushijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_30seikashijounennpou",
+      "title": "福岡市　平成３０年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_30seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r01seikashijounennpou",
+      "title": "福岡市　令和元年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r01seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r1syokunikushijounennpou",
+      "title": "福岡市　令和元年度食肉市場（食肉部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r1syokunikushijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r02seikashijounennpou",
+      "title": "福岡市　令和２年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r02seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r2syokunikushijounennpou",
+      "title": "福岡市　令和２年度 食肉市場（食肉部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r2syokunikushijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r3syokunikushijounennpou",
+      "title": "福岡市　令和３年度 食肉市場（食肉部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r3syokunikushijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r4syokunikushijounennpou",
+      "title": "福岡市　令和４年度 食肉市場（食肉部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r4syokunikushijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r04seikashijounennpou",
+      "title": "福岡市　令和４年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r04seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r03seikashijounennpou",
+      "title": "福岡市　令和３年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r03seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_23seikashijounennpou",
+      "title": "福岡市　平成２３年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_23seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_24seikashijounennpou",
+      "title": "福岡市　平成２４年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_24seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_25seikashijounennpou",
+      "title": "福岡市　平成２５年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_25seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_26seikashijounennpou",
+      "title": "福岡市　平成２６年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_26seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_27seikashijounennpou",
+      "title": "福岡市　平成２７年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_27seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_28seikashijounennpou",
+      "title": "福岡市　平成２８年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_28seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r5shokunikushijounennpou",
+      "title": "福岡市　令和５年度食肉市場（食肉部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r5shokunikushijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:maff_20230228_0206",
+      "title": "青果物卸売市場調査長期累年",
+      "dataset_url": "https://www.data.go.jp/data/dataset/maff_20230228_0206",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r03sengyoshijounennpou",
+      "title": "福岡市　令和３年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r03sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:j5",
+      "title": "卸売市場取扱状況（大津市統計年鑑　平成29年版）",
+      "dataset_url": "https://data.bodik.jp/dataset/j5",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-h29geppo",
+      "title": "静岡市中央卸売市場統計データ（H29月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-h29geppo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-h30geppo",
+      "title": "静岡市中央卸売市場統計データ（H30月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-h30geppo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-h31geppo",
+      "title": "静岡市中央卸売市場統計データ（H31月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-h31geppo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-r02geppo",
+      "title": "静岡市中央卸売市場統計データ（R02月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-r02geppo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-r03geppo",
+      "title": "静岡市中央卸売市場統計データ（R03月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-r03geppo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_1645071201",
+      "title": "静岡市中央卸売市場統計データ（R04月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_1645071201",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-r05geppo",
+      "title": "静岡市中央卸売市場統計データ（R05月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-r05geppo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-h28geppo",
+      "title": "静岡市中央卸売市場統計データ（H28月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-h28geppo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:452025_itiba_toukeisyo",
+      "title": "都城市公設地方卸売市場部別取扱高_統計書",
+      "dataset_url": "https://data.bodik.jp/dataset/452025_itiba_toukeisyo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-r06geppo",
+      "title": "静岡市中央卸売市場統計データ（R06月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-r06geppo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:142018_04_08_07",
+      "title": "【横須賀市】統計書　8.物価および家計 魚市場入荷状況",
+      "dataset_url": "https://data.bodik.jp/dataset/142018_04_08_07",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:142018_04_08_06",
+      "title": "【横須賀市】統計書　8.物価および家計 青果物市場入荷状況",
+      "dataset_url": "https://data.bodik.jp/dataset/142018_04_08_06",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "dataset.city.shizuoka.jp__dataset:tokei-r07geppo",
+      "title": "静岡市中央卸売市場統計データ（R07月報）",
+      "dataset_url": "http://dataset.city.shizuoka.jp/dataset/tokei-r07geppo",
+      "publisher_catalog": "静岡市オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:400009_oroshiurisijyouseibikeikaku",
+      "title": "福岡県　卸売市場整備計画",
+      "dataset_url": "https://data.bodik.jp/dataset/400009_oroshiurisijyouseibikeikaku",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": []
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:260002_tokeisyo0806",
+      "title": "【京都府】品目別、市場別輸入状況(直輸入)",
+      "dataset_url": "https://data.bodik.jp/dataset/260002_tokeisyo0806",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "CSV",
+        "RDF",
+        "XLS",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:260002_tokeisyo0809",
+      "title": "【京都府】京都市中央卸売市場(第一市場)の取扱高",
+      "dataset_url": "https://data.bodik.jp/dataset/260002_tokeisyo0809",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "CSV",
+        "RDF",
+        "XLS",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:260002_tokeisyo0808",
+      "title": "【京都府】京都市中央卸売市場(第一市場)の月別、都道府県別取扱高",
+      "dataset_url": "https://data.bodik.jp/dataset/260002_tokeisyo0808",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "CSV",
+        "RDF",
+        "XLS",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r06seikashijounennpou",
+      "title": "福岡市　令和６年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r06seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r05seikashijounennpou",
+      "title": "福岡市　令和５年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r05seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307__r06sengyoshijounennpou",
+      "title": "福岡市　令和６年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307__r06sengyoshijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r6shokunikushijyounennpou",
+      "title": "福岡市　令和６年度食肉市場（食肉部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r6shokunikushijyounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:440001_oroshiurishijo",
+      "title": "地方卸売市場の認定一覧",
+      "dataset_url": "https://data.bodik.jp/dataset/440001_oroshiurishijo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-r07geppo",
+      "title": "静岡市中央卸売市場統計データ（R07月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-r07geppo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:452017_15sijyo_012",
+      "title": "宮崎市中央卸売市場　令和元年度市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/452017_15sijyo_012",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "XLS",
+        "XLSM",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:452017_15sijyo_015",
+      "title": "宮崎市中央卸売市場　令和３年度市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/452017_15sijyo_015",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "XLSM",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:452017_15sijyo_017",
+      "title": "宮崎市中央卸売市場　令和5年度市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/452017_15sijyo_017",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "XLSM",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:452017_15sijyo_016",
+      "title": "宮崎市中央卸売市場　令和４年度市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/452017_15sijyo_016",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "XLSM",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:452017_15sijyo_014",
+      "title": "宮崎市中央卸売市場　令和２年度市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/452017_15sijyo_014",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "XLSM",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "gifu-opendata.pref.gifu.lg.jp__dataset:c11657-093",
+      "title": "道路台帳附図（市場池田線）",
+      "dataset_url": "https://gifu-opendata.pref.gifu.lg.jp/dataset/c11657-093",
+      "publisher_catalog": "OPEN DATA カタログサイト 岐阜県",
+      "indexed_license": "cc-by-nc-4.0",
+      "formats": []
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibageppou_odichibageppou202601",
+      "title": "2026年1月分　中央卸売市場月報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibageppou_odichibageppou202601",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibageppou_odichibageppou202602",
+      "title": "2026年2月分　中央卸売市場月報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibageppou_odichibageppou202602",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibageppou_odichibageppou202603",
+      "title": "2026年3月分　中央卸売市場月報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibageppou_odichibageppou202603",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:260002_tokeisyo0805",
+      "title": "【京都府】品目別、市場別輸出状況(直輸出)",
+      "dataset_url": "https://data.bodik.jp/dataset/260002_tokeisyo0805",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "CSV",
+        "RDF",
+        "XLS",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "catalog-data.city.kanazawa.ishikawa.jp__dataset:kanazawa_market_products_by_origin_annual",
+      "title": "金沢市 金沢市中央卸売市場_品目別産地別年別取扱高",
+      "dataset_url": "https://catalog-data.city.kanazawa.ishikawa.jp/dataset/kanazawa_market_products_by_origin_annual",
+      "publisher_catalog": "金沢市オープンデータカタログ",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibageppou_odichibageppou202604",
+      "title": "2026年4月分　中央卸売市場月報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibageppou_odichibageppou202604",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibageppou_odichibageppou202606",
+      "title": "2026年6月分　中央卸売市場月報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibageppou_odichibageppou202606",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.data4citizen.jp__dataset:10060119",
+      "title": "【市勢統計データ】公設地方卸売市場取扱状況",
+      "dataset_url": "https://data.data4citizen.jp/dataset/10060119",
+      "publisher_catalog": "DATA for CITIZEN（会津若松市）",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-h27geppo",
+      "title": "静岡市中央卸売市場統計データ（H27月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-h27geppo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-nendoho",
+      "title": "静岡市中央卸売市場統計データ（年度報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-nendoho",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-nenpo",
+      "title": "静岡市中央卸売市場統計データ（年報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-nenpo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibageppou_odichibageppou202605",
+      "title": "2026年5月分　中央卸売市場月報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibageppou_odichibageppou202605",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pf-sapporo.jp__dataset:kiyaku",
+      "title": "さっぽろ圏データ取引市場利用規約",
+      "dataset_url": "https://ckan.pf-sapporo.jp/dataset/kiyaku",
+      "publisher_catalog": "DATA-SMART CITY SAPPORO",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r07seikashijounennpou",
+      "title": "福岡市　令和７年　青果市場（青果部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r07seikashijounennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibageppou_odichibageppou202607",
+      "title": "2026年7月分　中央卸売市場月報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibageppou_odichibageppou202607",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201705",
+      "title": "平成２９年５月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201705",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201707",
+      "title": "平成２９年７月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201707",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201610",
+      "title": "平成２８年１０月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201610",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201701",
+      "title": "平成２９年１月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201701",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201703",
+      "title": "平成２９年３月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201703",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201608",
+      "title": "平成２８年８月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201608",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201702",
+      "title": "平成２９年２月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201702",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201500",
+      "title": "平成２７年 市場年報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201500",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201706",
+      "title": "平成２９年６月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201706",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201609",
+      "title": "平成２８年９月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201609",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201400",
+      "title": "平成２６年 市場年報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201400",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201611",
+      "title": "平成２８年１１月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201611",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201612",
+      "title": "平成２８年１２月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201612",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201600",
+      "title": "平成２８年 市場年報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201600",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.city.yokohama.lg.jp__dataset:keizai_201704",
+      "title": "平成２９年４月 市場月報",
+      "dataset_url": "https://data.city.yokohama.lg.jp/dataset/keizai_201704",
+      "publisher_catalog": "横浜市オープンデータポータル",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "XLS"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:442011_market_handling",
+      "title": "公設地方卸売市場商品取扱状況",
+      "dataset_url": "https://data.bodik.jp/dataset/442011_market_handling",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "XLS",
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r7shokunikunennpou",
+      "title": "令和７年度　食肉市場（食肉部）年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r7shokunikunennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00003",
+      "title": "久留米市中央卸売市場　青果部取扱高推移",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00003",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00001",
+      "title": "久留米市中央卸売市場　総取扱高推移",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00001",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00012",
+      "title": "久留米市中央卸売市場　果実部統計（果実品目別数量）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00012",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00013",
+      "title": "久留米市中央卸売市場　果実部統計（果実品目別金額）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00013",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:b0dc53ee-2072-44c2-91b4-5e4472b11f30",
+      "title": "静岡市中央卸売市場統計データ（R07月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/b0dc53ee-2072-44c2-91b4-5e4472b11f30",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:c2df76d2-6012-4e47-a17c-61c9517347a3",
+      "title": "静岡市中央卸売市場統計データ（H29月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/c2df76d2-6012-4e47-a17c-61c9517347a3",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:9380c28b-be7f-48ea-944b-905395a46786",
+      "title": "福岡市　令和５年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/9380c28b-be7f-48ea-944b-905395a46786",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:6adfbb54-4cfc-45b1-92f9-c844209b6e9a",
+      "title": "福岡市　令和６年度食肉市場（食肉部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/6adfbb54-4cfc-45b1-92f9-c844209b6e9a",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:4990d90e-975a-4025-a9e2-23af36b95a68",
+      "title": "福岡市　令和５年度食肉市場（食肉部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/4990d90e-975a-4025-a9e2-23af36b95a68",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:98b707b7-ee88-4d29-84bf-b38e524d22ec",
+      "title": "福岡市　令和元年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/98b707b7-ee88-4d29-84bf-b38e524d22ec",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:7f84cb43-f8fe-4ecd-9719-b51e94be113a",
+      "title": "福岡市　平成２５年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/7f84cb43-f8fe-4ecd-9719-b51e94be113a",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:c6539305-da44-4264-9f77-3948befa6249",
+      "title": "福岡市　平成２９年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/c6539305-da44-4264-9f77-3948befa6249",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:3c96fc21-7a5f-4fb7-bd68-7a8b1274047d",
+      "title": "福岡市　令和４年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/3c96fc21-7a5f-4fb7-bd68-7a8b1274047d",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:91096ff9-67da-452e-8850-fc7873782d1a",
+      "title": "福岡市　平成３０年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/91096ff9-67da-452e-8850-fc7873782d1a",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:aa75c4c7-fffc-411f-878f-60b5056fcaaa",
+      "title": "福岡市　平成２４年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/aa75c4c7-fffc-411f-878f-60b5056fcaaa",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:02049c38-81c3-4bf8-b9ca-221bfc7452e3",
+      "title": "福岡市　平成３０年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/02049c38-81c3-4bf8-b9ca-221bfc7452e3",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:ddc505a8-a922-49c1-b1e8-10e982f03c4c",
+      "title": "福岡市　平成２５年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/ddc505a8-a922-49c1-b1e8-10e982f03c4c",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:866713bc-6e9d-4064-80d7-ee63bdb46c28",
+      "title": "福岡市　令和３年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/866713bc-6e9d-4064-80d7-ee63bdb46c28",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:594db904-3603-4a00-af04-95a41b260e61",
+      "title": "福岡市　令和６年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/594db904-3603-4a00-af04-95a41b260e61",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:e22d999a-e29b-492c-a4e7-233068043f5b",
+      "title": "福岡市　平成３０年度食肉市場（食肉部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/e22d999a-e29b-492c-a4e7-233068043f5b",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:092d8b29-280a-420f-9dc3-5369d2dc1f08",
+      "title": "福岡市　令和３年度 食肉市場（食肉部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/092d8b29-280a-420f-9dc3-5369d2dc1f08",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:0a459a80-03f5-4bbe-8e73-351b99542228",
+      "title": "福岡市　平成２３年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/0a459a80-03f5-4bbe-8e73-351b99542228",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:9e02cba0-34c5-4d12-a7b1-72f5f4f2cb61",
+      "title": "福岡市　令和３年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/9e02cba0-34c5-4d12-a7b1-72f5f4f2cb61",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:6dbe30f4-679d-4570-897a-7ade83b234bc",
+      "title": "福岡市　平成２３年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/6dbe30f4-679d-4570-897a-7ade83b234bc",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:d726fb97-e54d-4455-9fc2-169902a01a52",
+      "title": "福岡市　令和４年度 食肉市場（食肉部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/d726fb97-e54d-4455-9fc2-169902a01a52",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:32e94095-7bcc-4d6e-bc9d-b8967c72dafd",
+      "title": "福岡市　平成２４年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/32e94095-7bcc-4d6e-bc9d-b8967c72dafd",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:3cd6dc5e-80ee-4055-bb7d-758963c2ace5",
+      "title": "福岡市　平成２７年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/3cd6dc5e-80ee-4055-bb7d-758963c2ace5",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:7575037d-2ca5-465c-99d4-aefd5e34152e",
+      "title": "福岡市　令和４年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/7575037d-2ca5-465c-99d4-aefd5e34152e",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:55eda02d-d6ac-4384-a39a-a6c2453996ae",
+      "title": "福岡市　平成２６年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/55eda02d-d6ac-4384-a39a-a6c2453996ae",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:83588341-a445-4ff6-879d-6a198b535bb8",
+      "title": "福岡市　平成２８年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/83588341-a445-4ff6-879d-6a198b535bb8",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:830ed324-1a77-4e0f-b0b9-771a6da20028",
+      "title": "福岡市　令和７年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/830ed324-1a77-4e0f-b0b9-771a6da20028",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:b52b6954-5d56-4474-9cf9-51c01759438e",
+      "title": "福岡市　平成２７年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/b52b6954-5d56-4474-9cf9-51c01759438e",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:f6cb46de-23a7-4bea-88dc-108824007fa1",
+      "title": "福岡市　平成２６年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/f6cb46de-23a7-4bea-88dc-108824007fa1",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:0db23754-8bbb-4708-b554-a590bec7f8ae",
+      "title": "福岡市　令和２年度　鮮魚市場年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/0db23754-8bbb-4708-b554-a590bec7f8ae",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:25ee728d-5f53-4550-9e5d-07623f5c3a83",
+      "title": "静岡市中央卸売市場統計データ（年報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/25ee728d-5f53-4550-9e5d-07623f5c3a83",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:6d60a9bb-29e0-4108-8ed9-a488bb85fc0f",
+      "title": "福岡市　平成２８年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/6d60a9bb-29e0-4108-8ed9-a488bb85fc0f",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00011",
+      "title": "久留米市中央卸売市場　野菜部統計（野菜産地別金額）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00011",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00008",
+      "title": "久留米市中央卸売市場　野菜部統計（野菜品目別数量）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00008",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00009",
+      "title": "久留米市中央卸売市場　野菜部統計（野菜品目別金額）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00009",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:402036_0000400_00010",
+      "title": "久留米市中央卸売市場　野菜部統計（野菜産地別数量）",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0000400_00010",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibageppou_odichibagepou202608",
+      "title": "2026年8月分　中央卸売市場月報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibageppou_odichibagepou202608",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibageppou_odichbageppou202609",
+      "title": "2026年9月分　中央卸売市場月報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibageppou_odichbageppou202609",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:e6c9de8f-6c69-4622-a8b2-2c098b0f821e",
+      "title": "福岡市　令和５年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/e6c9de8f-6c69-4622-a8b2-2c098b0f821e",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-07465-0005596178",
+      "title": "図解　新しい市場メカニズム",
+      "dataset_url": "https://doi.org/10.57405/iges-3204",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005716967",
+      "title": "全国市場：日本帝国第十統計年鑑 (明治24) 表103",
+      "dataset_url": "https://d-repo.ier.hit-u.ac.jp/records/2031606",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005943516",
+      "title": "家畜市場ニ於ケル家畜ノ交易 (全国) 自大正5年至大正9年：日本帝国統計年鑑 (大正11年) 表70",
+      "dataset_url": "https://doi.org/10.50914/0002015246",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005604240",
+      "title": "産業別純国内生産（市場価格表示，1934～1936年価格，1885～1940年）：長期経済統計　国民所得　第24表",
+      "dataset_url": "https://d-repo.ier.hit-u.ac.jp/records/2019477",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000007",
+      "title": "行政情報_市場別取扱品目一覧",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000007",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000027",
+      "title": "東京都卸売市場審議会_東京都卸売市場整備計画（第9次）（本文） （790.9KB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000027",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000033",
+      "title": "東京都卸売市場日報（2025年度）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000033",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000003",
+      "title": "「第4回　市場使用料あり方検討委員会」の報告について_付属資料 （1MB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000003",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000000588",
+      "title": "東京都統計年鑑　平成28年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000588",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d0000000012",
+      "title": "東京都卸売市場日報（2023年度）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d0000000012",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000000753",
+      "title": "東京都統計年鑑　令和4年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000753",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000000611",
+      "title": "東京都統計年鑑　平成29年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000611",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d0000000004",
+      "title": "東京都卸売市場日報（2021年度）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d0000000004",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000000473",
+      "title": "東京都統計年鑑　平成23年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000473",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000000730",
+      "title": "東京都統計年鑑　平成22年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000730",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000001156",
+      "title": "東京都統計年鑑　令和6年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000001156",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000010",
+      "title": "平成26年度市場流通推計調査_本編 （5.3MB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000010",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000028",
+      "title": "東京都卸売市場審議会_（6）資料２　東京都卸売市場整備計画（第10次） （3.4MB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000028",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d0000000003",
+      "title": "東京都卸売市場日報（2020年度）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d0000000003",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000000707",
+      "title": "東京都統計年鑑　平成21年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000707",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000008",
+      "title": "平成21年度市場流通推計調査_前編（P1-50） （1.2MB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000008",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000005",
+      "title": "東京都卸売市場審議会_（6）資料２　東京都卸売市場整備計画（第10次） （3.4MB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000005",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d0000000866",
+      "title": "東京都統計年鑑　令和2年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d0000000866",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000000565",
+      "title": "東京都統計年鑑　平成27年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000565",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000029",
+      "title": "東京都中央卸売市場取引業務運営協議会_報告事項 （352.2KB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000029",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d0000000005",
+      "title": "東京都卸売市場日報（2022年度）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d0000000005",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000034",
+      "title": "東京都卸売市場日報（2026年度）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000034",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d0000000131",
+      "title": "東京都統計年鑑　平成31・令和元年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d0000000131",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibageppou_odichibageppou202610",
+      "title": "2026年10月分　中央卸売市場月報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibageppou_odichibageppou202610",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000000634",
+      "title": "東京都統計年鑑　令和3年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000634",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000004",
+      "title": "教えて！市場のこと_質問3 市場で多く売られている魚のベスト１０は？",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000004",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:221007_tokei-r08geppo",
+      "title": "静岡市中央卸売市場統計データ（R08月報）",
+      "dataset_url": "https://data.bodik.jp/dataset/221007_tokei-r08geppo",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.pref.tokushima.lg.jp__dataset:a52dbeb3-07a4-4c5a-b331-869e453b7823",
+      "title": "63 徳島市中央卸売市場の野菜の卸売数量・価額及び価格（平成24年 徳島県統計書）",
+      "dataset_url": "https://opendata.pref.tokushima.lg.jp/dataset/106.html",
+      "publisher_catalog": "Our Open Data 徳島",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000000542",
+      "title": "東京都統計年鑑　平成26年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000542",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d1900000027",
+      "title": "東京都統計年鑑　平成30年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d1900000027",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000009",
+      "title": "平成21年度市場流通推計調査_後編（P51-171） （1.5MB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000009",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000000519",
+      "title": "東京都統計年鑑　平成25年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000519",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000000496",
+      "title": "東京都統計年鑑　平成24年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000000496",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000026",
+      "title": "東京都卸売市場審議会_東京都卸売整備基本方針（答申）（本文） （1.6MB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000026",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000001",
+      "title": "市場使用料あり方検討委員会_市場使用料あり方検討委員会　第4回　委員会資料_資料1-2：付属資料 （1MB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000001",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000031",
+      "title": "行政情報_市場に関係する人達",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000031",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000011",
+      "title": "平成27年度東京都中央卸売市場卸売業者総合財務諸表_一括ダウンロード版 （1013.1KB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000011",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000032",
+      "title": "東京都卸売市場日報（2024年度）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000032",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000006",
+      "title": "環境白書2008_市場環境白書2008 （886.3KB）",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000006",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000013d2000000023",
+      "title": "行政情報_市場別関係業者数",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000013d2000000023",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t000003d2000001021",
+      "title": "東京都統計年鑑　令和5年　10　卸売市場取引",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t000003d2000001021",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:7ebd7d31-9285-4870-aa14-5da5b3799efc",
+      "title": "静岡市中央卸売市場統計データ（R02月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/7ebd7d31-9285-4870-aa14-5da5b3799efc",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:146d353a-e356-4fd9-a3d7-af82fc6f9c0a",
+      "title": "静岡市中央卸売市場統計データ（R04月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/146d353a-e356-4fd9-a3d7-af82fc6f9c0a",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:68870684-8b36-4b2d-9cb0-5c03b155d3ad",
+      "title": "静岡市中央卸売市場統計データ（H27月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/68870684-8b36-4b2d-9cb0-5c03b155d3ad",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:b86ac592-9d96-4a6d-9296-b075ef1a476a",
+      "title": "令和７年度　食肉市場（食肉部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/b86ac592-9d96-4a6d-9296-b075ef1a476a",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:b31d6007-2428-42f5-93d4-a417a8ed398d",
+      "title": "福岡市　令和２年度 食肉市場（食肉部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/b31d6007-2428-42f5-93d4-a417a8ed398d",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:2eaecdb7-8cf1-4027-be1c-c7e477899f16",
+      "title": "福岡市　令和元年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/2eaecdb7-8cf1-4027-be1c-c7e477899f16",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:fbfd6587-e9f3-4f29-9299-a6c3e0baa960",
+      "title": "静岡市中央卸売市場統計データ（H31月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/fbfd6587-e9f3-4f29-9299-a6c3e0baa960",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:1b774c00-868c-4a4f-92ad-99e3aa81c5d1",
+      "title": "静岡市中央卸売市場統計データ（H30月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/1b774c00-868c-4a4f-92ad-99e3aa81c5d1",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibageppou_odichibageppou202611",
+      "title": "2026年11月分　中央卸売市場月報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibageppou_odichibageppou202611",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:00ed4311-4c67-4eff-b950-b94aabd0cf30",
+      "title": "福岡市　令和元年度食肉市場（食肉部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/00ed4311-4c67-4eff-b950-b94aabd0cf30",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:401307_r7senngyonennpou",
+      "title": "福岡市　令和７年度　鮮魚市場年報",
+      "dataset_url": "https://data.bodik.jp/dataset/401307_r7senngyonennpou",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004876185",
+      "title": "播磨国  市場村  諸荷物駄賃預切手  銭5匁",
+      "dataset_url": "http://hdl.handle.net/2065/00079506",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0003975606",
+      "title": "播磨国  山崎藩札  市場商用融通手形  銭3分",
+      "dataset_url": "http://hdl.handle.net/2065/00060624",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0005353255",
+      "title": "備中国  池田氏（井原）  井原市場交易通用手形  1匁預",
+      "dataset_url": "http://hdl.handle.net/2065/00087826",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004405945",
+      "title": "大和国  宇陀古市場  札5分",
+      "dataset_url": "http://hdl.handle.net/2065/00066578",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0003975609",
+      "title": "播磨国  山崎藩札  市場商用手形  銭5厘",
+      "dataset_url": "http://hdl.handle.net/2065/00060627",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005943854",
+      "title": "家畜市場ニ於ケル家畜ノ交易 (全国) 自大正5年至大正10年：日本帝国統計年鑑 (大正12年) 表71",
+      "dataset_url": "https://doi.org/10.50914/0002015913",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004876186",
+      "title": "播磨国  市場村  諸荷物駄賃預切手  銭5匁",
+      "dataset_url": "http://hdl.handle.net/2065/00079507",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0005353259",
+      "title": "備中国  池田氏（井原）  井原市場交易通用手形  3分預",
+      "dataset_url": "http://hdl.handle.net/2065/00087830",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005415902",
+      "title": "市場 (総数) 自大正2年至同4年：日本帝国第三十六統計年鑑 (大正6年) 表633",
+      "dataset_url": "https://doi.org/10.50914/0002012309",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005717459",
+      "title": "全国市場：日本帝国第九統計年鑑 (明治23) 表83",
+      "dataset_url": "https://d-repo.ier.hit-u.ac.jp/records/2032099",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005175301",
+      "title": "物価 (公設市場小売) (昭和2-6年) : 日本帝国統計年鑑 50 (昭和6年) 表97B",
+      "dataset_url": "https://doi.org/10.50914/0002005267",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004876181",
+      "title": "播磨国  市場村  米価金1朱",
+      "dataset_url": "http://hdl.handle.net/2065/00079502",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005942841",
+      "title": "市場 (総数) 自明治45年大正元年至大正6年：日本帝国第三十八統計年鑑 (大正8年) 表641",
+      "dataset_url": "https://doi.org/10.50914/0002013804",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0003975608",
+      "title": "播磨国  山崎藩札  市場商用融通手形  銭2分",
+      "dataset_url": "http://hdl.handle.net/2065/00060626",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005944787",
+      "title": "家畜市場ニ於ケル家畜ノ交易 (全国) 自大正6年至同13年：日本帝国統計年鑑 (昭和元年) 表71",
+      "dataset_url": "https://doi.org/10.50914/0002017974",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004876182",
+      "title": "播磨国  市場村  米価金1朱",
+      "dataset_url": "http://hdl.handle.net/2065/00079503",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005028909",
+      "title": "物価 (公設市場小売) (昭和7-11年) : 日本帝国統計年鑑 55 (昭和11年) 表102B",
+      "dataset_url": "https://doi.org/10.50914/0002002008",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-02613-0003017520",
+      "title": "楽天市場データ",
+      "dataset_url": "https://doi.org/10.32130/idr.2.1",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005503862",
+      "title": "市場 (総数、地方別)  自明治44年至大正2年：日本帝国第三十四統計年鑑 (大正4年) 表711",
+      "dataset_url": "https://doi.org/10.50914/0002010523",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005943808",
+      "title": "市場 (総数) 自大正5年至大正9年：日本帝国統計年鑑 (大正11年) 表630",
+      "dataset_url": "https://doi.org/10.50914/0002015806",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004876187",
+      "title": "播磨国  市場村  市場商用融通手形  銭3分",
+      "dataset_url": "http://hdl.handle.net/2065/00079508",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005942535",
+      "title": "市場 (総数) 自明治45年大正元年至大正5年：日本帝国第三十七統計年鑑 (大正7年) 表636",
+      "dataset_url": "https://doi.org/10.50914/0002013127",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0005353257",
+      "title": "備中国  池田氏（井原）  井原市場交易通用手形  1匁預",
+      "dataset_url": "http://hdl.handle.net/2065/00087828",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005604222",
+      "title": "産業別純国内生産（市場価格表示，当年価格,1885～1940年）：長期経済統計　国民所得　第9表",
+      "dataset_url": "https://d-repo.ier.hit-u.ac.jp/records/2019459",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005943231",
+      "title": "家畜市場ニ於ケル家畜ノ交易 (全国) 自大正4年至大正8年：日本帝国第四十統計年鑑 (大正10年) 表68",
+      "dataset_url": "https://doi.org/10.50914/0002014584",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005945117",
+      "title": "家畜市場ニ於ケル家畜ノ交易 (全国) 自大正5年至同14年：日本帝国統計年鑑 (昭和2年) 表71",
+      "dataset_url": "https://doi.org/10.50914/0002018693",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0005353261",
+      "title": "備中国  池田氏（井原）  井原市場交易通用手形  2分預",
+      "dataset_url": "http://hdl.handle.net/2065/00087832",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0007393168",
+      "title": "家畜市場 (昭和5年, 11年, 15年-17年) : 日本統計年鑑 1 (昭和24年) 表134",
+      "dataset_url": "https://doi.org/10.50914/0002035957",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibanenpou_odichibanenppou2025",
+      "title": "2025年　新潟市中央卸売市場年報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibanenpou_odichibanenppou2025",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibanenpou_odichibanennpou2023",
+      "title": "2023年　新潟市中央卸売市場年報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibanenpou_odichibanennpou2023",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-ichibanenpou_ichibanennpou2024",
+      "title": "2024年　新潟市中央卸売市場年報",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-ichibanenpou_ichibanennpou2024",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004876184",
+      "title": "播磨国  市場村  諸荷物駄賃切手  銭2匁",
+      "dataset_url": "http://hdl.handle.net/2065/00079505",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004876183",
+      "title": "播磨国  市場村  諸荷物駄賃切手  銭5匁",
+      "dataset_url": "http://hdl.handle.net/2065/00079504",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005634680",
+      "title": "全国家畜市場ニ於ケル牛馬ノ頭数及価額 (自明治38年至同44年) ：日本帝国第三十二統計年鑑 (大正2年) 表77",
+      "dataset_url": "https://d-repo.ier.hit-u.ac.jp/records/2008051",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0005362882",
+      "title": "寿司切手 なんば市場 寿し亀 寿し1箱",
+      "dataset_url": "http://hdl.handle.net/2065/00086560",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-01144-0007004411",
+      "title": "表７.「RCGSコレクション」著作権者の市場と衝突するものでない理由",
+      "dataset_url": "https://doi.org/10.24484/sitereports.cultural_data.2577",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005715604",
+      "title": "市場：日本帝国第十三統計年鑑 (明治27) 表297",
+      "dataset_url": "https://d-repo.ier.hit-u.ac.jp/records/2030240",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005941173",
+      "title": "家畜市場ニ於ケル牛馬ノ頭数及価額 (全国)  自明治38年至同45年大正元年：日本帝国第三十三統計年鑑 (大正3年) 表72",
+      "dataset_url": "https://doi.org/10.50914/0002008946",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005944457",
+      "title": "家畜市場ニ於ケル家畜ノ交易 (全国)  自大正5年至同12年：日本帝国統計年鑑 (大正14年) 表70",
+      "dataset_url": "https://doi.org/10.50914/0002017279",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005941703",
+      "title": "家畜市場ニ於ケル牛馬ノ頭数及価額 (全国) 自明治38年至大正3年：日本帝国第三十五統計年鑑 (大正5年) 表68",
+      "dataset_url": "https://doi.org/10.50914/0002010812",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005174848",
+      "title": "物価 (公設市場小売) (昭和3-7年) : 日本帝国統計年鑑 51 (昭和7年) 表97B",
+      "dataset_url": "https://doi.org/10.50914/0002004814",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005943470",
+      "title": "市場 (総数) 自明治45年大正元年至大正8年：日本帝国第四十統計年鑑 (大正10年) 表624",
+      "dataset_url": "https://doi.org/10.50914/0002015140",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0005353258",
+      "title": "備中国  池田氏（井原）  井原市場交易通用手形  3分預",
+      "dataset_url": "http://hdl.handle.net/2065/00087829",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005716630",
+      "title": "全国市場：日本帝国第十一統計年鑑 (明治25) 表284",
+      "dataset_url": "https://d-repo.ier.hit-u.ac.jp/records/2031268",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005175752",
+      "title": "物価 (公設市場小売) (昭和1-5年) : 日本帝国統計年鑑 49 (昭和5年) 表97B",
+      "dataset_url": "https://doi.org/10.50914/0002005718",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005028280",
+      "title": "中央卸売市場 (昭和13年中) : 大日本帝国統計年鑑 58 (昭和14年) 表87",
+      "dataset_url": "https://doi.org/10.50914/0002001375",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004876179",
+      "title": "播磨国  市場村  預手形  銀3分",
+      "dataset_url": "http://hdl.handle.net/2065/00079500",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005028279",
+      "title": "正米市場 (昭和13年) : 大日本帝国統計年鑑 58 (昭和14年) 表86",
+      "dataset_url": "https://doi.org/10.50914/0002001374",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0005861893",
+      "title": "日本紙幣原版  播磨加東郡市場村の私札（肥代）用  銀50目",
+      "dataset_url": "http://hdl.handle.net/2065/00094651",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005942582",
+      "title": "家畜市場ニ於ケル家畜ノ交易 (其ノ1、其ノ2)  (全国)  自明治38年至大正6年：日本帝国第三十八統計年鑑 (大正8年) 表68",
+      "dataset_url": "https://doi.org/10.50914/0002013231",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005504073",
+      "title": "市場 (総数、地方別) 自明治44年至大正3年：日本帝国第三十五統計年鑑 (大正5年) 表711",
+      "dataset_url": "https://doi.org/10.50914/0002011455",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005943185",
+      "title": "市場 (総数) 自明治45年大正元年至大正7年：日本帝国第三十九統計年鑑 (大正9年) 表640",
+      "dataset_url": "https://doi.org/10.50914/0002014480",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005176643",
+      "title": "物価 (公設市場小売) (大正14年-昭和3年) : 日本帝国統計年鑑 47 (昭和3年) 表95B",
+      "dataset_url": "https://doi.org/10.50914/0002006609",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-07465-0005596174",
+      "title": "IGES 気候政策・市場メカニズム 国別ハンドブック",
+      "dataset_url": "https://doi.org/10.57405/iges-658",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004876178",
+      "title": "播磨国  市場村  預手形  銀1匁",
+      "dataset_url": "http://hdl.handle.net/2065/00079499",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005176200",
+      "title": "物価 (公設市場小売) (大正14年-昭和4年) : 日本帝国統計年鑑 48 (昭和4年) 表95B",
+      "dataset_url": "https://doi.org/10.50914/0002006166",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004405946",
+      "title": "大和国  宇陀古市場  札5分",
+      "dataset_url": "http://hdl.handle.net/2065/00066579",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005027839",
+      "title": "公設小売市場 (昭和7-11年) : 大日本帝国統計年鑑 57 (昭和13年) 表94",
+      "dataset_url": "https://doi.org/10.50914/0002000901",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0005353256",
+      "title": "備中国  池田氏（井原）  井原市場交易通用手形  1匁預",
+      "dataset_url": "http://hdl.handle.net/2065/00087827",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005173481",
+      "title": "物価 (公設市場小売) (昭和6-10年) : 日本帝国統計年鑑 54 (昭和10年) 表100B",
+      "dataset_url": "https://doi.org/10.50914/0002003447",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0004876180",
+      "title": "播磨国  市場村  預手形  銀2分",
+      "dataset_url": "http://hdl.handle.net/2065/00079501",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005942001",
+      "title": "家畜市場ニ於ケル家畜ノ交易其ノ1 (全国)  自明治38年至大正3年：日本帝国第三十六統計年鑑 (大正6年) 表68",
+      "dataset_url": "https://doi.org/10.50914/0002011744",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005942888",
+      "title": "家畜市場ニ於ケル家畜ノ交易 (其ノ1、其ノ2)  (全国) 自明治38年至大正7年：日本帝国第三十九統計年鑑 (大正9年) 表68",
+      "dataset_url": "https://doi.org/10.50914/0002013908",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005027838",
+      "title": "中央卸売市場 (昭和12年中) : 大日本帝国統計年鑑 57 (昭和13年) 表93",
+      "dataset_url": "https://doi.org/10.50914/0002000900",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005027837",
+      "title": "正米市場 (昭和12年) : 大日本帝国統計年鑑 57 (昭和13年) 表92",
+      "dataset_url": "https://doi.org/10.50914/0002000899",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005942242",
+      "title": "家畜市場ニ於ケル家畜ノ交易 (其ノ1、其ノ2)  (全国) 自明治38年至大正5年：日本帝国第三十七統計年鑑 (大正7年) 表68",
+      "dataset_url": "https://doi.org/10.50914/0002012559",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0005353260",
+      "title": "備中国  池田氏（井原）  井原市場交易通用手形  2分預",
+      "dataset_url": "http://hdl.handle.net/2065/00087831",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005174394",
+      "title": "物価 (公設市場小売) (昭和4-8年) : 日本帝国統計年鑑 52 (昭和8年) 表100B",
+      "dataset_url": "https://doi.org/10.50914/0002004360",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005604241",
+      "title": "産業別粗国内生産（市場価格表示，1934～1936年価格，1885～1940年）：長期経済統計　国民所得　第25表",
+      "dataset_url": "https://d-repo.ier.hit-u.ac.jp/records/2019478",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "XLSX"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005719332",
+      "title": "屠牛製造諸市場其他取締ニ関スル諸営業場及人員府県別：日本帝国第五統計年鑑 (明治19) 表85",
+      "dataset_url": "https://d-repo.ier.hit-u.ac.jp/records/2033974",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005944202",
+      "title": "家畜市場ニ於ケル家畜ノ交易 (全国) 自大正6年至同11年：日本帝国統計年鑑 (大正13年) 表71",
+      "dataset_url": "https://doi.org/10.50914/0002016594",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005716115",
+      "title": "市場：日本帝国第十二統計年鑑 (明治26) 表281",
+      "dataset_url": "https://d-repo.ier.hit-u.ac.jp/records/2030751",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005484816",
+      "title": "市場 (総数、地方別) 自明治44年至同45年大正元年：日本帝国第三十三統計年鑑 (大正3年) 表716",
+      "dataset_url": "https://doi.org/10.50914/0002009590",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-00835-0003975607",
+      "title": "播磨国  山崎藩札  市場商用融通手形  銭3分",
+      "dataset_url": "http://hdl.handle.net/2065/00060625",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-01144-0007004891",
+      "title": "市場にならんだ品々",
+      "dataset_url": "https://doi.org/10.24484/sitereports.cultural_data.3144",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005028281",
+      "title": "公設小売市場 (昭和8-12年) : 大日本帝国統計年鑑 58 (昭和14年) 表88",
+      "dataset_url": "https://doi.org/10.50914/0002001376",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005941437",
+      "title": "家畜市場ニ於ケル牛馬ノ頭数及価額 (全国)  自明治38年至大正2年：日本帝国第三十四統計年鑑 (大正4年) 表73",
+      "dataset_url": "https://doi.org/10.50914/0002009885",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005173936",
+      "title": "物価 (公設市場小売) (昭和5-9年) : 日本帝国統計年鑑 53 (昭和9年) 表100B",
+      "dataset_url": "https://doi.org/10.50914/0002003902",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "136.187.101.184:5000__dataset:oai-irdb-nii-ac-jp-06924-0005028455",
+      "title": "物価 (公設市場小売) (昭和8-12年) : 大日本帝国統計年鑑 56 (昭和12年) 表99B",
+      "dataset_url": "https://doi.org/10.50914/0002001551",
+      "publisher_catalog": "学術機関リポジトリ",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:4523c90c-fd09-4b8e-81cb-28aa14d9fa94",
+      "title": "静岡市中央卸売市場統計データ（R03月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/4523c90c-fd09-4b8e-81cb-28aa14d9fa94",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:35b08504-2b0f-482b-a7a2-32bd8bf4bf5f",
+      "title": "静岡市中央卸売市場統計データ（H28月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/35b08504-2b0f-482b-a7a2-32bd8bf4bf5f",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:7324d2b7-20e1-4d18-9e51-c83a0379b730",
+      "title": "静岡市中央卸売市場統計データ（R06月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/7324d2b7-20e1-4d18-9e51-c83a0379b730",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:a3b4af64-9a07-4e7c-837f-30dcf5b251c3",
+      "title": "静岡市中央卸売市場統計データ（R08月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/a3b4af64-9a07-4e7c-837f-30dcf5b251c3",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:716ce0ae-4282-449c-83e2-48ff20c67bdb",
+      "title": "静岡市中央卸売市場統計データ（R05月報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/716ce0ae-4282-449c-83e2-48ff20c67bdb",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:08dc3b23-ec19-4b0b-8cee-193ac2ab49b3",
+      "title": "静岡市中央卸売市場統計データ（年度報）",
+      "dataset_url": "https://www.data.go.jp/data/dataset/08dc3b23-ec19-4b0b-8cee-193ac2ab49b3",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:bcf2679b-6b90-41d6-9583-a7156b916342",
+      "title": "福岡市　令和６年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/bcf2679b-6b90-41d6-9583-a7156b916342",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:47e80bf4-eed6-444c-8975-485c7f007c99",
+      "title": "福岡市　平成２９年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/47e80bf4-eed6-444c-8975-485c7f007c99",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "www.data.go.jp__data__dataset:15bb3633-beab-4690-943f-fee5f992a172",
+      "title": "福岡市　令和２年　青果市場（青果部）年報",
+      "dataset_url": "https://www.data.go.jp/data/dataset/15bb3633-beab-4690-943f-fee5f992a172",
+      "publisher_catalog": "DATA GO JP データカタログサイト",
+      "indexed_license": null,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:422029_traditionalcrafts",
+      "title": "佐世保市の伝統工芸（佐世保市）",
+      "dataset_url": "https://data.bodik.jp/dataset/422029_traditionalcrafts",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:090000_dentoukougeihin",
+      "title": "栃木県指定伝統工芸品一覧（平成30年10月1日現在）",
+      "dataset_url": "https://data.bodik.jp/dataset/090000_dentoukougeihin",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Other",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:422029_traditionaltechnology",
+      "title": "佐世保市の伝統工芸技術",
+      "dataset_url": "https://data.bodik.jp/dataset/422029_traditionaltechnology",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 4.0 International",
+      "formats": [
+        "JPEG"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:090000_dentoukougeihinkengakutaikenitiran",
+      "title": "伝統工芸品見学・体験一覧",
+      "dataset_url": "https://data.bodik.jp/dataset/090000_dentoukougeihinkengakutaikenitiran",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "Creative Commons Attribution 2.1 JP",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "data.bodik.jp__dataset:240001_dentou_kougei_mieshitei",
+      "title": "三重県指定伝統工芸品",
+      "dataset_url": "https://data.bodik.jp/dataset/240001_dentou_kougei_mieshitei",
+      "publisher_catalog": "BODIK ODCS",
+      "indexed_license": "クリエイティブ・コモンズ 表示 4.0 国際",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t131067d0000000366",
+      "title": "台東区行政資料集　5．伝統工芸館",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t131067d0000000366",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "catalog.data.metro.tokyo.lg.jp__dataset:t131067d0000000281",
+      "title": "台東区伝統工芸職人一覧",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t131067d0000000281",
+      "publisher_catalog": "東京都オープンデータカタログサイト",
+      "indexed_license": "クリエイティブ・コモンズ 表示（CC BY）",
+      "formats": [
+        "CSV"
+      ]
+    },
+    {
+      "catalog_id": "opendata.city.niigata.lg.jp__dataset:od-gis_kankobunspo_od-gis_shiminnoen",
+      "title": "GIS　市民農園",
+      "dataset_url": "http://opendata.city.niigata.lg.jp/dataset/od-gis_kankobunspo_od-gis_shiminnoen",
+      "publisher_catalog": "新潟市オープンデータ検索サービス",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "ZIP"
+      ]
+    },
+    {
+      "catalog_id": "ckan.pref.shizuoka.jp__dataset:bf509840-bff3-4a0f-b379-8702d36fe1b5",
+      "title": "市民農園リスト",
+      "dataset_url": "https://ckan.pref.shizuoka.jp/dataset/bf509840-bff3-4a0f-b379-8702d36fe1b5",
+      "publisher_catalog": "ふじのくに オープンデータカタログ",
+      "indexed_license": "クリエイティブ・コモンズ 表示",
+      "formats": [
+        "CSV",
+        "HTML"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:122033-018",
+      "title": "122033_千葉県_市川市_公園・市民農園",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/122033-018",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "CC-BY4.0",
+      "formats": [
+        "CSV",
+        "ZIP"
+      ]
+    },
+    {
+      "catalog_id": "www.geospatial.jp__ckan__dataset:132063-056",
+      "title": "132063_東京都_府中市_市民農園一覧（平成30年4月1日現在）",
+      "dataset_url": "https://www.geospatial.jp/ckan/dataset/132063-056",
+      "publisher_catalog": "Ｇ空間情報センター",
+      "indexed_license": "CC-BY4.0",
+      "formats": [
+        "CSV"
+      ]
+    }
+  ],
+  "scope": "横断索引は候補の位置のみ。再配布権・実取得結果は local_experience_sources.json およびマニフェスト参照。"
+}

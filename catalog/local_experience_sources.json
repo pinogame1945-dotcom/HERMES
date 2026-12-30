@@ -1,0 +1,4244 @@
+{
+  "scope": "農林漁業体験・工場市場見学、産地直売・地産地消・特産品、森林サービス、海業、認定事業計画、卸売市場の公式原本",
+  "resources": [
+    {
+      "key": "ckan_000_00",
+      "resource_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/07f872b4-90ae-4960-8280-2186df64bb0d/resource/b93296bd-62c0-4cfa-8f4d-959246a99250/download/092011_insyokuten.csv",
+      "publisher": "宇都宮市",
+      "dataset_title": "うつのみや地産地消推進店一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_001.json",
+          "url": "https://catalog.city.utsunomiya.tochigi.jp/api/3/action/package_show?id=utsunomiyachisanchishousuishintenichiran",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "http://www.opendefinition.org/licenses/cc-by",
+      "dataset_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/utsunomiyachisanchishousuishintenichiran",
+      "resource_name": "飲食店・宿泊施設一覧（地産地消推進店）（令和3年11月現在）",
+      "resource_id": "b93296bd-62c0-4cfa-8f4d-959246a99250",
+      "metadata_modified": "2022-03-03T11:47:53.495793",
+      "resource_modified": "2022-02-26T02:12:57.536455",
+      "cache_key": "raw_ckan_000_00.csv",
+      "resolved_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/07f872b4-90ae-4960-8280-2186df64bb0d/resource/b93296bd-62c0-4cfa-8f4d-959246a99250/download/092011_insyokuten.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_000_01",
+      "resource_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/07f872b4-90ae-4960-8280-2186df64bb0d/resource/6649ae77-b38f-457d-a8b7-1c85e281e56e/download/092011_kouriten.csv",
+      "publisher": "宇都宮市",
+      "dataset_title": "うつのみや地産地消推進店一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_001.json",
+          "url": "https://catalog.city.utsunomiya.tochigi.jp/api/3/action/package_show?id=utsunomiyachisanchishousuishintenichiran",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "http://www.opendefinition.org/licenses/cc-by",
+      "dataset_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/utsunomiyachisanchishousuishintenichiran",
+      "resource_name": "量販店・小売店一覧（地産地消推進店）（令和3年11月現在）",
+      "resource_id": "6649ae77-b38f-457d-a8b7-1c85e281e56e",
+      "metadata_modified": "2022-03-03T11:47:53.495793",
+      "resource_modified": "2022-02-26T02:12:59.130859",
+      "cache_key": "raw_ckan_000_01.csv",
+      "resolved_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/07f872b4-90ae-4960-8280-2186df64bb0d/resource/6649ae77-b38f-457d-a8b7-1c85e281e56e/download/092011_kouriten.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_000_02",
+      "resource_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/07f872b4-90ae-4960-8280-2186df64bb0d/resource/7b99bfe3-41dc-4ed3-9fd4-90d7f3f2cbcc/download/092011_syokuhinkakou.csv",
+      "publisher": "宇都宮市",
+      "dataset_title": "うつのみや地産地消推進店一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_001.json",
+          "url": "https://catalog.city.utsunomiya.tochigi.jp/api/3/action/package_show?id=utsunomiyachisanchishousuishintenichiran",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "http://www.opendefinition.org/licenses/cc-by",
+      "dataset_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/utsunomiyachisanchishousuishintenichiran",
+      "resource_name": "食品加工事業所一覧（地産地消推進店）（令和3年11月現在）",
+      "resource_id": "7b99bfe3-41dc-4ed3-9fd4-90d7f3f2cbcc",
+      "metadata_modified": "2022-03-03T11:47:53.495793",
+      "resource_modified": "2022-03-03T11:47:53.474590",
+      "cache_key": "raw_ckan_000_02.csv",
+      "resolved_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/07f872b4-90ae-4960-8280-2186df64bb0d/resource/7b99bfe3-41dc-4ed3-9fd4-90d7f3f2cbcc/download/092011_syokuhinkakou.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_000_03",
+      "resource_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/07f872b4-90ae-4960-8280-2186df64bb0d/resource/a9cb1519-200b-44b9-8ad7-ad578c320a72/download/092011_tyokubaijyo.csv",
+      "publisher": "宇都宮市",
+      "dataset_title": "うつのみや地産地消推進店一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_001.json",
+          "url": "https://catalog.city.utsunomiya.tochigi.jp/api/3/action/package_show?id=utsunomiyachisanchishousuishintenichiran",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "http://www.opendefinition.org/licenses/cc-by",
+      "dataset_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/utsunomiyachisanchishousuishintenichiran",
+      "resource_name": "農産物直売所一覧（地産地消推進店）（令和3年11月現在）",
+      "resource_id": "a9cb1519-200b-44b9-8ad7-ad578c320a72",
+      "metadata_modified": "2022-03-03T11:47:53.495793",
+      "resource_modified": "2022-02-26T02:13:03.286817",
+      "cache_key": "raw_ckan_000_03.csv",
+      "resolved_url": "https://catalog.city.utsunomiya.tochigi.jp/dataset/07f872b4-90ae-4960-8280-2186df64bb0d/resource/a9cb1519-200b-44b9-8ad7-ad578c320a72/download/092011_tyokubaijyo.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_001_00",
+      "resource_url": "https://www.city.taito.lg.jp/kusei/online/opendata/iryo/dentoukougeisyokunin.files/dentoukougeisyokunin.csv",
+      "publisher": "東京都台東区",
+      "dataset_title": "台東区伝統工芸職人一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_002.json",
+          "url": "https://catalog.data.metro.tokyo.lg.jp/api/3/action/package_show?id=t131067d0000000281",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t131067d0000000281",
+      "resource_name": "台東区伝統工芸職人一覧",
+      "resource_id": "0bb810a9-f5d8-4bd0-b0a3-613683fcf411",
+      "metadata_modified": "2025-12-12T08:11:59.809280",
+      "resource_modified": "2022-11-21T15:00:00",
+      "cache_key": "raw_ckan_001_00.csv",
+      "resolved_url": "https://www.city.taito.lg.jp/kusei/online/opendata/iryo/dentoukougeisyokunin.files/dentoukougeisyokunin.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_012_00",
+      "resource_url": "https://data.bodik.jp/dataset/0a83daca-7374-42ee-a5fc-7eea9da5746e/resource/e7649ee3-195f-4774-89e0-c678fc97e5bc/download/53199_2016_dentoukougeihinkengakutaikenitiran_05004.csv",
+      "publisher": "栃木県",
+      "dataset_title": "伝統工芸品見学・体験一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_013.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=090000_dentoukougeihinkengakutaikenitiran",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-2.1-JP",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "dataset_url": "https://data.bodik.jp/dataset/090000_dentoukougeihinkengakutaikenitiran",
+      "resource_name": "伝統工芸品見学・体験一覧",
+      "resource_id": "e7649ee3-195f-4774-89e0-c678fc97e5bc",
+      "metadata_modified": "2022-05-05T10:06:46.572661",
+      "resource_modified": "2022-05-05T10:06:45.655198",
+      "cache_key": "raw_ckan_012_00.csv",
+      "resolved_url": "https://data.bodik.jp/dataset/0a83daca-7374-42ee-a5fc-7eea9da5746e/resource/e7649ee3-195f-4774-89e0-c678fc97e5bc/download/53199_2016_dentoukougeihinkengakutaikenitiran_05004.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_013_00",
+      "resource_url": "https://data.bodik.jp/ja/dataset/7e40b217-37a7-4c0d-ab9a-a5f68fdd714f/resource/666599e6-2f71-4bd4-9117-2b35abce82ad/download/090000_chokubaijo.csv",
+      "publisher": "栃木県",
+      "dataset_title": "農産物直売所一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_014.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=090000_nousanbutsu-chokubai",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "dataset_url": "https://data.bodik.jp/dataset/090000_nousanbutsu-chokubai",
+      "resource_name": "農産物直売所一覧",
+      "resource_id": "666599e6-2f71-4bd4-9117-2b35abce82ad",
+      "metadata_modified": "2026-07-14T01:15:07.525201",
+      "resource_modified": "2026-07-14T01:15:07.515807",
+      "cache_key": "raw_ckan_013_00.csv",
+      "resolved_url": "https://data.bodik.jp/ja/dataset/7e40b217-37a7-4c0d-ab9a-a5f68fdd714f/resource/666599e6-2f71-4bd4-9117-2b35abce82ad/download/090000_chokubaijo.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_014_00",
+      "resource_url": "https://data.bodik.jp/ja/dataset/c37f123b-bbbf-4a07-b877-6a3a970719b1/resource/309a8f23-741a-4497-bca7-68fb46295c89/download/od262772026011300200.csv",
+      "publisher": "真岡市",
+      "dataset_title": "真岡市直売所",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_015.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=092096_26277",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-2.1-JP",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "dataset_url": "https://data.bodik.jp/dataset/092096_26277",
+      "resource_name": "真岡市直売所（令和8年1月現在） (CSV)",
+      "resource_id": "309a8f23-741a-4497-bca7-68fb46295c89",
+      "metadata_modified": "2026-12-03T01:43:37.610208",
+      "resource_modified": "2026-01-13T01:00:16.685648",
+      "cache_key": "raw_ckan_014_00.csv",
+      "resolved_url": "https://data.bodik.jp/ja/dataset/c37f123b-bbbf-4a07-b877-6a3a970719b1/resource/309a8f23-741a-4497-bca7-68fb46295c89/download/od262772026011300200.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_014_02",
+      "resource_url": "https://data.bodik.jp/ja/dataset/c37f123b-bbbf-4a07-b877-6a3a970719b1/resource/0fc13c74-9dac-4581-95f1-57b5eca82f55/download/od262772026011300200.json",
+      "publisher": "真岡市",
+      "dataset_title": "真岡市直売所",
+      "format": "JSON",
+      "evidence": [
+        {
+          "file": "pkg_015.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=092096_26277",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-2.1-JP",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "dataset_url": "https://data.bodik.jp/dataset/092096_26277",
+      "resource_name": "真岡市直売所（令和8年1月現在） (JSON)",
+      "resource_id": "0fc13c74-9dac-4581-95f1-57b5eca82f55",
+      "metadata_modified": "2026-12-03T01:43:37.610208",
+      "resource_modified": "2026-01-13T01:00:20.172636",
+      "cache_key": "raw_ckan_014_02.json",
+      "resolved_url": "https://data.bodik.jp/ja/dataset/c37f123b-bbbf-4a07-b877-6a3a970719b1/resource/0fc13c74-9dac-4581-95f1-57b5eca82f55/download/od262772026011300200.json",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_015_00",
+      "resource_url": "https://data.bodik.jp/ja/dataset/3728b0c6-b228-4939-a315-01a6e7652071/resource/3f7fdee7-aa31-47f8-b726-b663c923cc64/download/20250527.csv",
+      "publisher": "三重県",
+      "dataset_title": "三重県指定伝統工芸品",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_016.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=240001_dentou_kougei_mieshitei",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/240001_dentou_kougei_mieshitei",
+      "resource_name": "三重県指定伝統工芸品",
+      "resource_id": "3f7fdee7-aa31-47f8-b726-b663c923cc64",
+      "metadata_modified": "2025-05-28T02:12:05.035143",
+      "resource_modified": "2025-05-28T02:10:28.990838",
+      "cache_key": "raw_ckan_015_00.csv",
+      "resolved_url": "https://data.bodik.jp/ja/dataset/3728b0c6-b228-4939-a315-01a6e7652071/resource/3f7fdee7-aa31-47f8-b726-b663c923cc64/download/20250527.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_016_00",
+      "resource_url": "https://data.bodik.jp/ja/dataset/67b341cd-2e8d-4b2c-924e-0f7b288ddbf5/resource/011d0d04-b495-4b50-87de-c8dc028164a5/download/asaichichokubaijyo.csv",
+      "publisher": "高槻市",
+      "dataset_title": "朝市・直売所",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_017.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=272078_asaichityokubaijyo",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/272078_asaichityokubaijyo",
+      "resource_name": "朝市・直売所.csv",
+      "resource_id": "011d0d04-b495-4b50-87de-c8dc028164a5",
+      "metadata_modified": "2026-08-17T07:25:18.129597",
+      "resource_modified": "2025-08-07T02:21:36.853117",
+      "cache_key": "raw_ckan_016_00.csv",
+      "resolved_url": "https://data.bodik.jp/ja/dataset/67b341cd-2e8d-4b2c-924e-0f7b288ddbf5/resource/011d0d04-b495-4b50-87de-c8dc028164a5/download/asaichichokubaijyo.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_017_00",
+      "resource_url": "https://data.bodik.jp/dataset/7a6cd9e5-4d50-42a2-bef1-b88bd8ad0654/resource/6a224879-c3b7-4294-8f31-7e6a113578dc/download/40203694000000200003.csv",
+      "publisher": "久留米市",
+      "dataset_title": "地産地消推進店一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_018.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=402036_0009400_00002",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "http://www.opendefinition.org/licenses/cc-by",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0009400_00002",
+      "resource_name": "地産地消推進店一覧（2021年7月20日時点）",
+      "resource_id": "6a224879-c3b7-4294-8f31-7e6a113578dc",
+      "metadata_modified": "2023-03-30T08:49:23.718494",
+      "resource_modified": "2023-03-30T08:48:21.768036",
+      "cache_key": "raw_ckan_017_00.csv",
+      "resolved_url": "https://data.bodik.jp/dataset/7a6cd9e5-4d50-42a2-bef1-b88bd8ad0654/resource/6a224879-c3b7-4294-8f31-7e6a113578dc/download/40203694000000200003.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_017_01",
+      "resource_url": "https://data.bodik.jp/dataset/7a6cd9e5-4d50-42a2-bef1-b88bd8ad0654/resource/29d14a18-1b35-448b-ba5f-0ee29c483858/download/40203694000000200002.csv",
+      "publisher": "久留米市",
+      "dataset_title": "地産地消推進店一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_018.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=402036_0009400_00002",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "http://www.opendefinition.org/licenses/cc-by",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0009400_00002",
+      "resource_name": "地産地消推進店一覧（2020年4月30日時点）",
+      "resource_id": "29d14a18-1b35-448b-ba5f-0ee29c483858",
+      "metadata_modified": "2023-03-30T08:49:23.718494",
+      "resource_modified": "2020-06-26T05:28:05.848591",
+      "cache_key": "raw_ckan_017_01.csv",
+      "resolved_url": "https://data.bodik.jp/dataset/7a6cd9e5-4d50-42a2-bef1-b88bd8ad0654/resource/29d14a18-1b35-448b-ba5f-0ee29c483858/download/40203694000000200002.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_017_02",
+      "resource_url": "https://data.bodik.jp/dataset/7a6cd9e5-4d50-42a2-bef1-b88bd8ad0654/resource/7399e83d-7530-48e5-8790-a9972351c09b/download/40203694000000200001.csv",
+      "publisher": "久留米市",
+      "dataset_title": "地産地消推進店一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_018.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=402036_0009400_00002",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "http://www.opendefinition.org/licenses/cc-by",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0009400_00002",
+      "resource_name": "地産地消推進店一覧（2018年2月13日時点）",
+      "resource_id": "7399e83d-7530-48e5-8790-a9972351c09b",
+      "metadata_modified": "2023-03-30T08:49:23.718494",
+      "resource_modified": "2020-06-26T05:26:07.985442",
+      "cache_key": "raw_ckan_017_02.csv",
+      "resolved_url": "https://data.bodik.jp/dataset/7a6cd9e5-4d50-42a2-bef1-b88bd8ad0654/resource/7399e83d-7530-48e5-8790-a9972351c09b/download/40203694000000200001.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_018_00",
+      "resource_url": "https://data.bodik.jp/dataset/881e3977-6966-4a74-9887-38ad34201b86/resource/69372ff6-7297-4c88-92b8-bbf4d0b3b450/download/40203694000000900001.csv",
+      "publisher": "久留米市",
+      "dataset_title": "久留米市の農産物直売所一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_019.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=402036_0009400_00009",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0009400_00009",
+      "resource_name": "久留米市の農産物直売所一覧（令和3年8月時点）",
+      "resource_id": "69372ff6-7297-4c88-92b8-bbf4d0b3b450",
+      "metadata_modified": "2026-12-24T07:46:27.534270",
+      "resource_modified": "2021-08-13T07:25:37.081949",
+      "cache_key": "raw_ckan_018_00.csv",
+      "resolved_url": "https://data.bodik.jp/dataset/881e3977-6966-4a74-9887-38ad34201b86/resource/69372ff6-7297-4c88-92b8-bbf4d0b3b450/download/40203694000000900001.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_018_01",
+      "resource_url": "https://data.bodik.jp/dataset/881e3977-6966-4a74-9887-38ad34201b86/resource/c691234e-9b4c-412a-8e04-08f5d7b48297/download/40203694000000900002.csv",
+      "publisher": "久留米市",
+      "dataset_title": "久留米市の農産物直売所一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_019.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=402036_0009400_00009",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0009400_00009",
+      "resource_name": "久留米市の農産物直売所一覧（令和8年12月時点）",
+      "resource_id": "c691234e-9b4c-412a-8e04-08f5d7b48297",
+      "metadata_modified": "2026-12-24T07:46:27.534270",
+      "resource_modified": "2026-12-24T07:46:27.520460",
+      "cache_key": "raw_ckan_018_01.csv",
+      "resolved_url": "https://data.bodik.jp/dataset/881e3977-6966-4a74-9887-38ad34201b86/resource/c691234e-9b4c-412a-8e04-08f5d7b48297/download/40203694000000900002.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_019_00",
+      "resource_url": "https://data.bodik.jp/dataset/428eec89-ef66-4645-b03b-b7fd0ebdad79/resource/e25a989b-af53-45ea-bf11-8f33313e7214/download/40203694000001100001.csv",
+      "publisher": "久留米市",
+      "dataset_title": "農業体験受入先一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_020.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=402036_0009400_00011",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0009400_00011",
+      "resource_name": "農業体験受入先一覧（令和3年8月時点）",
+      "resource_id": "e25a989b-af53-45ea-bf11-8f33313e7214",
+      "metadata_modified": "2026-12-24T03:27:35.446113",
+      "resource_modified": "2021-08-13T05:20:48.960497",
+      "cache_key": "raw_ckan_019_00.csv",
+      "resolved_url": "https://data.bodik.jp/dataset/428eec89-ef66-4645-b03b-b7fd0ebdad79/resource/e25a989b-af53-45ea-bf11-8f33313e7214/download/40203694000001100001.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_019_01",
+      "resource_url": "https://data.bodik.jp/dataset/428eec89-ef66-4645-b03b-b7fd0ebdad79/resource/cb0cfeac-e343-4933-874e-5a2533365fe3/download/40203694000001100002.csv",
+      "publisher": "久留米市",
+      "dataset_title": "農業体験受入先一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_020.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=402036_0009400_00011",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/402036_0009400_00011",
+      "resource_name": "農業体験受入先一覧（令和8年12月時点）",
+      "resource_id": "cb0cfeac-e343-4933-874e-5a2533365fe3",
+      "metadata_modified": "2026-12-24T03:27:35.446113",
+      "resource_modified": "2026-12-24T03:27:19.903999",
+      "cache_key": "raw_ckan_019_01.csv",
+      "resolved_url": "https://data.bodik.jp/dataset/428eec89-ef66-4645-b03b-b7fd0ebdad79/resource/cb0cfeac-e343-4933-874e-5a2533365fe3/download/40203694000001100002.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_020_00",
+      "resource_url": "https://data.bodik.jp/ja/dataset/2845cd01-976f-4c6e-b962-f02262c3c257/resource/a6250619-fb7b-449c-b4d5-fb27e1e1e0bc/download/_.xlsx",
+      "publisher": "佐賀市",
+      "dataset_title": "佐賀市にある観光農園一覧",
+      "format": "XLSX",
+      "evidence": [
+        {
+          "file": "pkg_021.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=412015_kankounouen1",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/412015_kankounouen1",
+      "resource_name": "佐賀市_観光農園.xlsx",
+      "resource_id": "a6250619-fb7b-449c-b4d5-fb27e1e1e0bc",
+      "metadata_modified": "2025-09-11T08:53:54.472449",
+      "resource_modified": "2025-07-11T09:14:12.641017",
+      "cache_key": "raw_ckan_020_00.xlsx",
+      "resolved_url": "https://data.bodik.jp/ja/dataset/2845cd01-976f-4c6e-b962-f02262c3c257/resource/a6250619-fb7b-449c-b4d5-fb27e1e1e0bc/download/_.xlsx",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_020_01",
+      "resource_url": "https://data.bodik.jp/ja/dataset/2845cd01-976f-4c6e-b962-f02262c3c257/resource/4c57bf5b-cd29-4e53-8456-3894d400793f/download/_.csv",
+      "publisher": "佐賀市",
+      "dataset_title": "佐賀市にある観光農園一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_021.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=412015_kankounouen1",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/412015_kankounouen1",
+      "resource_name": "佐賀市_観光農園.csv",
+      "resource_id": "4c57bf5b-cd29-4e53-8456-3894d400793f",
+      "metadata_modified": "2025-09-11T08:53:54.472449",
+      "resource_modified": "2025-07-11T09:13:54.665624",
+      "cache_key": "raw_ckan_020_01.csv",
+      "resolved_url": "https://data.bodik.jp/ja/dataset/2845cd01-976f-4c6e-b962-f02262c3c257/resource/4c57bf5b-cd29-4e53-8456-3894d400793f/download/_.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_021_00",
+      "resource_url": "https://data.bodik.jp/ja/dataset/621f148c-2327-4f6d-bfad-03428ff14279/resource/e57b0e40-6420-4ed1-89f7-0bcf0cec7439/download/r3tyokubaisyo.xls",
+      "publisher": "長崎県",
+      "dataset_title": "直売所一覧",
+      "format": "XLS",
+      "evidence": [
+        {
+          "file": "pkg_022.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=420000_tyokubaisyo",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/420000_tyokubaisyo",
+      "resource_name": "令和3年直売所一覧",
+      "resource_id": "e57b0e40-6420-4ed1-89f7-0bcf0cec7439",
+      "metadata_modified": "2022-08-17T08:03:32.463378",
+      "resource_modified": "2022-07-04T08:52:15.412659",
+      "cache_key": "raw_ckan_021_00.xls",
+      "resolved_url": "https://data.bodik.jp/ja/dataset/621f148c-2327-4f6d-bfad-03428ff14279/resource/e57b0e40-6420-4ed1-89f7-0bcf0cec7439/download/r3tyokubaisyo.xls",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_021_01",
+      "resource_url": "https://data.bodik.jp/ja/dataset/621f148c-2327-4f6d-bfad-03428ff14279/resource/38f6f938-cd43-43be-9443-2c8eddf6fd8b/download/r2tyokubaisyo.xls",
+      "publisher": "長崎県",
+      "dataset_title": "直売所一覧",
+      "format": "XLS",
+      "evidence": [
+        {
+          "file": "pkg_022.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=420000_tyokubaisyo",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/420000_tyokubaisyo",
+      "resource_name": "令和2年直売所一覧",
+      "resource_id": "38f6f938-cd43-43be-9443-2c8eddf6fd8b",
+      "metadata_modified": "2022-08-17T08:03:32.463378",
+      "resource_modified": "2022-07-04T08:51:35.452908",
+      "cache_key": "raw_ckan_021_01.xls",
+      "resolved_url": "https://data.bodik.jp/ja/dataset/621f148c-2327-4f6d-bfad-03428ff14279/resource/38f6f938-cd43-43be-9443-2c8eddf6fd8b/download/r2tyokubaisyo.xls",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_021_02",
+      "resource_url": "https://data.bodik.jp/ja/dataset/621f148c-2327-4f6d-bfad-03428ff14279/resource/22ecff7c-7471-44f3-adbc-4becc5068b9f/download/r1tyokubaisyo.xls",
+      "publisher": "長崎県",
+      "dataset_title": "直売所一覧",
+      "format": "XLS",
+      "evidence": [
+        {
+          "file": "pkg_022.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=420000_tyokubaisyo",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/420000_tyokubaisyo",
+      "resource_name": "令和元年直売所一覧",
+      "resource_id": "22ecff7c-7471-44f3-adbc-4becc5068b9f",
+      "metadata_modified": "2022-08-17T08:03:32.463378",
+      "resource_modified": "2022-08-17T08:02:08.644237",
+      "cache_key": "raw_ckan_021_02.xls",
+      "resolved_url": "https://data.bodik.jp/ja/dataset/621f148c-2327-4f6d-bfad-03428ff14279/resource/22ecff7c-7471-44f3-adbc-4becc5068b9f/download/r1tyokubaisyo.xls",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_024_00",
+      "resource_url": "https://data.bodik.jp/ja/dataset/f2f0c2f1-1a1d-4264-b8d2-bad0eff67628/resource/5f5067ec-c3b1-4ec7-a30c-2f61cb80d504/download/3424.xlsx",
+      "publisher": "宮崎県",
+      "dataset_title": "農林水産物直売所一覧",
+      "format": "XLSX",
+      "evidence": [
+        {
+          "file": "pkg_025.json",
+          "url": "https://data.bodik.jp/api/3/action/package_show?id=450006_1008",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://data.bodik.jp/dataset/450006_1008",
+      "resource_name": "26320006_農林水産物直売所一覧",
+      "resource_id": "5f5067ec-c3b1-4ec7-a30c-2f61cb80d504",
+      "metadata_modified": "2019-10-01T04:53:53.356996",
+      "resource_modified": "2019-03-13T06:42:07.616046",
+      "cache_key": "raw_ckan_024_00.xlsx",
+      "resolved_url": "https://data.bodik.jp/ja/dataset/f2f0c2f1-1a1d-4264-b8d2-bad0eff67628/resource/5f5067ec-c3b1-4ec7-a30c-2f61cb80d504/download/3424.xlsx",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_028_00",
+      "resource_url": "https://nasu-ckan.s3.amazonaws.com/ckan/resources/fd33fc8c-6d79-4ef5-a6db-9d76ddc564b5/092100110101.csv",
+      "publisher": "大田原市",
+      "dataset_title": "【大田原市】市特産品の加盟店情報等",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_029.json",
+          "url": "https://opendata-nasu.opendatastack.jp/api/3/action/package_show?id=shisetu-tokusannhinn-kameitenn-ohtawara",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "http://www.opendefinition.org/licenses/cc-by",
+      "dataset_url": "https://opendata-nasu.opendatastack.jp/dataset/shisetu-tokusannhinn-kameitenn-ohtawara",
+      "resource_name": "市特産品の加盟店情報等",
+      "resource_id": "fd33fc8c-6d79-4ef5-a6db-9d76ddc564b5",
+      "metadata_modified": "2024-12-11T07:48:59.709618",
+      "resource_modified": null,
+      "cache_key": "raw_ckan_028_00.csv",
+      "resolved_url": "https://nasu-ckan.s3.amazonaws.com/ckan/resources/fd33fc8c-6d79-4ef5-a6db-9d76ddc564b5/092100110101.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_028_01",
+      "resource_url": "https://nasu-ckan.s3.amazonaws.com/ckan/resources/fbd3a737-d035-4eeb-b725-54a6d409eb06/092100110101.json",
+      "publisher": "大田原市",
+      "dataset_title": "【大田原市】市特産品の加盟店情報等",
+      "format": "GEOJSON",
+      "evidence": [
+        {
+          "file": "pkg_029.json",
+          "url": "https://opendata-nasu.opendatastack.jp/api/3/action/package_show?id=shisetu-tokusannhinn-kameitenn-ohtawara",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "http://www.opendefinition.org/licenses/cc-by",
+      "dataset_url": "https://opendata-nasu.opendatastack.jp/dataset/shisetu-tokusannhinn-kameitenn-ohtawara",
+      "resource_name": "市特産品の加盟店情報等",
+      "resource_id": "fbd3a737-d035-4eeb-b725-54a6d409eb06",
+      "metadata_modified": "2024-12-11T07:48:59.709618",
+      "resource_modified": null,
+      "cache_key": "raw_ckan_028_01.geojson",
+      "resolved_url": "https://nasu-ckan.s3.amazonaws.com/ckan/resources/fbd3a737-d035-4eeb-b725-54a6d409eb06/092100110101.json",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_029_00",
+      "resource_url": "https://opendata.city.imizu.toyama.jp/dataset/91d26012-d4de-4403-9798-e98c6e9fbc22/resource/af07b1c7-b22c-46f3-9e7b-daff6a54a587/download/162116_experiential_facilities.xlsx",
+      "publisher": "射水市役所",
+      "dataset_title": "体験施設",
+      "format": "XLSX",
+      "evidence": [
+        {
+          "file": "pkg_030.json",
+          "url": "https://opendata.city.imizu.toyama.jp/api/3/action/package_show?id=experiential_facilities",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://opendata.city.imizu.toyama.jp/dataset/experiential_facilities",
+      "resource_name": "体験施設",
+      "resource_id": "af07b1c7-b22c-46f3-9e7b-daff6a54a587",
+      "metadata_modified": "2025-03-27T11:24:37.810265",
+      "resource_modified": "2025-03-27T11:24:37.806550",
+      "cache_key": "raw_ckan_029_00.xlsx",
+      "resolved_url": "https://opendata.city.imizu.toyama.jp/dataset/91d26012-d4de-4403-9798-e98c6e9fbc22/resource/af07b1c7-b22c-46f3-9e7b-daff6a54a587/download/162116_experiential_facilities.xlsx",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_030_00",
+      "resource_url": "https://opendata.city.imizu.toyama.jp/dataset/c8f9a4e7-89d4-4400-9cf7-2a6f842c83c2/resource/9bc66d61-92cc-4ef8-b429-a383e87ae68c/download/162116_local_products.xlsx",
+      "publisher": "射水市役所",
+      "dataset_title": "特産品一覧",
+      "format": "XLSX",
+      "evidence": [
+        {
+          "file": "pkg_031.json",
+          "url": "https://opendata.city.imizu.toyama.jp/api/3/action/package_show?id=local_products",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+      "dataset_url": "https://opendata.city.imizu.toyama.jp/dataset/local_products",
+      "resource_name": "特産品一覧",
+      "resource_id": "9bc66d61-92cc-4ef8-b429-a383e87ae68c",
+      "metadata_modified": "2025-03-27T11:27:33.913050",
+      "resource_modified": "2025-03-27T11:27:33.909187",
+      "cache_key": "raw_ckan_030_00.xlsx",
+      "resolved_url": "https://opendata.city.imizu.toyama.jp/dataset/c8f9a4e7-89d4-4400-9cf7-2a6f842c83c2/resource/9bc66d61-92cc-4ef8-b429-a383e87ae68c/download/162116_local_products.xlsx",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_050_00",
+      "resource_url": "https://ckan.opendata.pref.ishikawa.lg.jp/dataset/e3725f08-9524-4cc5-8c92-646c284fc503/resource/aeebd71a-a443-445c-86a8-7cebfffeb2e0/download/tyokubaisyo.csv",
+      "publisher": "石川県",
+      "dataset_title": "県内農産物等直売所一覧",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_100.json",
+          "url": "https://ckan.opendata.pref.ishikawa.lg.jp/api/3/action/package_show?id=170003_tyokubaisyo",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "http://www.opendefinition.org/licenses/cc-by",
+      "dataset_url": "https://ckan.opendata.pref.ishikawa.lg.jp/dataset/170003_tyokubaisyo",
+      "resource_name": "県内農産物等直売所一覧",
+      "resource_id": "aeebd71a-a443-445c-86a8-7cebfffeb2e0",
+      "metadata_modified": "2025-11-26T07:25:20.412719",
+      "resource_modified": "2025-09-26T01:33:59.512145",
+      "cache_key": "raw_ckan_050_00.csv",
+      "resolved_url": "https://ckan.opendata.pref.ishikawa.lg.jp/dataset/e3725f08-9524-4cc5-8c92-646c284fc503/resource/aeebd71a-a443-445c-86a8-7cebfffeb2e0/download/tyokubaisyo.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "ckan_051_00",
+      "resource_url": "https://ckan.opendata.pref.ishikawa.lg.jp/dataset/1f091937-fe43-4d5d-bba0-c93958bd1313/resource/084cdaa4-ab37-46eb-828e-af8d0965d12d/download/shun_jiba_shop.csv",
+      "publisher": "石川県",
+      "dataset_title": "いしかわ「旬の地場もの」もてなし協力店",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "pkg_101.json",
+          "url": "https://ckan.opendata.pref.ishikawa.lg.jp/api/3/action/package_show?id=170003_shun_jiba_shop",
+          "kind": "catalog_metadata"
+        }
+      ],
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "http://www.opendefinition.org/licenses/cc-by",
+      "dataset_url": "https://ckan.opendata.pref.ishikawa.lg.jp/dataset/170003_shun_jiba_shop",
+      "resource_name": "いしかわ「旬の地場もの」もてなし運動協力店一覧",
+      "resource_id": "084cdaa4-ab37-46eb-828e-af8d0965d12d",
+      "metadata_modified": "2025-11-26T07:23:03.629647",
+      "resource_modified": "2025-09-26T01:34:03.002136",
+      "cache_key": "raw_ckan_051_00.csv",
+      "resolved_url": "https://ckan.opendata.pref.ishikawa.lg.jp/dataset/1f091937-fe43-4d5d-bba0-c93958bd1313/resource/084cdaa4-ab37-46eb-828e-af8d0965d12d/download/shun_jiba_shop.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "niigata_farmstand_1",
+      "resource_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_farmstand.files/od_gis_10014_farmstand.csv",
+      "publisher": "新潟市",
+      "dataset_title": "GIS　農産物直売所　新潟市",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "niigata_farmstand.html",
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_farmstand.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "niigata_farmstand_policy17.html",
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/od-riyoukiyaku.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-2.1-JP",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "dataset_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_farmstand.html",
+      "resource_name": "http://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_farmstand.files/od_gis_10014_farmstand.csv",
+      "cache_key": "raw_niigata_farmstand_1.csv",
+      "resolved_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_farmstand.files/od_gis_10014_farmstand.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "niigata_chisan_food_1",
+      "resource_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_chisan_inshok.files/od_gis_10017_chisan_inshoku.csv",
+      "publisher": "新潟市",
+      "dataset_title": "GIS　地産地消推進の店（飲食店）　新潟市",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "niigata_chisan_food.html",
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_chisan_inshok.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "niigata_farmstand_policy17.html",
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/od-riyoukiyaku.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-2.1-JP",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "dataset_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_chisan_inshok.html",
+      "resource_name": "http://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_chisan_inshok.files/od_gis_10017_chisan_inshoku.csv",
+      "cache_key": "raw_niigata_chisan_food_1.csv",
+      "resolved_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_chisan_inshok.files/od_gis_10017_chisan_inshoku.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "niigata_chisan_kouri_1",
+      "resource_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_chisan_kouri.files/od_gis_10016_chisan_kouri.csv",
+      "publisher": "新潟市",
+      "dataset_title": "GIS　地産地消推進の店（小売店）　新潟市",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "niigata_chisan_kouri.html",
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_chisan_kouri.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "niigata_farmstand_policy17.html",
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/od-riyoukiyaku.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-2.1-JP",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "dataset_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_chisan_kouri.html",
+      "resource_name": "http://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_chisan_kouri.files/od_gis_10016_chisan_kouri.csv",
+      "cache_key": "raw_niigata_chisan_kouri_1.csv",
+      "resolved_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_chisan_kouri.files/od_gis_10016_chisan_kouri.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "niigata_citizen_1",
+      "resource_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kankobunspo/od-gis_shiminnoen.files/od_gis_10091_shiminnoen.csv",
+      "publisher": "新潟市",
+      "dataset_title": "GIS　市民農園　新潟市",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "niigata_citizen.html",
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kankobunspo/od-gis_shiminnoen.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "niigata_farmstand_policy17.html",
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/od-riyoukiyaku.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-2.1-JP",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "dataset_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kankobunspo/od-gis_shiminnoen.html",
+      "resource_name": "http://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kankobunspo/od-gis_shiminnoen.files/od_gis_10091_shiminnoen.csv",
+      "cache_key": "raw_niigata_citizen_1.csv",
+      "resolved_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kankobunspo/od-gis_shiminnoen.files/od_gis_10091_shiminnoen.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "niigata_asaichi_1",
+      "resource_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_asaichi.files/od_gis_10013_asaichi.csv",
+      "publisher": "新潟市",
+      "dataset_title": "GIS　朝市　新潟市",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "niigata_asaichi.html",
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_asaichi.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "niigata_farmstand_policy17.html",
+          "url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/od-riyoukiyaku.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-2.1-JP",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "dataset_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_asaichi.html",
+      "resource_name": "http://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_asaichi.files/od_gis_10013_asaichi.csv",
+      "cache_key": "raw_niigata_asaichi_1.csv",
+      "resolved_url": "https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-gis/od-gis_kurashibosai/od-gis_asaichi.files/od_gis_10013_asaichi.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "shizuoka_fukuroi_1",
+      "resource_url": "https://opendata.pref.shizuoka.jp/dataset/fuji-820/resource/33944/%EF%BC%88%E8%A2%8B%E4%BA%95%E5%B8%82%EF%BC%89%E8%BE%B2%E7%94%A3%E7%89%A9%E7%9B%B4%E5%A3%B2%E6%89%80.CSV",
+      "publisher": "袋井市",
+      "dataset_title": "農産物直売所 -  静岡県オープンデータ",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "shizuoka_fukuroi.html",
+          "url": "https://opendata.pref.shizuoka.jp/dataset/fuji-820.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "shizuoka_policy.html",
+          "url": "https://opendata.pref.shizuoka.jp/privacy.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_url": "https://opendata.pref.shizuoka.jp/dataset/fuji-820.html",
+      "resource_name": "ダウンロード",
+      "cache_key": "raw_shizuoka_fukuroi_1.csv",
+      "resolved_url": "https://opendata.pref.shizuoka.jp/dataset/fuji-820/resource/33944/%EF%BC%88%E8%A2%8B%E4%BA%95%E5%B8%82%EF%BC%89%E8%BE%B2%E7%94%A3%E7%89%A9%E7%9B%B4%E5%A3%B2%E6%89%80.CSV",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "shizuoka_fukuroi2_1",
+      "resource_url": "https://opendata.pref.shizuoka.jp/dataset/9505/resource/63546/%EF%BC%88%E8%A2%8B%E4%BA%95%E5%B8%82%EF%BC%89%E8%BE%B2%E7%94%A3%E7%89%A9%E7%9B%B4%E5%A3%B2%E6%89%80.CSV.csv",
+      "publisher": "袋井市",
+      "dataset_title": "農産物直売所 -  静岡県オープンデータ",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "shizuoka_fukuroi2.html",
+          "url": "https://opendata.pref.shizuoka.jp/dataset/9505.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "shizuoka_policy.html",
+          "url": "https://opendata.pref.shizuoka.jp/privacy.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_url": "https://opendata.pref.shizuoka.jp/dataset/9505.html",
+      "resource_name": "ダウンロード",
+      "cache_key": "raw_shizuoka_fukuroi2_1.csv",
+      "resolved_url": "https://opendata.pref.shizuoka.jp/dataset/9505/resource/63546/%EF%BC%88%E8%A2%8B%E4%BA%95%E5%B8%82%EF%BC%89%E8%BE%B2%E7%94%A3%E7%89%A9%E7%9B%B4%E5%A3%B2%E6%89%80.CSV.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "shizuoka_shimada_1",
+      "resource_url": "https://opendata.pref.shizuoka.jp/dataset/6282/resource/71706/%E8%BE%B2%E7%94%A3%E7%89%A9%E7%9B%B4%E5%A3%B2%E6%89%80%EF%BC%88%E5%B9%B3%E6%88%9029%E5%B9%B4%E5%BA%A6%EF%BC%89.csv",
+      "publisher": "島田市",
+      "dataset_title": "農産物直売所 -  静岡県オープンデータ",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "shizuoka_shimada.html",
+          "url": "https://opendata.pref.shizuoka.jp/dataset/6282.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "shizuoka_policy.html",
+          "url": "https://opendata.pref.shizuoka.jp/privacy.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_url": "https://opendata.pref.shizuoka.jp/dataset/6282.html",
+      "resource_name": "ダウンロード",
+      "cache_key": "raw_shizuoka_shimada_1.csv",
+      "resolved_url": "https://opendata.pref.shizuoka.jp/dataset/6282/resource/71706/%E8%BE%B2%E7%94%A3%E7%89%A9%E7%9B%B4%E5%A3%B2%E6%89%80%EF%BC%88%E5%B9%B3%E6%88%9029%E5%B9%B4%E5%BA%A6%EF%BC%89.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "shizuoka_yaizu_1",
+      "resource_url": "https://opendata.pref.shizuoka.jp/dataset/9545/url_resource/29/222127_koujouheisetsuchokubaijo.csv",
+      "publisher": "焼津市",
+      "dataset_title": "焼津市_O00008_工場併設直売所一覧 -  静岡県オープンデータ",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "shizuoka_yaizu.html",
+          "url": "https://opendata.pref.shizuoka.jp/dataset/9545.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "shizuoka_policy.html",
+          "url": "https://opendata.pref.shizuoka.jp/privacy.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_url": "https://opendata.pref.shizuoka.jp/dataset/9545.html",
+      "resource_name": "ダウンロード",
+      "cache_key": "raw_shizuoka_yaizu_1.csv",
+      "resolved_url": "https://opendata.pref.shizuoka.jp/dataset/9545/url_resource/29/222127_koujouheisetsuchokubaijo.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "shizuoka_fish_1",
+      "resource_url": "https://opendata.pref.shizuoka.jp/dataset/fuji-154/resource/32446/%E6%B0%B4%E7%94%A3%E7%89%A9%E7%9B%B4%E5%A3%B2%E6%89%80%EF%BC%88%E9%AD%9A%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%81%97%E3%81%9A%E3%81%8A%E3%81%8B%EF%BC%8920130902.csv",
+      "publisher": "静岡県",
+      "dataset_title": "水産物直売所 -  静岡県オープンデータ",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "shizuoka_fish.html",
+          "url": "https://opendata.pref.shizuoka.jp/dataset/fuji-154.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "shizuoka_policy.html",
+          "url": "https://opendata.pref.shizuoka.jp/privacy.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_url": "https://opendata.pref.shizuoka.jp/dataset/fuji-154.html",
+      "resource_name": "ダウンロード",
+      "cache_key": "raw_shizuoka_fish_1.csv",
+      "resolved_url": "https://opendata.pref.shizuoka.jp/dataset/fuji-154/resource/32446/%E6%B0%B4%E7%94%A3%E7%89%A9%E7%9B%B4%E5%A3%B2%E6%89%80%EF%BC%88%E9%AD%9A%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0%E3%81%97%E3%81%9A%E3%81%8A%E3%81%8B%EF%BC%8920130902.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "shizuoka_farm_1",
+      "resource_url": "https://opendata.pref.shizuoka.jp/dataset/9481/url_resource/28/222127_nouen.csv",
+      "publisher": "焼津市",
+      "dataset_title": "焼津市_O00007_ファミリー農園一覧 -  静岡県オープンデータ",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "shizuoka_farm.html",
+          "url": "https://opendata.pref.shizuoka.jp/dataset/9481.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "shizuoka_policy.html",
+          "url": "https://opendata.pref.shizuoka.jp/privacy.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_url": "https://opendata.pref.shizuoka.jp/dataset/9481.html",
+      "resource_name": "ダウンロード",
+      "cache_key": "raw_shizuoka_farm_1.csv",
+      "resolved_url": "https://opendata.pref.shizuoka.jp/dataset/9481/url_resource/28/222127_nouen.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "fuchu_stand_1",
+      "resource_url": "https://www.city.fuchu.tokyo.jp/kurashi/nogyonituite/tokusan/nousannbutsuchokubaijomap.files/1111.csv",
+      "publisher": "東京都府中市",
+      "dataset_title": "府中農産物直売所マップ無料配布　東京都府中市ホームページ",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "fuchu_stand.html",
+          "url": "https://www.city.fuchu.tokyo.jp/kurashi/nogyonituite/tokusan/nousannbutsuchokubaijomap.html",
+          "kind": "catalog_page"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_url": "https://www.city.fuchu.tokyo.jp/kurashi/nogyonituite/tokusan/nousannbutsuchokubaijomap.html",
+      "resource_name": "府中農産物直売所マップ（令和7年11月現在） （CSV：14KB）",
+      "cache_key": "raw_fuchu_stand_1.csv",
+      "resolved_url": "https://www.city.fuchu.tokyo.jp/kurashi/nogyonituite/tokusan/nousannbutsuchokubaijomap.files/1111.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "fuchu_farm_1",
+      "resource_url": "https://www.city.fuchu.tokyo.jp/kurashi/nogyonituite/shimin.files/08fuc25b01c_f01citizen_farms.csv",
+      "publisher": "東京都府中市",
+      "dataset_title": "市民農園　東京都府中市ホームページ",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "fuchu_farm.html",
+          "url": "https://www.city.fuchu.tokyo.jp/kurashi/nogyonituite/shimin.html",
+          "kind": "catalog_page"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_url": "https://www.city.fuchu.tokyo.jp/kurashi/nogyonituite/shimin.html",
+      "resource_name": "市民農園一覧（令和8年4月1日現在） （CSV：1KB）",
+      "cache_key": "raw_fuchu_farm_1.csv",
+      "resolved_url": "https://www.city.fuchu.tokyo.jp/kurashi/nogyonituite/shimin.files/08fuc25b01c_f01citizen_farms.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "yamagata_chisan_1",
+      "resource_url": "https://www.city.yamagata-yamagata.lg.jp/_res/projects/default_project/_page_/001/005/388/r8tisanntisyounomise.csv",
+      "publisher": "山形市",
+      "dataset_title": "山形市地産地消の店認定店一覧（オープンデータ）｜山形市公式ホームページ",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "yamagata_chisan.html",
+          "url": "https://www.city.yamagata-yamagata.lg.jp/opendata/category/1007068/1005388.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "yamagata_chisan_policy26.pdf",
+          "url": "https://www.city.yamagata-yamagata.lg.jp/_res/common/opendeta/1000082/opendeta_riyou.pdf",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_url": "https://www.city.yamagata-yamagata.lg.jp/opendata/category/1007068/1005388.html",
+      "resource_name": "山形市地産地消の店認定店一覧 （CSV 7.8 KB）",
+      "cache_key": "raw_yamagata_chisan_1.csv",
+      "resolved_url": "https://www.city.yamagata-yamagata.lg.jp/_res/projects/default_project/_page_/001/005/388/r8tisanntisyounomise.csv",
+      "series": "municipal_open_data",
+      "header_lines": 2
+    },
+    {
+      "key": "yamagata_citizen_1",
+      "resource_url": "https://www.city.yamagata-yamagata.lg.jp/_res/projects/default_project/_page_/001/005/328/0416.csv",
+      "publisher": "山形市",
+      "dataset_title": "山形市市民農園（オープンデータ）｜山形市公式ホームページ",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "yamagata_citizen.html",
+          "url": "https://www.city.yamagata-yamagata.lg.jp/opendata/category/1007068/1005328.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "yamagata_chisan_policy26.pdf",
+          "url": "https://www.city.yamagata-yamagata.lg.jp/_res/common/opendeta/1000082/opendeta_riyou.pdf",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_url": "https://www.city.yamagata-yamagata.lg.jp/opendata/category/1007068/1005328.html",
+      "resource_name": "山形市市民農園一覧（令和8年度） （CSV 742 Bytes）",
+      "cache_key": "raw_yamagata_citizen_1.csv",
+      "resolved_url": "https://www.city.yamagata-yamagata.lg.jp/_res/projects/default_project/_page_/001/005/328/0416.csv",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "fukui_city_1",
+      "resource_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974_d/fil/fukuinomegumi.xls",
+      "publisher": "福井市",
+      "dataset_title": "福井市オープンデータパーク（仕事・産業）",
+      "format": "XLS",
+      "evidence": [
+        {
+          "file": "fukui_city.html",
+          "url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974.html",
+          "kind": "catalog_page"
+        }
+      ],
+      "license_id": "CC-BY-2.1-JP",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "dataset_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974.html",
+      "resource_name": "XLSファイル",
+      "cache_key": "raw_fukui_city_1.xls",
+      "resolved_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974_d/fil/fukuinomegumi.xls",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "fukui_city_2",
+      "resource_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974_d/fil/itioshinoippin.xls",
+      "publisher": "福井市",
+      "dataset_title": "福井市オープンデータパーク（仕事・産業）",
+      "format": "XLS",
+      "evidence": [
+        {
+          "file": "fukui_city.html",
+          "url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974.html",
+          "kind": "catalog_page"
+        }
+      ],
+      "license_id": "CC-BY-2.1-JP",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "dataset_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974.html",
+      "resource_name": "XLSファイル",
+      "cache_key": "raw_fukui_city_2.xls",
+      "resolved_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974_d/fil/itioshinoippin.xls",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "fukui_city_3",
+      "resource_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974_d/fil/tyokubaizyo.xls",
+      "publisher": "福井市",
+      "dataset_title": "福井市オープンデータパーク（仕事・産業）",
+      "format": "XLS",
+      "evidence": [
+        {
+          "file": "fukui_city.html",
+          "url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974.html",
+          "kind": "catalog_page"
+        }
+      ],
+      "license_id": "CC-BY-2.1-JP",
+      "license_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "dataset_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974.html",
+      "resource_name": "XLSファイル",
+      "cache_key": "raw_fukui_city_3.xls",
+      "resolved_url": "https://www.city.fukui.lg.jp/sisei/tokei/opendata/p018974_d/fil/tyokubaizyo.xls",
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "fukui_list_1",
+      "resource_url": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_11_d/fil/tyokubaisyo.csv",
+      "publisher": "福井県",
+      "dataset_title": "１１．その他  | 福井県ホームページ",
+      "format": "CSV",
+      "evidence": [
+        {
+          "file": "fukui_list.html",
+          "url": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_11.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "fukui_policy.html",
+          "url": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_od.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "dataset_url": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_11.html",
+      "resource_name": "福井県内の直売所一覧（CSV形式：10KB）",
+      "cache_key": "raw_fukui_list_1.csv",
+      "resolved_url": "https://www.pref.fukui.lg.jp/doc/dx-suishin/opendata/list_11_d/fil/tyokubaisyo.csv",
+      "series": "municipal_open_data",
+      "note": "配布原本には複数の表が含まれる。CSVの行数は施設一意数と異なる。"
+    },
+    {
+      "key": "tokushima_chisan_1",
+      "resource_url": "https://opendata.pref.tokushima.lg.jp/dataset/1549/resource/4372/%E5%9C%B0%E7%94%A3%E5%9C%B0%E6%B6%88%E5%90%8D%E7%B0%BF%EF%BC%88%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%EF%BC%89.xlsx",
+      "publisher": "徳島県",
+      "dataset_title": "地産地消協力店一覧 -  Our Open Data",
+      "format": "XLSX",
+      "evidence": [
+        {
+          "file": "tokushima_chisan.html",
+          "url": "https://opendata.pref.tokushima.lg.jp/dataset/1549.html",
+          "kind": "catalog_page"
+        },
+        {
+          "file": "tokushima_chisan_policy28.html",
+          "url": "https://opendata.pref.tokushima.lg.jp/kiyaku.html",
+          "kind": "policy"
+        }
+      ],
+      "license_id": "徳島県Our Open Data利用規約（政府標準利用規約1.0準拠）",
+      "license_url": "https://opendata.pref.tokushima.lg.jp/kiyaku.html",
+      "dataset_url": "https://opendata.pref.tokushima.lg.jp/dataset/1549.html",
+      "resource_name": "ダウンロード",
+      "cache_key": "raw_tokushima_chisan_1.xlsx",
+      "resolved_url": "https://opendata.pref.tokushima.lg.jp/dataset/1549/resource/4372/%E5%9C%B0%E7%94%A3%E5%9C%B0%E6%B6%88%E5%90%8D%E7%B0%BF%EF%BC%88%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%87%E3%83%BC%E3%82%BF%EF%BC%89.xlsx",
+      "series": "municipal_open_data"
+    },
+    {
+      "dataset_title": "台東区行政資料集　5．伝統工芸館",
+      "resource_url": "https://catalog.data.metro.tokyo.lg.jp/dataset/t131067d0000000366",
+      "status": "scope_deferred",
+      "reason": "一般観光データまたは統計資料。今回の施設重点収集外。"
+    },
+    {
+      "dataset_title": "農産物直売所(福井県)",
+      "resource_url": "https://ckan.odp.jig.jp/dataset/jp-fukui-797-odp",
+      "status": "license_review",
+      "reason": "公式県サイトの配布物を優先。旧ミラーは保留。"
+    },
+    {
+      "dataset_title": "市民農園リスト",
+      "resource_url": "https://ckan.pref.shizuoka.jp/dataset/bf509840-bff3-4a0f-b379-8702d36fe1b5",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "水産物直売所",
+      "resource_url": "https://ckan.pref.shizuoka.jp/dataset/c6281aa1-0d64-45b3-b9ea-e9c492ca5daf",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "農産物直売所",
+      "resource_url": "https://ckan.pref.shizuoka.jp/dataset/c6423831-0b9f-4ec3-812b-76dff72cc206",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "島田市内農産物直売所",
+      "resource_url": "https://ckan.pref.shizuoka.jp/dataset/debcbb05-90fb-49ff-a714-04a783cf40b8",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "農産物直売所",
+      "resource_url": "https://ckan.pref.shizuoka.jp/dataset/e99ac20e-88bd-4788-9547-093a7fce0a99",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "農産物直売所",
+      "resource_url": "https://ckan.pref.shizuoka.jp/dataset/f527a0e9-b295-4bf4-acc0-77cab261a9fd",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "焼津市_O00008_工場併設直売所一覧",
+      "resource_url": "https://ckan.pref.shizuoka.jp/dataset/fe4cae0e-9306-4de4-9d79-133a220574c1",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "栃木県指定伝統工芸品一覧（平成30年10月1日現在）",
+      "resource_url": "https://data.bodik.jp/dataset/090000_dentoukougeihin",
+      "status": "license_review",
+      "reason": "公式メタデータに明確な再利用許諾なし: other-copyright"
+    },
+    {
+      "dataset_title": "真岡市直売所",
+      "resource_url": "https://data.bodik.jp/ja/dataset/c37f123b-bbbf-4a07-b877-6a3a970719b1/resource/476d7b94-8d41-402c-a4bf-a7ba886f8d48/download/od262772026011300200.xml",
+      "status": "scope_deferred",
+      "reason": "今回の形式対象外、画像・KML等は保留",
+      "resource_name": "真岡市直売所（令和8年1月現在） (XML)"
+    },
+    {
+      "dataset_title": "真岡市直売所",
+      "resource_url": "https://data.bodik.jp/ja/dataset/c37f123b-bbbf-4a07-b877-6a3a970719b1/resource/f1d43896-fa54-49aa-bb67-55d8ff80f07a/download/od262772026011300200.ttl",
+      "status": "scope_deferred",
+      "reason": "今回の形式対象外、画像・KML等は保留",
+      "resource_name": "真岡市直売所（令和8年1月現在） (RDF)"
+    },
+    {
+      "dataset_title": "佐世保市の伝統工芸（佐世保市）",
+      "resource_url": "https://data.bodik.jp/ja/dataset/62764262-1169-4723-8259-61cae75c602c/resource/b664964e-90c2-48de-a73c-0825be79b069/download/1176f616-1d28-4c84-8888-e3a8cb9cd63b.jpg",
+      "status": "scope_deferred",
+      "reason": "今回の形式対象外、画像・KML等は保留",
+      "resource_name": "三川内焼（佐世保市）"
+    },
+    {
+      "dataset_title": "佐世保市の伝統工芸（佐世保市）",
+      "resource_url": "https://data.bodik.jp/ja/dataset/62764262-1169-4723-8259-61cae75c602c/resource/d9d422ce-5f1a-4d8f-af95-cd3c4c67738f/download/169aace1-6f74-4d77-8bb3-efdf1456ac9f.jpg",
+      "status": "scope_deferred",
+      "reason": "今回の形式対象外、画像・KML等は保留",
+      "resource_name": "佐世保独楽（佐世保市）"
+    },
+    {
+      "dataset_title": "佐世保市の伝統工芸技術",
+      "resource_url": "https://data.bodik.jp/ja/dataset/15d6c475-164a-470d-b59f-e9f940d779c1/resource/f617e08c-799f-4e6f-9025-8aff186e6ff8/download/4cf422a7-360a-4730-9d97-402f2d6a2d21.jpg",
+      "status": "scope_deferred",
+      "reason": "今回の形式対象外、画像・KML等は保留",
+      "resource_name": "献上唐子焼"
+    },
+    {
+      "dataset_title": "【那須塩原市】観光施設 産業観光建設（塩原支所）",
+      "resource_url": "https://opendata-nasu.opendatastack.jp/dataset/shisetu-kannkou-sanngyoukankoukennsetu-siobarasisyo",
+      "status": "scope_deferred",
+      "reason": "一般観光データまたは統計資料。今回の施設重点収集外。"
+    },
+    {
+      "dataset_title": "【那須塩原市】観光スポットセレクション 産業観光建設（塩原支所）",
+      "resource_url": "https://opendata-nasu.opendatastack.jp/dataset/shisetu-kannkouspot-sanngyoukankoukennsetu-siobarasisyo",
+      "status": "scope_deferred",
+      "reason": "一般観光データまたは統計資料。今回の施設重点収集外。"
+    },
+    {
+      "dataset_title": "【那須塩原市】温泉 産業観光建設（塩原支所）",
+      "resource_url": "https://opendata-nasu.opendatastack.jp/dataset/shisetu-onnsenn-sanngyoukankoukennsetu-siobarasisyo",
+      "status": "scope_deferred",
+      "reason": "一般観光データまたは統計資料。今回の施設重点収集外。"
+    },
+    {
+      "dataset_title": "【大田原市】市特産品の加盟店情報等",
+      "resource_url": "https://nasu-ckan.s3.amazonaws.com/ckan/resources/ae3ca45f-d491-40ee-8770-4fd4d9975f4a/092100110101.kml",
+      "status": "scope_deferred",
+      "reason": "今回の形式対象外、画像・KML等は保留",
+      "resource_name": "市特産品の加盟店情報等"
+    },
+    {
+      "dataset_title": "GIS　市民農園",
+      "resource_url": "https://opendata.city.niigata.lg.jp/dataset/od-gis_kankobunspo_od-gis_shiminnoen",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "GIS　朝市",
+      "resource_url": "https://opendata.city.niigata.lg.jp/dataset/od-gis_kurashibosai_od-gis_asaichi",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "GIS　地産地消推進の店（飲食店）",
+      "resource_url": "https://opendata.city.niigata.lg.jp/dataset/od-gis_kurashibosai_od-gis_chisan_inshok",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "GIS　地産地消推進の店（小売店）",
+      "resource_url": "https://opendata.city.niigata.lg.jp/dataset/od-gis_kurashibosai_od-gis_chisan_kouri",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "GIS　農産物直売所",
+      "resource_url": "https://opendata.city.niigata.lg.jp/dataset/od-gis_kurashibosai_od-gis_farmstand",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "朝市／野菜等販売所情報",
+      "resource_url": "https://opendata.city.sagamihara.kanagawa.jp/dataset/asaichi",
+      "status": "license_review",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "dataset_title": "052035_秋田県_横手市_横手市農産物直売所",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/052035-014",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "052035_秋田県_横手市_横手市の朝市",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/052035-015",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "092045_栃木県_佐野市_物産館一覧",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/092045-070",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "092100_栃木県_大田原市_市特産品の加盟店情報等",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/092100-006",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "122033_千葉県_市川市_公園・市民農園",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/122033-018",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "132063_東京都_府中市_市民農園一覧（平成30年4月1日現在）",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/132063-056",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "132063_東京都_府中市_府中産農産物直売所マップ（平成29年11月現在）",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/132063-057",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "142166_神奈川県_座間市_朝市・野菜等販売所情報",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/142166-001",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "18207_福井県_鯖江市_農産物直売所",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/18207-110",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "3220632_島根県_安来市_特産品",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/32206-013",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "37201_香川県_高松市_農業体験施設",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/37201-019",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "45404_宮崎県_木城町_農産物直売所",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/45404-003",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "dataset_title": "工場見学",
+      "resource_url": "https://www.geospatial.jp/ckan/dataset/factorytour",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "key": "eye_shimane_0",
+      "resource_url": "https://shimane-opendata.jp/resource_download/35296",
+      "resolved_url": "https://shimane-data.s3.ap-northeast-1.amazonaws.com/org_322067/resources/UazTbzc2BO6UUmL64iykmqNeX2wC6itihEy8Z0Kn.txt?response-content-disposition=attachment%3B%20filename%3D_________.csv%3B%20filename%2A%3Dutf-8%27%27%25E8%25A6%25B3%25E5%2585%2589%25E3%2583%25BB%25E4%25BD%2593%25E9%25A8%2593%25E6%2596%25BD%25E8%25A8%25AD%25E4%25B8%2580%25E8%25A6%25A7.csv&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAXAEMVRFCP3KL7QVK%2F20261230%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261230T034546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=2beac5d0571840b4b4c7c8ef39d77ae6ef29145e067f132b9f87a202c00909fe",
+      "cache_key": "raw_eye_shimane_0.csv",
+      "publisher": "安来市",
+      "dataset_title": "【安来市】観光・体験施設一覧",
+      "dataset_url": "https://shimane-opendata.jp/datasets/323",
+      "format": "CSV",
+      "resource_name": "観光・体験施設一覧",
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "https://shimane-opendata.jp/resources/35296",
+      "evidence": [
+        {
+          "file": "eye_shimane_0_11.html",
+          "url": "https://shimane-opendata.jp/resources/35296",
+          "kind": "resource_metadata"
+        }
+      ],
+      "series": "municipal_open_data"
+    },
+    {
+      "key": "eye_shimane_1",
+      "resource_url": "https://shimane-opendata.jp/resource_download/35460",
+      "resolved_url": "https://shimane-data.s3.ap-northeast-1.amazonaws.com/org_322067/resources/EcbxKvMrnCjROsYOuAJai3L4muDweg8Iea9BJ5I4.txt?response-content-disposition=attachment%3B%20filename%3D___________.csv%3B%20filename%2A%3Dutf-8%27%27%25E7%2589%25B9%25E7%2594%25A3%25E5%2593%2581%25E8%25A3%25BD%25E9%2580%25A0%25E3%2583%25BB%25E8%25B2%25A9%25E5%25A3%25B2%25E8%2580%2585%25E4%25B8%2580%25E8%25A6%25A7.csv&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAXAEMVRFCP3KL7QVK%2F20261230%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261230T034554Z&X-Amz-SignedHeaders=host&X-Amz-Expires=600&X-Amz-Signature=d7fe3acb22d529c3933dad49cbfa44632032d9a39a48ffc465c58c59a85d1b44",
+      "cache_key": "raw_eye_shimane_1.csv",
+      "publisher": "安来市",
+      "dataset_title": "【安来市】特産品製造・販売者一覧",
+      "dataset_url": "https://shimane-opendata.jp/datasets/370",
+      "format": "CSV",
+      "resource_name": "特産品製造・販売者一覧",
+      "license_id": "CC-BY (version unspecified)",
+      "license_url": "https://shimane-opendata.jp/resources/35460",
+      "evidence": [
+        {
+          "file": "eye_shimane_1_11.html",
+          "url": "https://shimane-opendata.jp/resources/35460",
+          "kind": "resource_metadata"
+        }
+      ],
+      "series": "municipal_open_data"
+    },
+    {
+      "resource_url": "https://hiroshima-opendata.dataeye.jp/resource_download/10144",
+      "dataset_title": "大竹市_マロンの里_直売所",
+      "status": "scope_deferred",
+      "reason": "画像は収集対象外"
+    },
+    {
+      "key": "education_index",
+      "resource_url": "https://www.maff.go.jp/j/syokuiku/taikenn/taikenn.html",
+      "resolved_url": "https://www.maff.go.jp/j/syokuiku/taikenn/taikenn.html",
+      "cache_key": "education_index.html",
+      "publisher": "農林水産省",
+      "dataset_title": "教育ファーム等の全国農林漁業体験スポット一覧：農林水産省",
+      "dataset_url": "https://www.maff.go.jp/j/syokuiku/taikenn/taikenn.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "kanto_farm_food",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/kau.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/kau.html",
+      "cache_key": "kanto_farm_food.html",
+      "publisher": "関東農政局",
+      "dataset_title": "関東で農産物を買う：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/kau.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "regional_farm_food_index"
+    },
+    {
+      "key": "kanto_farmstand",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/tyokubaijo.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/tyokubaijo.html",
+      "cache_key": "kanto_farmstand.html",
+      "publisher": "関東農政局",
+      "dataset_title": "関東の直売所：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/tyokubaijo.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "regional_farm_food_index"
+    },
+    {
+      "key": "kanto_kanagawa_experience",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_kanagawa.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_kanagawa.html",
+      "cache_key": "kanto_kanagawa_experience.html",
+      "publisher": "関東農政局",
+      "dataset_title": "食育に役立つ農林漁業体験スポット・工場見学一覧（神奈川県）：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_kanagawa.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "maff_sixth",
+      "resource_url": "https://www.maff.go.jp/j/nousin/inobe/6jika/nintei.html",
+      "resolved_url": "https://www.maff.go.jp/j/nousin/inobe/6jika/nintei.html",
+      "cache_key": "maff_sixth.html",
+      "publisher": "農林水産省",
+      "dataset_title": "六次産業化・地産地消法に基づく総合化事業計画等の認定について：農林水産省",
+      "dataset_url": "https://www.maff.go.jp/j/nousin/inobe/6jika/nintei.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "sixth_industry"
+    },
+    {
+      "key": "kanto_sixth",
+      "resource_url": "https://www.maff.go.jp/kanto/syokuryou/6jisangyo/ninnte.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syokuryou/6jisangyo/ninnte.html",
+      "cache_key": "kanto_sixth.html",
+      "publisher": "関東農政局",
+      "dataset_title": "六次産業化・地産地消法に基づく事業計画の認定について：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syokuryou/6jisangyo/ninnte.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "sixth_industry"
+    },
+    {
+      "key": "maff_sea",
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "resolved_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "cache_key": "maff_sea.html",
+      "publisher": "水産庁",
+      "dataset_title": "海業の推進：水産庁",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "jfa_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "sea_industry"
+    },
+    {
+      "key": "maff_sea_case",
+      "resource_url": "https://www.jfa.maff.go.jp/j/press/keikaku/261209.html",
+      "resolved_url": "https://www.jfa.maff.go.jp/j/press/keikaku/261209.html",
+      "cache_key": "maff_sea_case.html",
+      "publisher": "水産庁",
+      "dataset_title": "「海業の推進に取り組む地区」を募集します！：水産庁",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/press/keikaku/261209.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "jfa_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "sea_industry"
+    },
+    {
+      "key": "maff_sea_district_pdf",
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-73.pdf",
+      "status": "failed",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "maff_chisan_cases",
+      "resource_url": "https://www.maff.go.jp/j/nousin/inobe/chisan_chisyo/attach/pdf/torikumi-7.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/nousin/inobe/chisan_chisyo/attach/pdf/torikumi-7.pdf",
+      "cache_key": "maff_chisan_cases.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地産地消推進の取組の事例 目次",
+      "dataset_url": "https://www.maff.go.jp/j/nousin/inobe/chisan_chisyo/attach/pdf/torikumi-7.pdf",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "local_food_cases"
+    },
+    {
+      "key": "edu_北海道",
+      "resource_url": "https://www.maff.go.jp/hokkaido/anzen/shokuikud.html",
+      "resolved_url": "https://www.maff.go.jp/hokkaido/anzen/shokuikud.html",
+      "cache_key": "edu_北海道.html",
+      "publisher": "北海道農政事務所",
+      "dataset_title": "北海道における農林漁業体験スポット：北海道農政事務所",
+      "dataset_url": "https://www.maff.go.jp/hokkaido/anzen/shokuikud.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_北海道.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_東北",
+      "resource_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/taiken.html",
+      "resolved_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/taiken.html",
+      "cache_key": "edu_東北.html",
+      "publisher": "東北農政局",
+      "dataset_title": "農林漁業体験の推進：東北農政局",
+      "dataset_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/taiken.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_東北.html",
+          "url": "https://www.maff.go.jp/tohoku/use/riyou.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_関東",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/factory.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/factory.html",
+      "cache_key": "edu_関東.html",
+      "publisher": "関東農政局",
+      "dataset_title": "食育に役立つ農林漁業体験スポット・工場見学：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/factory.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_北陸",
+      "resource_url": "https://www.maff.go.jp/hokuriku/safe/farm/kyoikufarm_shokuikutaiken.html",
+      "resolved_url": "https://www.maff.go.jp/hokuriku/safe/farm/kyoikufarm_shokuikutaiken.html",
+      "cache_key": "edu_北陸.html",
+      "publisher": "北陸農政局",
+      "dataset_title": "教育ファーム・食の体験：北陸農政局",
+      "dataset_url": "https://www.maff.go.jp/hokuriku/safe/farm/kyoikufarm_shokuikutaiken.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_北陸.html",
+          "url": "https://www.maff.go.jp/hokuriku/etc/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_東海",
+      "resource_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/shokuiku/kigyo/ichiran/index.html",
+      "resolved_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/shokuiku/kigyo/ichiran/index.html",
+      "cache_key": "edu_東海.html",
+      "publisher": "東海農政局",
+      "dataset_title": "食・農林漁業体験受入団体等、工場・市場見学一覧の紹介：東海農政局",
+      "dataset_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/shokuiku/kigyo/ichiran/index.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_東海.html",
+          "url": "https://www.maff.go.jp/tokai/use/about_link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_近畿",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikensisetu.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikensisetu.html",
+      "cache_key": "edu_近畿.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "近畿管内の農林漁業体験施設：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikensisetu.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_中国四国",
+      "resource_url": "https://www.maff.go.jp/chushi/syokuiku/taiken.html",
+      "resolved_url": "https://www.maff.go.jp/chushi/syokuiku/taiken.html",
+      "cache_key": "edu_中国四国.html",
+      "publisher": "中国四国農政局",
+      "dataset_title": "中国四国の農林漁業体験スポット：中国四国農政局",
+      "dataset_url": "https://www.maff.go.jp/chushi/syokuiku/taiken.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_中国四国.html",
+          "url": "https://www.maff.go.jp/chushi/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_九州",
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/kyoikufarm.html",
+      "resolved_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/kyoikufarm.html",
+      "cache_key": "edu_九州.html",
+      "publisher": "九州農政局",
+      "dataset_title": "農林漁業体験（教育ファーム）：九州農政局",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/kyoikufarm.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_九州.html",
+          "url": "https://www.maff.go.jp/kyusyu/use/link_riyou.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_沖縄",
+      "resource_url": "https://www.ogb.go.jp/nousui/syokusan/nousui_syoku_kankei",
+      "status": "scope_deferred",
+      "reason": "公式移転案内のみで体験データなし"
+    },
+    {
+      "key": "sixth_cumulative",
+      "resource_url": "https://www.maff.go.jp/j/nousin/inobe/6jika/attach/pdf/nintei-74.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/nousin/inobe/6jika/attach/pdf/nintei-74.pdf",
+      "cache_key": "sixth_cumulative.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "六次産業化・地産地消法に基づく事業計画の認定の概要（令和8年10月末）",
+      "dataset_url": "https://www.maff.go.jp/j/nousin/inobe/6jika/attach/pdf/nintei-74.pdf",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "sixth_industry"
+    },
+    {
+      "key": "sixth_list",
+      "resource_url": "https://www.maff.go.jp/j/nousin/inobe/6jika/attach/pdf/nintei-75.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/nousin/inobe/6jika/attach/pdf/nintei-75.pdf",
+      "cache_key": "sixth_list.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "六次産業化・地産地消法認定総合化事業計画一覧",
+      "dataset_url": "https://www.maff.go.jp/j/nousin/inobe/6jika/attach/pdf/nintei-75.pdf",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "sixth_industry"
+    },
+    {
+      "key": "sea_districts",
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/250404umigyouyoutorikumutiku_total.pdf",
+      "resolved_url": "https://www.jfa.maff.go.jp/j/keikaku/250404umigyouyoutorikumutiku_total.pdf",
+      "cache_key": "sea_districts.pdf",
+      "publisher": "水産庁",
+      "dataset_title": "海業の推進に取り組む地区一覧",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/250404umigyouyoutorikumutiku_total.pdf",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "jfa_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "sea_industry"
+    },
+    {
+      "key": "sea_trial",
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-118.pdf",
+      "resolved_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-118.pdf",
+      "cache_key": "sea_trial.pdf",
+      "publisher": "水産庁",
+      "dataset_title": "実証的に海業の計画策定に取り組む地区一覧",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-118.pdf",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "jfa_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "sea_industry"
+    },
+    {
+      "key": "sea_model",
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-30.pdf",
+      "resolved_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-30.pdf",
+      "cache_key": "sea_model.pdf",
+      "publisher": "水産庁",
+      "dataset_title": "海業振興モデル地区選定地区一覧",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-30.pdf",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "jfa_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "sea_industry"
+    },
+    {
+      "key": "factory_index",
+      "resource_url": "https://www.maff.go.jp/j/syokuiku/kengaku/top.html",
+      "resolved_url": "https://www.maff.go.jp/j/syokuiku/kengaku/top.html",
+      "cache_key": "factory_index.html",
+      "publisher": "農林水産省",
+      "dataset_title": "全国工場見学・市場見学一覧：農林水産省",
+      "dataset_url": "https://www.maff.go.jp/j/syokuiku/kengaku/top.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_001",
+      "resource_url": "https://www.maff.go.jp/hokkaido/anzen/shokuikuf.html",
+      "resolved_url": "https://www.maff.go.jp/hokkaido/anzen/shokuikuf.html",
+      "cache_key": "edu_detail_001.html",
+      "publisher": "北海道農政事務所",
+      "dataset_title": "農林漁業体験・工場見学：北海道農政事務所",
+      "dataset_url": "https://www.maff.go.jp/hokkaido/anzen/shokuikuf.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_北海道.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_002",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_ibaraki.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_ibaraki.html",
+      "cache_key": "edu_detail_002.html",
+      "publisher": "関東農政局",
+      "dataset_title": "食育に役立つ農林漁業体験スポット・工場見学一覧（茨城県）：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_ibaraki.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_003",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_tochigi.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_tochigi.html",
+      "cache_key": "edu_detail_003.html",
+      "publisher": "関東農政局",
+      "dataset_title": "食育に役立つ農林漁業体験スポット・工場見学一覧（栃木県）：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_tochigi.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_004",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_gunma.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_gunma.html",
+      "cache_key": "edu_detail_004.html",
+      "publisher": "関東農政局",
+      "dataset_title": "食育に役立つ農林漁業体験スポット・工場見学一覧（群馬県）：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_gunma.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_005",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_saitama.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_saitama.html",
+      "cache_key": "edu_detail_005.html",
+      "publisher": "関東農政局",
+      "dataset_title": "食育に役立つ農林漁業体験スポット・工場見学一覧（埼玉県）：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_saitama.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_006",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_chiba.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_chiba.html",
+      "cache_key": "edu_detail_006.html",
+      "publisher": "関東農政局",
+      "dataset_title": "食育に役立つ農林漁業体験スポット・工場見学一覧（千葉県）：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_chiba.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_007",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_tokyo.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_tokyo.html",
+      "cache_key": "edu_detail_007.html",
+      "publisher": "関東農政局",
+      "dataset_title": "食育に役立つ農林漁業体験スポット・工場見学一覧（東京都）：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_tokyo.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_008",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_yamanashi.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_yamanashi.html",
+      "cache_key": "edu_detail_008.html",
+      "publisher": "関東農政局",
+      "dataset_title": "食育に役立つ農林漁業体験スポット・工場見学一覧（山梨県）：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_yamanashi.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_009",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_nagano.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_nagano.html",
+      "cache_key": "edu_detail_009.html",
+      "publisher": "関東農政局",
+      "dataset_title": "食育に役立つ農林漁業体験スポット・工場見学一覧（長野県）：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_nagano.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_010",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_shizuoka.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_shizuoka.html",
+      "cache_key": "edu_detail_010.html",
+      "publisher": "関東農政局",
+      "dataset_title": "食育に役立つ農林漁業体験スポット・工場見学一覧（静岡県）：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/taiken/syokunou_taiken_shizuoka.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_011",
+      "resource_url": "https://www.maff.go.jp/hokuriku/safe/farm/index.html",
+      "resolved_url": "https://www.maff.go.jp/hokuriku/safe/farm/index.html",
+      "cache_key": "edu_detail_011.html",
+      "publisher": "北陸農政局",
+      "dataset_title": "すすめよう！教育ファーム（農林漁業体験）：北陸農政局",
+      "dataset_url": "https://www.maff.go.jp/hokuriku/safe/farm/index.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_北陸.html",
+          "url": "https://www.maff.go.jp/hokuriku/etc/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_012",
+      "resource_url": "https://www.maff.go.jp/hokuriku/safe/farm/shokunotaiken.html",
+      "resolved_url": "https://www.maff.go.jp/hokuriku/safe/farm/shokunotaiken.html",
+      "cache_key": "edu_detail_012.html",
+      "publisher": "北陸農政局",
+      "dataset_title": "食の体験（工場見学等施設一覧）：北陸農政局",
+      "dataset_url": "https://www.maff.go.jp/hokuriku/safe/farm/shokunotaiken.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_北陸.html",
+          "url": "https://www.maff.go.jp/hokuriku/etc/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_013",
+      "resource_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/shokuiku/kigyo/ichiran/detail.html",
+      "resolved_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/shokuiku/kigyo/ichiran/detail.html",
+      "cache_key": "edu_detail_013.html",
+      "publisher": "東海農政局",
+      "dataset_title": "食・農林漁業体験受入団体等、工場・市場見学一覧 詳細情報：東海農政局",
+      "dataset_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/shokuiku/kigyo/ichiran/detail.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_東海.html",
+          "url": "https://www.maff.go.jp/tokai/use/about_link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_014",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenshiga.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenshiga.html",
+      "cache_key": "edu_detail_014.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "農業体験施設（滋賀県）：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenshiga.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_015",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenkyoto.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenkyoto.html",
+      "cache_key": "edu_detail_015.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "農林漁業体験施設（京都府）：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenkyoto.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_016",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenosaka.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenosaka.html",
+      "cache_key": "edu_detail_016.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "農業体験施設（大阪府）：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenosaka.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_017",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenhyogo.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenhyogo.html",
+      "cache_key": "edu_detail_017.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "農林漁業体験施設（兵庫県）：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenhyogo.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_018",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikennara.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikennara.html",
+      "cache_key": "edu_detail_018.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "農業体験施設（奈良県）：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikennara.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_019",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenwakayama.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenwakayama.html",
+      "cache_key": "edu_detail_019.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "農業体験施設（和歌山県）：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/taikenwakayama.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_020",
+      "resource_url": "https://www.maff.go.jp/chushi/syokuiku/kengaku.html",
+      "resolved_url": "https://www.maff.go.jp/chushi/syokuiku/kengaku.html",
+      "cache_key": "edu_detail_020.html",
+      "publisher": "中国四国農政局",
+      "dataset_title": "中国四国の工場見学スポット：中国四国農政局",
+      "dataset_url": "https://www.maff.go.jp/chushi/syokuiku/kengaku.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_中国四国.html",
+          "url": "https://www.maff.go.jp/chushi/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_detail_021",
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/map/img/190329.html",
+      "resolved_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/map/img/190329.html",
+      "cache_key": "edu_detail_021.html",
+      "publisher": "九州農政局",
+      "dataset_title": "酪農体験スポット一覧表：九州農政局",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/map/img/190329.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_九州.html",
+          "url": "https://www.maff.go.jp/kyusyu/use/link_riyou.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "factory_region_000",
+      "resource_url": "https://www.maff.go.jp/hokkaido/anzen/shokuikuc.html",
+      "resolved_url": "https://www.maff.go.jp/hokkaido/anzen/shokuikuc.html",
+      "cache_key": "factory_region_000.html",
+      "publisher": "北海道農政事務所",
+      "dataset_title": "工場を見学してみよう♪：北海道農政事務所",
+      "dataset_url": "https://www.maff.go.jp/hokkaido/anzen/shokuikuc.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_北海道.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "factory_region_001",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakuhyoshi.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakuhyoshi.html",
+      "cache_key": "factory_region_001.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "工場見学等施設一覧：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakuhyoshi.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "factory_region_002",
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "resolved_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "cache_key": "factory_region_002.html",
+      "publisher": "九州農政局",
+      "dataset_title": "九州工場見学・市場見学一覧：九州農政局",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_九州.html",
+          "url": "https://www.maff.go.jp/kyusyu/use/link_riyou.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "hokuriku_spot",
+      "resource_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenspot.html",
+      "resolved_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenspot.html",
+      "cache_key": "hokuriku_spot.html",
+      "publisher": "北陸農政局",
+      "dataset_title": "農林漁業体験スポット一覧：北陸農政局",
+      "dataset_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenspot.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_北陸.html",
+          "url": "https://www.maff.go.jp/hokuriku/etc/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "forest_area",
+      "resource_url": "https://www.rinya.maff.go.jp/j/sin_riyou/morigyo/forest_activity/info/suishin_area.html",
+      "resolved_url": "https://www.rinya.maff.go.jp/j/sin_riyou/morigyo/forest_activity/info/suishin_area.html",
+      "cache_key": "forest_area.html",
+      "publisher": "林野庁",
+      "dataset_title": "森林サービス産業推進地域のご紹介：林野庁",
+      "dataset_url": "https://www.rinya.maff.go.jp/j/sin_riyou/morigyo/forest_activity/info/suishin_area.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "forest_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "forest_service"
+    },
+    {
+      "key": "kanto_restaurant",
+      "resource_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/nouka-restaurant.html",
+      "resolved_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/nouka-restaurant.html",
+      "cache_key": "kanto_restaurant.html",
+      "publisher": "関東農政局",
+      "dataset_title": "関東の農家レストラン：関東農政局",
+      "dataset_url": "https://www.maff.go.jp/kanto/syo_an/seikatsu/shokuiku/nouka-restaurant.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_関東.html",
+          "url": "https://www.maff.go.jp/kanto/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "regional_farm_food_index"
+    },
+    {
+      "key": "maff_food_cases",
+      "resource_url": "https://www.maff.go.jp/j/syokuiku/jirei/agri_taiken.html",
+      "resolved_url": "https://www.maff.go.jp/j/syokuiku/jirei/agri_taiken.html",
+      "cache_key": "maff_food_cases.html",
+      "publisher": "農林水産省",
+      "dataset_title": "農林漁業体験：農林水産省",
+      "dataset_url": "https://www.maff.go.jp/j/syokuiku/jirei/agri_taiken.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_more_004",
+      "resource_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_n.html",
+      "resolved_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_n.html",
+      "cache_key": "edu_more_004.html",
+      "publisher": "北陸農政局",
+      "dataset_title": "農林漁業体験活動の取組紹介（新潟）：北陸農政局",
+      "dataset_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_n.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_北陸.html",
+          "url": "https://www.maff.go.jp/hokuriku/etc/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_more_005",
+      "resource_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_t.html",
+      "resolved_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_t.html",
+      "cache_key": "edu_more_005.html",
+      "publisher": "北陸農政局",
+      "dataset_title": "農林漁業体験活動の取組紹介（富山）：北陸農政局",
+      "dataset_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_t.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_北陸.html",
+          "url": "https://www.maff.go.jp/hokuriku/etc/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_more_006",
+      "resource_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_i.html",
+      "resolved_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_i.html",
+      "cache_key": "edu_more_006.html",
+      "publisher": "北陸農政局",
+      "dataset_title": "農林漁業体験活動の取組紹介（石川）：北陸農政局",
+      "dataset_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_i.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_北陸.html",
+          "url": "https://www.maff.go.jp/hokuriku/etc/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_more_007",
+      "resource_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_f.html",
+      "resolved_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_f.html",
+      "cache_key": "edu_more_007.html",
+      "publisher": "北陸農政局",
+      "dataset_title": "農林漁業体験活動の取組紹介（福井）：北陸農政局",
+      "dataset_url": "https://www.maff.go.jp/hokuriku/safe/farm/ichiran/taikenkatudou_f.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_北陸.html",
+          "url": "https://www.maff.go.jp/hokuriku/etc/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_more_008",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakusiga.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakusiga.html",
+      "cache_key": "edu_more_008.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "工場見学等施設（滋賀県）：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakusiga.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_more_009",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakukyoto.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakukyoto.html",
+      "cache_key": "edu_more_009.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "工場見学等施設（京都府）：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakukyoto.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_more_010",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakuosaka.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakuosaka.html",
+      "cache_key": "edu_more_010.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "工場見学等施設（大阪府）：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakuosaka.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "edu_more_011",
+      "resource_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakuhyogo.html",
+      "resolved_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakuhyogo.html",
+      "cache_key": "edu_more_011.html",
+      "publisher": "近畿農政局",
+      "dataset_title": "工場見学等施設（兵庫県）：近畿農政局",
+      "dataset_url": "https://www.maff.go.jp/kinki/syouhi/seikatu/syokuiku/kengakuhyogo.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "policy_r_近畿.html",
+          "url": "https://www.maff.go.jp/kinki/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "agri_food_experience"
+    },
+    {
+      "key": "market_index",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/",
+      "cache_key": "market_index.html",
+      "publisher": "農林水産省",
+      "dataset_title": "卸売市場情報：農林水産省",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market"
+    },
+    {
+      "key": "market_local",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "cache_key": "market_local.html",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場：農林水産省",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market"
+    },
+    {
+      "key": "market_central_links",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/link.html",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/link.html",
+      "cache_key": "market_central_links.html",
+      "publisher": "農林水産省",
+      "dataset_title": "全国の中央卸売市場へのリンク：農林水産省",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/link.html",
+      "format": "HTML",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market"
+    },
+    {
+      "key": "market_detailed",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/240909.html",
+      "status": "scope_deferred",
+      "reason": "市場改善等の状況表索引、今回の施設台帳とは別"
+    },
+    {
+      "key": "market_central_pdf",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/index-213.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/index-213.pdf",
+      "cache_key": "market_central_pdf.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "中央卸売市場一覧（令和7年4月）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/index-213.pdf",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market"
+    },
+    {
+      "key": "market_local_summary",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/index-72.pdf",
+      "status": "scope_deferred",
+      "reason": "画像混在の実態調査。施設一覧でない"
+    },
+    {
+      "key": "market_pref_03",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-221.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-221.pdf",
+      "cache_key": "market_pref_03.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（北海道）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "北海道"
+    },
+    {
+      "key": "market_pref_04",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-200.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-200.pdf",
+      "cache_key": "market_pref_04.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（青森県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "青森県"
+    },
+    {
+      "key": "market_pref_05",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-201.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-201.pdf",
+      "cache_key": "market_pref_05.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（岩手県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "岩手県"
+    },
+    {
+      "key": "market_pref_06",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-202.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-202.pdf",
+      "cache_key": "market_pref_06.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（宮城県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "宮城県"
+    },
+    {
+      "key": "market_pref_07",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-198.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-198.pdf",
+      "cache_key": "market_pref_07.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（秋田県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "秋田県"
+    },
+    {
+      "key": "market_pref_08",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-35.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-35.pdf",
+      "cache_key": "market_pref_08.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（山形県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "山形県"
+    },
+    {
+      "key": "market_pref_09",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-186.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-186.pdf",
+      "cache_key": "market_pref_09.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（福島県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "福島県"
+    },
+    {
+      "key": "market_pref_10",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-119.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-119.pdf",
+      "cache_key": "market_pref_10.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（茨城県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "茨城県"
+    },
+    {
+      "key": "market_pref_11",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-187.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-187.pdf",
+      "cache_key": "market_pref_11.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（栃木県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "栃木県"
+    },
+    {
+      "key": "market_pref_12",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-13.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-13.pdf",
+      "cache_key": "market_pref_12.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（群馬県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "群馬県"
+    },
+    {
+      "key": "market_pref_13",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-203.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-203.pdf",
+      "cache_key": "market_pref_13.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（埼玉県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "埼玉県"
+    },
+    {
+      "key": "market_pref_14",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-204.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-204.pdf",
+      "cache_key": "market_pref_14.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（千葉県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "千葉県"
+    },
+    {
+      "key": "market_pref_15",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-121.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-121.pdf",
+      "cache_key": "market_pref_15.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（東京都）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "東京都"
+    },
+    {
+      "key": "market_pref_16",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-205.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-205.pdf",
+      "cache_key": "market_pref_16.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（神奈川県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "神奈川県"
+    },
+    {
+      "key": "market_pref_17",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-208.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-208.pdf",
+      "cache_key": "market_pref_17.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（新潟県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "新潟県"
+    },
+    {
+      "key": "market_pref_18",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-209.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-209.pdf",
+      "cache_key": "market_pref_18.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（富山県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "富山県"
+    },
+    {
+      "key": "market_pref_19",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-210.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-210.pdf",
+      "cache_key": "market_pref_19.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（石川県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "石川県"
+    },
+    {
+      "key": "market_pref_20",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-159.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-159.pdf",
+      "cache_key": "market_pref_20.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（福井県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "福井県"
+    },
+    {
+      "key": "market_pref_21",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-8.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-8.pdf",
+      "cache_key": "market_pref_21.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（山梨県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "山梨県"
+    },
+    {
+      "key": "market_pref_22",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-207.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-207.pdf",
+      "cache_key": "market_pref_22.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（長野県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "長野県"
+    },
+    {
+      "key": "market_pref_23",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-211.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-211.pdf",
+      "cache_key": "market_pref_23.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（岐阜県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "岐阜県"
+    },
+    {
+      "key": "market_pref_24",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-206.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-206.pdf",
+      "cache_key": "market_pref_24.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（静岡県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "静岡県"
+    },
+    {
+      "key": "market_pref_25",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-191.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-191.pdf",
+      "cache_key": "market_pref_25.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（愛知県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "愛知県"
+    },
+    {
+      "key": "market_pref_26",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-73.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-73.pdf",
+      "cache_key": "market_pref_26.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（三重県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "三重県"
+    },
+    {
+      "key": "market_pref_27",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-81.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-81.pdf",
+      "cache_key": "market_pref_27.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（滋賀県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "滋賀県"
+    },
+    {
+      "key": "market_pref_28",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-212.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-212.pdf",
+      "cache_key": "market_pref_28.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（京都府）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "京都府"
+    },
+    {
+      "key": "market_pref_29",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-213.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-213.pdf",
+      "cache_key": "market_pref_29.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（大阪府）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "大阪府"
+    },
+    {
+      "key": "market_pref_30",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-192.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-192.pdf",
+      "cache_key": "market_pref_30.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（兵庫県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "兵庫県"
+    },
+    {
+      "key": "market_pref_31",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-146.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-146.pdf",
+      "cache_key": "market_pref_31.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（奈良県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "奈良県"
+    },
+    {
+      "key": "market_pref_32",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-193.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-193.pdf",
+      "cache_key": "market_pref_32.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（和歌山県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "和歌山県"
+    },
+    {
+      "key": "market_pref_33",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-15.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-15.pdf",
+      "cache_key": "market_pref_33.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（鳥取県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "鳥取県"
+    },
+    {
+      "key": "market_pref_34",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-47.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-47.pdf",
+      "cache_key": "market_pref_34.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（島根県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "島根県"
+    },
+    {
+      "key": "market_pref_35",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-214.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-214.pdf",
+      "cache_key": "market_pref_35.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（岡山県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "岡山県"
+    },
+    {
+      "key": "market_pref_36",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-215.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-215.pdf",
+      "cache_key": "market_pref_36.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（広島県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "広島県"
+    },
+    {
+      "key": "market_pref_37",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-216.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-216.pdf",
+      "cache_key": "market_pref_37.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（山口県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "山口県"
+    },
+    {
+      "key": "market_pref_38",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-76.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-76.pdf",
+      "cache_key": "market_pref_38.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（徳島県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "徳島県"
+    },
+    {
+      "key": "market_pref_39",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-6.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-6.pdf",
+      "cache_key": "market_pref_39.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（香川県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "香川県"
+    },
+    {
+      "key": "market_pref_40",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-148.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-148.pdf",
+      "cache_key": "market_pref_40.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（愛媛県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "愛媛県"
+    },
+    {
+      "key": "market_pref_41",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-179.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-179.pdf",
+      "cache_key": "market_pref_41.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（高知県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "高知県"
+    },
+    {
+      "key": "market_pref_42",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-217.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-217.pdf",
+      "cache_key": "market_pref_42.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（福岡県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "福岡県"
+    },
+    {
+      "key": "market_pref_43",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-197.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-197.pdf",
+      "cache_key": "market_pref_43.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（佐賀県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "佐賀県"
+    },
+    {
+      "key": "market_pref_44",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-218.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-218.pdf",
+      "cache_key": "market_pref_44.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（長崎県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "長崎県"
+    },
+    {
+      "key": "market_pref_45",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-151.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-151.pdf",
+      "cache_key": "market_pref_45.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（熊本県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "熊本県"
+    },
+    {
+      "key": "market_pref_46",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-161.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-161.pdf",
+      "cache_key": "market_pref_46.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（大分県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "大分県"
+    },
+    {
+      "key": "market_pref_47",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-219.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-219.pdf",
+      "cache_key": "market_pref_47.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（宮崎県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "宮崎県"
+    },
+    {
+      "key": "market_pref_48",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-220.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-220.pdf",
+      "cache_key": "market_pref_48.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（鹿児島県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "鹿児島県"
+    },
+    {
+      "key": "market_pref_49",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-67.pdf",
+      "resolved_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/chihou-67.pdf",
+      "cache_key": "market_pref_49.pdf",
+      "publisher": "農林水産省",
+      "dataset_title": "地方卸売市場の認定について（沖縄県）",
+      "dataset_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/chihou.html",
+      "format": "PDF",
+      "license_id": "PDL1.0",
+      "license_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "evidence": [
+        {
+          "file": "maff_policy.html",
+          "url": "https://www.maff.go.jp/j/use/link.html",
+          "kind": "policy"
+        }
+      ],
+      "series": "wholesale_market",
+      "prefecture": "沖縄県"
+    },
+    {
+      "key": "market_central_2026",
+      "resource_url": "https://www.maff.go.jp/j/shokusan/sijyo/info/attach/pdf/240909-117.pdf",
+      "status": "scope_deferred",
+      "reason": "市場業務規程等の改善状況表で施設台帳ではない"
+    },
+    {
+      "key": "hokkaido_farm",
+      "resource_url": "https://www.pref.hokkaido.lg.jp/ns/sas/hureaifarm/hureai-top.html",
+      "status": "license_review",
+      "reason": "通常ウェブページの原本再配布条件未確認。個別オープンデータを優先。"
+    },
+    {
+      "key": "kobe_farm",
+      "resource_url": "https://www.city.kobe.lg.jp/a67688/kannkounouen.html",
+      "status": "license_review",
+      "reason": "通常ウェブページの原本再配布条件未確認。個別オープンデータを優先。"
+    },
+    {
+      "key": "aichi_gis",
+      "resource_url": "https://lg.maps.pref.aichi.jp/opendata.html",
+      "status": "license_review",
+      "reason": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "key": "sagamihara_market",
+      "resource_url": "https://opendata.city.sagamihara.kanagawa.jp/ja/dataset/asaichi",
+      "status": "license_review",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "ishikawa_stand",
+      "resource_url": "https://www.pref.ishikawa.lg.jp/nousei/brand/tisantisyou/tyokubai.html",
+      "status": "license_review",
+      "reason": "通常ウェブページの原本再配布条件未確認。個別オープンデータを優先。"
+    },
+    {
+      "key": "ishikawa_food",
+      "resource_url": "https://www.pref.ishikawa.lg.jp/nousei/brand/tisantisyou/syunjibakyouryokuten.html",
+      "status": "license_review",
+      "reason": "通常ウェブページの原本再配布条件未確認。個別オープンデータを優先。"
+    },
+    {
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-127.pdf",
+      "dataset_title": "海業の推進について(PDF : 1,190KB)",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-26.pdf",
+      "dataset_title": "海業の取組事例(PDF : 3,507KB)",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-119.pdf",
+      "dataset_title": "海業ポスター(PDF : 950KB)",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-2.pdf",
+      "dataset_title": "海業振興モデル地区について(PDF : 135KB)",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-202.pdf",
+      "dataset_title": "海業に取り組む皆様へ（令和8年度版海業支援パッケージ・本編）(PDF : 742KB)",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-201.pdf",
+      "dataset_title": "海業に取り組む皆様へ（令和8年度版海業支援パッケージ・別冊施策概要集）(PDF : 23,303KB)",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-162.pdf",
+      "dataset_title": "海業振興総合相談窓口「海業振興コンシェルジュ」(PDF : 237KB)",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-177.pdf",
+      "dataset_title": "●令和8年度 各都道府県の海業に係るお問い合わせ先（令和8年4月現在）(PDF : 149KB)",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.jfa.maff.go.jp/j/keikaku/attach/pdf/230718-70.pdf",
+      "dataset_title": "海業の取組事例集(PDF : 11,430KB)",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/keikaku/230718.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.jfa.maff.go.jp/j/press/keikaku/attach/pdf/261209-2.pdf",
+      "dataset_title": "「海業の推進に取り組む地区」公募要領(PDF : 197KB)",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/press/keikaku/261209.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.jfa.maff.go.jp/j/press/keikaku/attach/pdf/261209-1.pdf",
+      "dataset_title": "（参考）海業の取組事例集(PDF : 11,430KB)",
+      "dataset_url": "https://www.jfa.maff.go.jp/j/press/keikaku/261209.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/attach/pdf/taiken-2.pdf",
+      "dataset_title": "青森県農林漁業体験マップ(PDF : 692KB)",
+      "dataset_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/taiken.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/attach/pdf/taiken-3.pdf",
+      "dataset_title": "岩手県農林漁業体験マップ(PDF : 511KB)",
+      "dataset_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/taiken.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/attach/pdf/taiken-25.pdf",
+      "dataset_title": "宮城県農林漁業体験マップ(PDF : 2,835KB)",
+      "dataset_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/taiken.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/attach/pdf/taiken-4.pdf",
+      "dataset_title": "秋田県農林漁業体験マップ(PDF : 627KB)",
+      "dataset_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/taiken.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/attach/pdf/taiken-5.pdf",
+      "dataset_title": "山形県農林漁業体験マップ(PDF : 768KB)",
+      "dataset_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/taiken.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/attach/pdf/taiken-6.pdf",
+      "dataset_title": "福島県農林漁業体験マップ(PDF : 635KB)",
+      "dataset_url": "https://www.maff.go.jp/tohoku/syouan/syokuiku/taiken.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/attach/pdf/kyoikufarm-35.pdf",
+      "dataset_title": "ふくおか農林漁業体験ツアー",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/kyoikufarm.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/attach/pdf/kyoikufarm-15.pdf",
+      "dataset_title": "佐賀市三瀬体験農園",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/kyoikufarm.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/map/attach/pdf/syokuikumap-593.pdf",
+      "dataset_title": "西山田観光農園",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/kyoikufarm.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/map/attach/pdf/syokuikumap-612.pdf",
+      "dataset_title": "おおむら夢ファームシュシュ",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/kyoikufarm.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/attach/pdf/kyoikufarm-37.pdf",
+      "dataset_title": "下郷農業協同組合稲作体験交流",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/kyoikufarm.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/attach/pdf/kyoikufarm-12.pdf",
+      "dataset_title": "NPO法人教育ファーム宮崎・綾",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/kyoikufarm.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/attach/pdf/kyoikufarm-48.pdf",
+      "dataset_title": "川路ぶどう園・第1農園・第2農園",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/kyoikufarm/kyoikufarm.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/map/img/attach/pdf/190329-15.pdf",
+      "dataset_title": "オオヤブデイリーファーム(PDF : 153KB)",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/map/img/190329.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-38.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-39.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-40.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-41.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-42.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-43.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-45.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-46.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-47.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-48.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-49.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-50.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-51.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-52.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-53.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-54.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-55.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-56.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-57.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-58.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-59.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-60.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-61.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-62.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-63.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-64.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-65.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-66.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-67.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-68.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-69.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-70.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-71.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/attach/pdf/kengaku-72.pdf",
+      "dataset_title": "見学の内容おすすめポイント",
+      "dataset_url": "https://www.maff.go.jp/kyusyu/syohianzen/hiroba/island/koryukai/kengaku.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.rinya.maff.go.jp/j/sin_riyou/morigyo/forest_activity/info/attach/pdf/suishin_area-45.pdf",
+      "dataset_title": "【地図】森林サービス産業の創出・推進に取り組む地域（令和8年10月末時点）(PDF : 279KB)",
+      "dataset_url": "https://www.rinya.maff.go.jp/j/sin_riyou/morigyo/forest_activity/info/suishin_area.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    },
+    {
+      "resource_url": "https://www.rinya.maff.go.jp/j/sin_riyou/morigyo/forest_activity/info/attach/pdf/suishin_area-46.pdf",
+      "dataset_title": "森林サービス産業推進地域の紹介シート一式（令和8年11月末版）(PDF : 18,088KB)",
+      "dataset_url": "https://www.rinya.maff.go.jp/j/sin_riyou/morigyo/forest_activity/info/suishin_area.html",
+      "status": "scope_deferred",
+      "reason": "案内PDFは写真・第三者素材の可能性。個別確認待ち。"
+    }
+  ]
+}
