@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "holds": 7
+  },
+  "holds": [
+    {
+      "slug": "9d552da74ad28bb92ddfb5ba",
+      "name_ja": "京都市洛西竹林公園",
+      "title": "Kyoto Bamboo Park",
+      "filename": "Bamboo Park, Kyoto Japan; by Don Ramey Logan.jpg",
+      "reason": "wrong location (Sagano bamboo forest, not Rakusai Bamboo Park)"
+    },
+    {
+      "slug": "209a7b2983ff62775c2b0be1",
+      "name_ja": "大雪山の紅葉 チングルマ",
+      "title": "Daisetsuzan Autumn Alpine Avens",
+      "filename": "チングルマの群生（Geum pentapetalum clumps） - panoramio.jpg",
+      "reason": "season not established"
+    },
+    {
+      "slug": "7388e7123264961b76e6a9ca",
+      "name_ja": "流氷",
+      "title": "Shiretoko Drift Ice",
+      "filename": "Hokkaido-Aurora-xl.jpg",
+      "reason": "Abashiri, not Shiretoko"
+    },
+    {
+      "slug": "14dfdcc496157c2d0343e358",
+      "name_ja": "岩井崎 潮吹き岩",
+      "title": "Iwaisaki Blowhole",
+      "filename": "岩井崎Iwai-saki - panoramio (1).jpg",
+      "reason": "Contact sheet shows a seawall rather than the Iwaisaki blowhole."
+    },
+    {
+      "slug": "38a49b1f31a8c86cb800c31f",
+      "name_ja": "桂島",
+      "title": "Katsurajima Island",
+      "filename": "桂島の安山岩自破砕溶岩.jpg",
+      "reason": "no specific Shimane location in source"
+    },
+    {
+      "slug": "b3cc4d482f72ae37668b052b",
+      "name_ja": "霧氷",
+      "title": "Unzen Rime Ice",
+      "filename": "UnzenHanabouro.jpg",
+      "reason": "Commons migration review pending"
+    },
+    {
+      "slug": "4197dcece38a73460fb43bcd",
+      "name_ja": "種差海岸のお花畑",
+      "title": "Tanesashi Coast Flower Fields",
+      "filename": "種差海岸遊歩道20240927-P1057812.jpg",
+      "reason": "walkway, flowers not established"
+    }
+  ]
+}

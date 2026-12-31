@@ -85,10 +85,11 @@ def detail(g):
         if ph["requested_attribution"] and ph["requested_attribution"] != credit:
             credit += " / " + ph["requested_attribution"]
         scope = (" · " + ph["scope_note"]) if ph.get("scope_note") else ""
+        asset_label = "Wikimedia original" if ph.get("rendered_asset_type") == "original" else "Wikimedia thumbnail"
         photo = (f'<figure class="place-photo"><img src="../photos/{esc(Path(ph["image_path"]).name)}" '
                  f'alt="{esc(g["title"])}" width="{ph["width"]}" height="{ph["height"]}">'
                  f'<figcaption>{esc(credit)} · {link(ph["file_page"], ph["file_title"])} · '
-                 f'{link(ph["license_url"], ph["license_id"])} · Wikimedia thumbnail, no local edits{esc(scope)}</figcaption></figure>')
+                 f'{link(ph["license_url"], ph["license_id"])} · {esc(asset_label)}, no local edits{esc(scope)}</figcaption></figure>')
     body = f"""<article class="detail"><a class="back" href="../index.html">All guides</a>
 <p class="eyebrow">{esc(g["prefecture"])} · {esc(g["label"])}</p>
 <h1>{esc(g["title"])}</h1><p class="ja" lang="ja">{esc(g["name_ja"])}</p>
