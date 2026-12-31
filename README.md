@@ -2,9 +2,13 @@
 
 日本全国の観光資源を収集・保存し、英語圏向け観光サービスの基礎とするデータプロジェクト。
 
-## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）・直接原典解説の草稿完了（tourism-guide-v3）・観光庁多言語解説住所一致保留の一次分類（tourism-tagengo-review-v3）・英語原文候補の利用条件・現況確認第3版（tourism-tagengo-readiness-v3）・最終掲載審査第2版（tourism-tagengo-final-review-v2）
+## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）・直接原典解説の草稿完了（tourism-guide-v3）・観光庁多言語解説住所一致保留の一次分類（tourism-tagengo-review-v3）・英語原文候補の利用条件・現況確認第3版（tourism-tagengo-readiness-v3）・最終掲載審査第3版（tourism-tagengo-final-review-v3）
 
 累計（2026-12-30、`data/manifests/coverage.json`）：原本 15,605 ファイル、770,287,368 バイト、CSVデータ行 192,044 行。
+
+### 観光庁英語原文候補の最終掲載審査 tourism-tagengo-final-review-v3（2026-12-31）
+
+残る優先22件（京都17・長崎5）を個別審査。今回**条件付き統合候補8件、編集保留14件、優先原文抜粋84件の個別審査完了**。累計84件（条件付き23件、編集保留61件）、未審査は非優先46件のみ。全22件の原典表示段落・制作年度一致、魚三楼の選定外取材発言・サービス段落の手動除外保持。禅定寺の改宗年・本堂年代の不一致等、歴史的事実や訪問制約を判定根拠に記録。原文ハッシュ130件再検証・条件付き23件HTMLパース試験通過。第三者権利の個別最終確認・実サイト表示・公開は0件。一次個別保留38件、既存613草稿・保留3件、住所・座標・写真・既存候補を変更しない。成果物：[summary.json](data/normalized/tourism-tagengo-final-review-v3/summary.json)、[個別判定台帳](data/editorial/tourism-tagengo-final-review-v3/individual-review.tsv)、[利用条件](data/editorial/tourism-tagengo-final-review-v3/policy-review.json)、[判定基準・再生成](docs/TOURISM_TAGENGO_FINAL_REVIEW_V3.md)。
 
 ### 観光庁英語原文候補の最終掲載審査 tourism-tagengo-final-review-v2（2026-12-31）
 
