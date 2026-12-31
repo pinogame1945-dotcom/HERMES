@@ -1,0 +1,5 @@
+resource_id	source_record_id	start_line	end_line	reason	note
+municipal_csv:0ae73f18de16bdebd0b62134:1561	tagengo:R5-00170	8	14	named_third_party_translation	英訳詩の訳者明示。翻訳部分の権利の確認まで選定禁止。
+municipal_csv:0ae73f18de16bdebd0b62134:1556	tagengo:R5-00167	7	10	translated_poetry_rights_unverified	詩の英訳の権利関係を未確認のため選定禁止。
+municipal_csv:0ae73f18de16bdebd0b62134:1605	tagengo:R1-01267	4	11	translated_haiku_rights_unverified	俳句の英訳の出典・権利確認まで選定禁止。
+municipal_csv:0ae73f18de16bdebd0b62134:1607	tagengo:R1-01281	2	3	interview_quote_and_variable_information	取材発言・料理人・料理内容等を含むため選定禁止。

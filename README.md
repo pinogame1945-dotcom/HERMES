@@ -2,9 +2,13 @@
 
 日本全国の観光資源を収集・保存し、英語圏向け観光サービスの基礎とするデータプロジェクト。
 
-## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）・直接原典解説の草稿完了（tourism-guide-v3）・観光庁多言語解説住所一致保留の一次分類（tourism-tagengo-review-v3）・英語原文候補の利用条件・現況確認第1版（tourism-tagengo-readiness-v1）
+## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）・直接原典解説の草稿完了（tourism-guide-v3）・観光庁多言語解説住所一致保留の一次分類（tourism-tagengo-review-v3）・英語原文候補の利用条件・現況確認第2版（tourism-tagengo-readiness-v2）
 
 累計（2026-12-30、`data/manifests/coverage.json`）：原本 15,605 ファイル、770,287,368 バイト、CSVデータ行 192,044 行。
+
+### 観光庁英語原文候補の利用条件・現況確認 tourism-tagengo-readiness-v2（2026-12-31）
+
+前版168候補（優先100）の残る優先60件を個別照合。今回は観光庁原典の英語表示取得・保存全行一致60件、53件で原文候補段落を選定、7件は個別保留。**累計優先100件の一次個別確認完了、84抜粋候補・16個別保留・優先未確認0件**。非優先68件は個別確認待ち。全168件に翻訳・翻案等の追加キーワード確認を適用、5候補に補助フラグ、4候補に手動の除外範囲。第三者の英訳詩などは選定範囲に含めず、第三者権利・全事実・訪問可否は最終確認前。掲載0件、既存613草稿・保留3件・座標・写真・初期掲載ディレクトリは変更しない。成果物：[summary.json](data/normalized/tourism-tagengo-readiness-v2/summary.json)、[手動確認台帳](data/editorial/tourism-tagengo-readiness-v2/individual-review.tsv)、[段落除外台帳](data/editorial/tourism-tagengo-readiness-v2/passage-exclusions.tsv)、[判定基準・再生成手順](docs/TOURISM_TAGENGO_READINESS_V2.md)。
 
 ### 観光庁英語原文候補の利用条件・現況確認 tourism-tagengo-readiness-v1（2026-12-31）
 
