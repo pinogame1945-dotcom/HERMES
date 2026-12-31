@@ -1,0 +1,5 @@
+resource_id	source_record_id	start_line	end_line	reason	note
+municipal_csv:a701361cf86538d0c8dfefad:776	tagengo:R6-00306	5	7	attributed_personal_precepts	寄贈者の三訓の英訳。引用・翻訳権利の由来を確認するまで選定禁止。
+municipal_csv:9a6a2a003c798f29fbd83b5d:20	tagengo:R6-00361	4	9	source_subject_scope	竹島全体ではなく八百富神社固有の由緒・祭神が主題。島案内候補から除外。
+municipal_csv:658c0df947cddbc64b326d20:7	tagengo:R1-02711	2	7	source_subject_and_historical_conflict	隠岐神社を主題とする原典と御火葬塚の対象差、分骨先・割合の記述差を要確認。
+selected_bathing_beaches:f0ab62a76ce85455505ff073	tagengo:R2-00356	7	7	rendered_link_not_matched	地図リンクの保存行は表示本文で一致を確認できず候補除外。
