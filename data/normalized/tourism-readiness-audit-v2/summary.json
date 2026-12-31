@@ -1,0 +1,282 @@
+{
+  "additional_dataset_page_review_source_keys": 6,
+  "artifacts": [
+    {
+      "bytes": 45053,
+      "member": "source-audit.jsonl",
+      "path": "source-audit.zip",
+      "records": 263,
+      "sha256": "e67452d670552cceb281f4fd169e03ac0b6148442db897ba996e7ceb7d7c5d47"
+    },
+    {
+      "bytes": 23752,
+      "member": "candidate-audit.jsonl",
+      "path": "candidate-audit-001.zip",
+      "records": 4000,
+      "sha256": "697833e4e46594246e33f6088ae189b81231a033308819639f73f61d00c50fd9"
+    },
+    {
+      "bytes": 3513,
+      "member": "candidate-audit.jsonl",
+      "path": "candidate-audit-002.zip",
+      "records": 381,
+      "sha256": "f007eb04a5083bb0076915805ff06f8a936cd196ba9880d27c0922feaec11838"
+    }
+  ],
+  "candidate_all_sources_dataset_license_rechecked": 3762,
+  "candidate_any_dataset_license_rechecked": 6306,
+  "candidate_audit_delta_rows": 4381,
+  "candidate_delta_reason_memberships": {
+    "additional_dataset_page_review": 760,
+    "conflicting_numeric_source_points": 19,
+    "named_external_creator_followup": 2544,
+    "portal_license_version_discrepancy_review": 288,
+    "previous_copy_mismatch_resolved": 174,
+    "same_numeric_point_as_other_candidate": 856
+  },
+  "candidate_rights_review_memberships": {
+    "dataset_license_display_rechecked": 3762,
+    "named_external_creator_followup": 2544,
+    "policy_page_recheck_unavailable": 1829,
+    "portal_license_version_discrepancy_review": 288,
+    "portal_policy_rechecked_dataset_pending": 6479,
+    "stored_license_metadata_only": 5849
+  },
+  "evidence_sha256": "140bff017f532461d1147e2e349bcdf80a14b55b7a170b3fb4bc0b68ab6d383e",
+  "existing_ids_modified": 0,
+  "general_license_texts_reviewed": 3,
+  "individual_dataset_pages_rechecked": 16,
+  "initial_candidates": 20751,
+  "input_master_summary_sha256": "0c2d5f0b634197036795508c85b1b0e863c43edc0384c227cc2d2eaaea646531",
+  "input_release_summary_sha256": "97f387fd50f6362569c0b2bcdff4da28cf4417a45597a5022989935d57b3effa",
+  "input_v1_summary_sha256": "ab1703ae02e18e3006a67b9c9f8a7e95f5812eaaeaca43a91f25a0bff727ed7b",
+  "legal_clearance": "not_determined",
+  "map_points_by_source": {
+    "194f1bb8833906024175dc73": 22,
+    "e8b01968f28ae3dc6b1bfa2d": 68
+  },
+  "map_review_by_prefecture": {
+    "01": {
+      "no_source_point": 258,
+      "single_point_crs_unresolved": 124
+    },
+    "02": {
+      "no_source_point": 31,
+      "single_point_crs_unresolved": 15
+    },
+    "03": {
+      "no_source_point": 52,
+      "single_point_crs_unresolved": 82
+    },
+    "04": {
+      "no_source_point": 114,
+      "single_point_crs_unresolved": 957
+    },
+    "05": {
+      "no_source_point": 28,
+      "single_point_crs_unresolved": 79
+    },
+    "06": {
+      "no_source_point": 35,
+      "single_point_crs_unresolved": 17
+    },
+    "07": {
+      "no_source_point": 51,
+      "single_point_crs_unresolved": 11
+    },
+    "08": {
+      "no_source_point": 46
+    },
+    "09": {
+      "no_source_point": 188,
+      "single_point_crs_unresolved": 12
+    },
+    "10": {
+      "no_source_point": 51
+    },
+    "11": {
+      "no_source_point": 112,
+      "single_point_crs_unresolved": 1103
+    },
+    "12": {
+      "no_source_point": 33,
+      "single_point_crs_unresolved": 6
+    },
+    "13": {
+      "no_source_point": 4445,
+      "single_point_crs_unresolved": 1710,
+      "source_crs_confirmed_approximate_map_point": 90
+    },
+    "14": {
+      "no_source_point": 42
+    },
+    "15": {
+      "no_source_point": 79,
+      "single_point_crs_unresolved": 32
+    },
+    "16": {
+      "no_source_point": 324
+    },
+    "17": {
+      "no_source_point": 38
+    },
+    "18": {
+      "no_source_point": 42,
+      "single_point_crs_unresolved": 315
+    },
+    "19": {
+      "no_source_point": 43
+    },
+    "20": {
+      "no_source_point": 56,
+      "single_point_crs_unresolved": 2
+    },
+    "21": {
+      "no_source_point": 16
+    },
+    "22": {
+      "no_source_point": 103,
+      "single_point_crs_unresolved": 240
+    },
+    "23": {
+      "no_source_point": 605,
+      "single_point_crs_unresolved": 349
+    },
+    "24": {
+      "conflicting_source_point_values_review": 1,
+      "no_source_point": 548,
+      "single_point_crs_unresolved": 37
+    },
+    "25": {
+      "no_source_point": 21,
+      "single_point_crs_unresolved": 319
+    },
+    "26": {
+      "no_source_point": 429,
+      "single_point_crs_unresolved": 2054
+    },
+    "27": {
+      "no_source_point": 39,
+      "single_point_crs_unresolved": 434
+    },
+    "28": {
+      "no_source_point": 53,
+      "single_point_crs_unresolved": 188
+    },
+    "29": {
+      "no_source_point": 21,
+      "single_point_crs_unresolved": 106
+    },
+    "30": {
+      "no_source_point": 28,
+      "single_point_crs_unresolved": 10
+    },
+    "31": {
+      "no_source_point": 64
+    },
+    "32": {
+      "no_source_point": 50,
+      "single_point_crs_unresolved": 19
+    },
+    "33": {
+      "conflicting_source_point_values_review": 18,
+      "no_source_point": 124,
+      "single_point_crs_unresolved": 197
+    },
+    "34": {
+      "no_source_point": 393,
+      "single_point_crs_unresolved": 137
+    },
+    "35": {
+      "no_source_point": 20
+    },
+    "36": {
+      "no_source_point": 38,
+      "single_point_crs_unresolved": 187
+    },
+    "37": {
+      "no_source_point": 28
+    },
+    "38": {
+      "no_source_point": 43,
+      "single_point_crs_unresolved": 4
+    },
+    "39": {
+      "no_source_point": 58
+    },
+    "40": {
+      "no_source_point": 46,
+      "single_point_crs_unresolved": 157
+    },
+    "41": {
+      "no_source_point": 39,
+      "single_point_crs_unresolved": 82
+    },
+    "42": {
+      "no_source_point": 101,
+      "single_point_crs_unresolved": 989
+    },
+    "43": {
+      "no_source_point": 61,
+      "single_point_crs_unresolved": 729
+    },
+    "44": {
+      "no_source_point": 32,
+      "single_point_crs_unresolved": 55
+    },
+    "45": {
+      "no_source_point": 56
+    },
+    "46": {
+      "no_source_point": 207,
+      "single_point_crs_unresolved": 13
+    },
+    "47": {
+      "no_source_point": 67,
+      "single_point_crs_unresolved": 513
+    }
+  },
+  "map_review_counts": {
+    "conflicting_source_point_values_review": 19,
+    "no_source_point": 9358,
+    "single_point_crs_unresolved": 11284,
+    "source_crs_confirmed_approximate_map_point": 90
+  },
+  "newly_revalidated_point_source_keys": 104,
+  "point_source_copy_audit_counts": {
+    "retrieved_copy_hash_mismatch": 2,
+    "sha256_and_size_verified": 254
+  },
+  "point_source_header_review_counts": {
+    "csv_explicit_crs_columns_empty_or_placeholder": 5,
+    "csv_facility_jgd2011_rule": 2,
+    "csv_no_explicit_crs_column": 209,
+    "retrieved_copy_hash_mismatch": 2,
+    "verified_native_non_csv_not_inspected_by_csv_rule": 38
+  },
+  "portal_policy_pages_rechecked": 5,
+  "previous_copy_mismatch_recovered_candidate_references": 174,
+  "previous_copy_mismatch_recovered_source_keys": [
+    "aee205b7e418b62cadc4597b"
+  ],
+  "reviewed_at": "2026-12-31",
+  "same_numeric_single_point_candidate_memberships": 856,
+  "schema_version": "tourism-readiness-audit-v2",
+  "selected_source_keys": 411,
+  "source_audit_delta_rows": 263,
+  "source_license_counts": {
+    "cc_by_2_1_jp": 41,
+    "cc_by_4_0": 259,
+    "pdl_1_0": 111
+  },
+  "source_review_counts": {
+    "dataset_license_display_rechecked": 16,
+    "named_external_creator_followup": 2,
+    "policy_page_recheck_unavailable": 45,
+    "portal_license_version_discrepancy_review": 23,
+    "portal_policy_rechecked_dataset_pending": 84,
+    "stored_license_metadata_only": 241
+  },
+  "v1_coordinate_proofs_exact_match": 90,
+  "website_publication": "not_published"
+}

@@ -2,9 +2,17 @@
 
 日本全国の観光資源を収集・保存し、英語圏向け観光サービスの基礎とするデータプロジェクト。
 
-## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）
+## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）
 
 累計（2026-12-30、`data/manifests/coverage.json`）：原本 15,605 ファイル、770,287,368 バイト、CSVデータ行 192,044 行。
+
+### 座標・出典追加監査 tourism-readiness-audit-v2（2026-12-31）
+
+先行のtourism-readiness-v1と既存ID・候補・原本を維持。原典点のある候補が参照する全256出典キーを対象に、254原典コピーでサイズ・SHA-256一致を確認（v1未検証104件、v1取得コピー不一致から復元1件、既確認149件）。福崎町のCP932原典を元ハッシュに一致する形で復元し、前回取得コピー不一致だった174候補の追加確認証拠とした。熊本県・天草市の2キーは取得コピー不一致のまま、原典を変更せず保留。v1の90件の座標はID・原典行・元点・変換後点が全数一致し、今回の追加地図点は0。
+
+全20,751候補を横断して、異なる原典点数値がある19件、他候補と単一点数値が同じ856件を明示した。数値一致は同一地点の確定ではない。個別公式カタログの表示再確認を新たに6出典キー（760候補）へ追加、観光連盟由来の権利確認2,544候補および静岡県のFAQと規約の版差確認288候補を追加レビュー理由として記録。出典監査263行・候補追加監査4,381行（理由重複あり）。v1の編集準備状態や許諾・座標を上書きしない。写真・英語本文・ウェブ公開なし。
+
+成果物：[summary.json](data/normalized/tourism-readiness-audit-v2/summary.json)、[追加確認証跡](catalog/tourism_readiness_audit_evidence_v2.json)、[再生成手順](docs/NORMALIZATION.md)。全成果物の再生成バイト一致を確認済み。
 
 ### 出典・座標準備差分 tourism-readiness-v1（2026-12-31）
 
