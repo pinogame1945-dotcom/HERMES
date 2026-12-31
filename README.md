@@ -2,9 +2,13 @@
 
 日本全国の観光資源を収集・保存し、英語圏向け観光サービスの基礎とするデータプロジェクト。
 
-## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）・直接原典解説の草稿完了（tourism-guide-v3）・観光庁多言語解説住所一致保留の一次分類（tourism-tagengo-review-v3）・英語原文候補の利用条件・現況確認第3版（tourism-tagengo-readiness-v3）・最終掲載審査第5版（tourism-tagengo-final-review-v5）・ローカル英語観光サイト試作（tourism-site-preview-v1）・実写写真第4バッチ（tourism-photo-v4）・実写写真第5バッチ（tourism-photo-v5）
+## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）・直接原典解説の草稿完了（tourism-guide-v3）・観光庁多言語解説住所一致保留の一次分類（tourism-tagengo-review-v3）・英語原文候補の利用条件・現況確認第3版（tourism-tagengo-readiness-v3）・最終掲載審査第5版（tourism-tagengo-final-review-v5）・ローカル英語観光サイト試作（tourism-site-preview-v1）・実写写真第4バッチ（tourism-photo-v4）・実写写真第5バッチ（tourism-photo-v5）・実写写真第6バッチ（tourism-photo-v6）
 
 累計（2026-12-30、`data/manifests/coverage.json`）：原本 15,605 ファイル、770,287,368 バイト、CSVデータ行 192,044 行。
+
+### 実写写真第6バッチ tourism-photo-v6（2026-12-31）
+
+第5バッチで取得済みの未目視確認129枚を確認し、104枚採用。権利関連フィールドの実値を確認し、個人名表記・人物・展示物・民間宿泊施設等25枚保留。**累計592枚・40都道府県・142.9 MB、653ガイドの90.7%に写真付与**。未取得61件。サイト一般公開なし。[写真素材庫](data/media/tourism-photo-v6/README.md)・[収集記録](docs/TOURISM_PHOTO_V6.md)。
 
 ### 実写写真第5バッチ tourism-photo-v5（2026-12-31）
 

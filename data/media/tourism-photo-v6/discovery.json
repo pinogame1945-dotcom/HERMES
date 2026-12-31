@@ -1,0 +1,1109 @@
+{
+  "summary": {
+    "schema_version": "tourism-photo-v6",
+    "collection_date": "2026-12-31",
+    "guide_candidates": 653,
+    "remaining_targets_at_start": 165,
+    "visually_reviewed_candidates": 129,
+    "metadata_flagged_reviewed": 14,
+    "metadata_benign_confirmed": 12,
+    "metadata_flagged_adopted": 11,
+    "visually_held": 25,
+    "assets": 104,
+    "unique_resource_ids": 104,
+    "prefectures": 23,
+    "bytes": 27884234,
+    "license_counts": {
+      "PDL1.0 (site default; third-party exceptions apply)": 104
+    },
+    "subject_scope_counts": {
+      "official_guide_associated_view": 88,
+      "official_guide_theme": 16
+    },
+    "unadopted_national_park_targets": 54,
+    "cumulative_assets": 592,
+    "cumulative_prefectures": 40,
+    "cumulative_bytes": 142922719,
+    "remaining_guides": 61,
+    "generated_images": 0,
+    "published_guide_pages": 0,
+    "policy_url": "https://www.env.go.jp/nature/nationalparks/terms/",
+    "policy_snapshot_sha256": "8cd2a2710ab8f69712841df6d1061ab952fa2ff819ef18acd5186aedeb755360"
+  },
+  "source_layer": "tourism-photo-v5",
+  "source_pages": {
+    "akan-mashu": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/akan-mashu/spot/",
+      "sha256": "604b18a2293d2d8de60a2a99e303dfa84629dcf7ca976474ae359d0e754fec8d"
+    },
+    "amami-gunto": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/amami-gunto/spot/",
+      "sha256": "e2f886c9b86a341483e5345ba98ff2de81592ba6c134110384fe4186df85f65e"
+    },
+    "ashizuri-uwakai": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/ashizuri-uwakai/spot/",
+      "sha256": "2ab1a074ef464c6c93d0d39f9ee5a0ad2c7110a938066f5426004f1fc13bc286"
+    },
+    "aso-kuju": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/aso-kuju/spot/",
+      "sha256": "ea0be56a25ba68bd1514a328940589705be0b8936df0b38da9b54642f004e1a4"
+    },
+    "bandai-asahi": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/bandai-asahi/spot/",
+      "sha256": "7badd78b9c42487abbfb38bf658a05112e3fd71a43fd36d01e8772f1a305c8b1"
+    },
+    "chubu-sangaku": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/chubu-sangaku/spot/",
+      "sha256": "6f53db6be52b245d5569ced4819172a528f164a20ab1ed08a87168f112749ec3"
+    },
+    "daisen-oki": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/spot/",
+      "sha256": "48f5a26f309e8253010b6bee57c5b0bb11ad9bac45e67fdbc8994aba088e8001"
+    },
+    "daisetsuzan": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/daisetsuzan/spot/",
+      "sha256": "c1112b1bcdd22dc2abaa69138b089dc3ec5a1acaaa3914d8a8082c3a327847a5"
+    },
+    "fuji-hakone-izu": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/fuji-hakone-izu/spot/",
+      "sha256": "fc818755615cd28548c9628f1ac1d880f3cdd0541eb67944ee3b3d7df965ed24"
+    },
+    "hakusan": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/hakusan/spot/",
+      "sha256": "407b620605a5d9fd72fc6b568ad9b3eb77d04df95f3ab1c93a925d22ee196e04"
+    },
+    "iriomote-ishigaki": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/iriomote-ishigaki/spot/",
+      "sha256": "76772f7d80e582a91dbba3d54e784d420201ad2ee1e9cb4edf1588e27344feb2"
+    },
+    "ise-shima": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/ise-shima/spot/",
+      "sha256": "b89fd0386c712825a27579439c70b88af79fe238cb659d133a722e03354ea5e2"
+    },
+    "joshinetsu-kogen": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/joshinetsu-kogen/spot/",
+      "sha256": "459ec9a14e5c3797bf8c8842addeb04626041f1c9913372d5558404313d3cbc2"
+    },
+    "kerama-shoto": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/kerama-shoto/spot/",
+      "sha256": "b3a2cfd10eb11dbcce318d06c3c57f2cf96287e7cd9b1b7ff8ff1f99a0ec2096"
+    },
+    "kirishima-kinkowan": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/kirishima-kinkowan/spot/",
+      "sha256": "344e3411aa8923702c1ae962adf5163b9486bcdf07642c35617f79dbce1a238e"
+    },
+    "kushiro-shitsugen": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/kushiro-shitsugen/spot/",
+      "sha256": "a4c3d12392884a009b081eac34ce8a29d46bcffd93e69113706b3a95eb695d5c"
+    },
+    "minamialps": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/minamialps/spot/",
+      "sha256": "129d0103a8128d06003289511e585964446477737f8bf8eeda2db449ac491bf0"
+    },
+    "myoko-togakushi-renzan": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/myoko-togakushi-renzan/spot/",
+      "sha256": "30a99ae1335cac8317ed0eaa25c0f04c05127d626582569a38dec71f33949d57"
+    },
+    "nikko": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/nikko/spot/",
+      "sha256": "3e945180755e1481ea0cd07571f9f36e614718efbf3a73da12eb288bd3a56747"
+    },
+    "ogasawara": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/ogasawara/spot/",
+      "sha256": "2d0677e072a16127e6034fffc274f23a800429ef6b1609efdae9f3636b668f78"
+    },
+    "oze": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/oze/spot/",
+      "sha256": "5f98c80978e7497f5c8cf16c11329b340d65f4e81c5905a36f64ecf1db4cccd7"
+    },
+    "rishiri-rebun-sarobetsu": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/rishiri-rebun-sarobetsu/spot/",
+      "sha256": "d62768f5160643d31f723d88f94221b30fc1d0fa289c6d6954c237eabdd7c480"
+    },
+    "saikai": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/saikai/spot/",
+      "sha256": "535085fc7a168c10a4ceeb72686b23706975eb779e4727e27e7bd1888115df0c"
+    },
+    "sanin-kaigan": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/sanin-kaigan/spot/",
+      "sha256": "a41e29b3d7fa6bce2badeffdaa5df8427c44ade4e43659751425b2105df84b8d"
+    },
+    "sanriku-fukko": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/sanriku-fukko/spot/",
+      "sha256": "fd54a109037bbc3175e9d2fb08cacceec51b6ef3fdd4ec8606953cc7f22388e0"
+    },
+    "setonaikai": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/setonaikai/spot/",
+      "sha256": "c4bbc22d64ca7d1beb35ba0adea5de5b235fd7961af25e21f5be5bc9fa9bb48a"
+    },
+    "shikotsu-toya": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/shikotsu-toya/spot/",
+      "sha256": "747e6aa3c09bf31d058d71ab2b2ea82d4e1cb027cd483465bc762bafdc3f6e1e"
+    },
+    "shiretoko": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/shiretoko/spot/",
+      "sha256": "314b88ac5b8de58eacc35eaf1332ae54cf0986cd4c68446014585c532b059df4"
+    },
+    "towada-hachimantai": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/towada-hachimantai/spot/",
+      "sha256": "53a94d2a132ca312242316f3bc1ac07d069bbd914eb0f3eaafd348bec4d745a3"
+    },
+    "unzen-amakusa": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/unzen-amakusa/spot/",
+      "sha256": "fc93702bda9fca2efb1d6e234d1749e91c51a263fe343844ae6a35c7471765ec"
+    },
+    "yakushima": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/yakushima/spot/",
+      "sha256": "fcb5f4d4ddc8895566626864cd66bb06419d92a4734875c07d101c00338e75d3"
+    },
+    "yambaru": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/yambaru/spot/",
+      "sha256": "380afd7ab314da68f7cfda1598d3424b1d7068282cbb23e88f04277ca59a47e6"
+    },
+    "yoshino-kumano": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/yoshino-kumano/spot/",
+      "sha256": "a7a05c8a6c5dca5fdf80728879ae52f5b4411baaad71b182ed2348fe608d1be0"
+    }
+  },
+  "decisions": [
+    {
+      "resource_id": "national_park_spots:akan-mashu:PIN022",
+      "slug": "87cdb41042f4e6bf706f3759",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN024",
+      "slug": "4c18cf8f07d96562f3401c1b",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN025",
+      "slug": "886d715762ca78d2c62c994f",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN026",
+      "slug": "5bfc53b3d3137bb55d3b09ea",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN027",
+      "slug": "e9baa946e67ef9fbd9807407",
+      "disposition": "hold",
+      "reason": "Private accommodation or facility, independent image rights confirmation pending",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN030",
+      "slug": "a97c0c1f67fae80f3f6646a4",
+      "disposition": "hold",
+      "reason": "Private accommodation or facility, independent image rights confirmation pending",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN031",
+      "slug": "2696e53978c545b43087255e",
+      "disposition": "hold",
+      "reason": "Private accommodation or facility, independent image rights confirmation pending",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN032",
+      "slug": "9c452735f543caebf2e962c3",
+      "disposition": "hold",
+      "reason": "Private accommodation or facility, independent image rights confirmation pending",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN033",
+      "slug": "6d4bc8e8aee0b14ac64dd48b",
+      "disposition": "hold",
+      "reason": "Private accommodation or facility, independent image rights confirmation pending",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN034",
+      "slug": "9cc54613ef3d518ea29b1dad",
+      "disposition": "hold",
+      "reason": "Private accommodation or facility, independent image rights confirmation pending",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:bandai-asahi:PIN027",
+      "slug": "a88607772f689fa1fb583e7c",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:fuji-hakone-izu:PIN025",
+      "slug": "84943af4db1d2074b3d32c43",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:fuji-hakone-izu:PIN027",
+      "slug": "04f42c7e96ec5ab98be8d929",
+      "disposition": "hold",
+      "reason": "Identifiable visitors and exhibits",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:joshinetsu-kogen:PIN029",
+      "slug": "0c17f6e5a567f7feac269475",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:kerama-shoto:PIN018",
+      "slug": "3160a44820f98c80e0e752b0",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:kerama-shoto:PIN020",
+      "slug": "5c027ac1a0c92945cc75b8ea",
+      "disposition": "hold",
+      "reason": "Exhibit graphics",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:kerama-shoto:PIN022",
+      "slug": "2339599e5d2cf7e422affacb",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:kerama-shoto:PIN029",
+      "slug": "28a380b2ad777fd1bde42710",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:nikko:PIN005",
+      "slug": "9c953022589e7fe4e12fbdf9",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:nikko:PIN021",
+      "slug": "f1af5a747d91f2fd92e89a6b",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:nikko:PIN022",
+      "slug": "1b47a8808ff1046b7d50adfe",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:nikko:PIN026",
+      "slug": "06472f2cc528363e1c4c7547",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:nikko:PIN031",
+      "slug": "8ce775d592be892bc667ada7",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:nikko:PIN038",
+      "slug": "259b90f5d6454c5801021572",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN003",
+      "slug": "bd4e4981a52377213db85f6b",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN004",
+      "slug": "a8efe507322da652b2596abd",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN007",
+      "slug": "413b90b84c4293e9d111b4df",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN029",
+      "slug": "157faa0ca27f616f390ba357",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN031",
+      "slug": "f84dc2dc612f2425540ca91b",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN032",
+      "slug": "b2154e25787c759b96a7a99f",
+      "disposition": "hold",
+      "reason": "Visitors in foreground",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN039",
+      "slug": "998062e8dd8f51dade6d0bc4",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN040",
+      "slug": "39fa595e0d50ebd1775230da",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN041",
+      "slug": "6493bc1577e6c15a5db597b6",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:oze:PIN014",
+      "slug": "7e12c93f56dfbb7c784b8dbb",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:oze:PIN016",
+      "slug": "3e5b94793d3f43c1d76b65e9",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:oze:PIN024",
+      "slug": "58ed5ebefc707b9fbe032c4f",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:oze:PIN025",
+      "slug": "681efaf90c0564c62182f932",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:oze:PIN026",
+      "slug": "a9d902c6047dc90e8aa6286e",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:oze:PIN033",
+      "slug": "7fc6204278641c4d66428acc",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:oze:PIN034",
+      "slug": "f9e2c0fb942f0a1de0a79eea",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:oze:PIN035",
+      "slug": "ed2882908607825769836015",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:rishiri-rebun-sarobetsu:PIN001",
+      "slug": "39e0f2fce0e370e9c58f25c4",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:rishiri-rebun-sarobetsu:PIN006",
+      "slug": "14d1538a95dc6481eac2505a",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:rishiri-rebun-sarobetsu:PIN007",
+      "slug": "59b927357229176fe2d52151",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:rishiri-rebun-sarobetsu:PIN009",
+      "slug": "008c2bca8d1061cecc0a662f",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:saikai:PIN003",
+      "slug": "14c4a4f62048e29eba23bdb6",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:saikai:PIN008",
+      "slug": "425bf25e62e54febb1118467",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:saikai:PIN010",
+      "slug": "16ff7d01aee1bd8bed53f130",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:saikai:PIN021",
+      "slug": "afdc908daf5c38145a1605ee",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:saikai:PIN025",
+      "slug": "b5b38566d622422106c0f2c1",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:saikai:PIN027",
+      "slug": "30f9c2419bb5c169b35aa2ca",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:saikai:PIN029",
+      "slug": "ac9eee2b07dda9133a83f1f1",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN002",
+      "slug": "980dac2e759d04a085f0ab3c",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN004",
+      "slug": "ce29133062699aa85bd55e99",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN005",
+      "slug": "938c1e4ba68a8fd090cec220",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN008",
+      "slug": "b47da6c1effd47d4f562882b",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN021",
+      "slug": "c80e546de5a7636e4ee335bd",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN024",
+      "slug": "7a480fe06896d0fdef0b5eeb",
+      "disposition": "hold",
+      "reason": "Exhibit map/graphics",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN026",
+      "slug": "4a2a2e2542a36dff70bd5594",
+      "disposition": "hold",
+      "reason": "Visitors in front of building",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN027",
+      "slug": "143ded414836f49aa850f1ed",
+      "disposition": "hold",
+      "reason": "Visitors and commercial premises",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN029",
+      "slug": "21dd954e56af1b52aaa295bb",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN030",
+      "slug": "a1a760c393bc6996f2c8da89",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanriku-fukko:PIN010",
+      "slug": "4197dcece38a73460fb43bcd",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanriku-fukko:PIN011",
+      "slug": "69935112ff23b937eb618cc1",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanriku-fukko:PIN022",
+      "slug": "dc4ebaf6af20c64170aecf5d",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanriku-fukko:PIN024",
+      "slug": "f2cb1ae85abd66985480508a",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanriku-fukko:PIN027",
+      "slug": "321c48046229ef25d18f4250",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanriku-fukko:PIN029",
+      "slug": "67fe28bd7c702c8f547805f4",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanriku-fukko:PIN031",
+      "slug": "14dfdcc496157c2d0343e358",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:sanriku-fukko:PIN040",
+      "slug": "e548ad23c915786edbcbdaf9",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:setonaikai:PIN033",
+      "slug": "1c3f7c678ac98463eac76318",
+      "disposition": "hold",
+      "reason": "Person at viewpoint",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN008",
+      "slug": "a900a64a8e10c97fe94ea8fd",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN009",
+      "slug": "ed66357eb5d5c64cf176107e",
+      "disposition": "hold",
+      "reason": "People on trail",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN021",
+      "slug": "dc2d3e47e46e071501b8ebe7",
+      "disposition": "hold",
+      "reason": "Exhibit graphics",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN023",
+      "slug": "15ef1044022f742291c42956",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN024",
+      "slug": "7a57948c43cd7ca52aa7de1a",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN025",
+      "slug": "15b23c2f2b038774782264fa",
+      "disposition": "hold",
+      "reason": "Hikers",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN027",
+      "slug": "1e139c17da57f65a00776572",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN028",
+      "slug": "3c06a4dfff30cb5b44323a66",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN029",
+      "slug": "591b5730b4c4a8aa5fb16ecf",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shiretoko:PIN001",
+      "slug": "7388e7123264961b76e6a9ca",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shiretoko:PIN011",
+      "slug": "ce07849746602d564d296824",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shiretoko:PIN023",
+      "slug": "8ba7ec374174349b080b2ce1",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:shiretoko:PIN031",
+      "slug": "1bef59e0e57c8d172e80cc55",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN021",
+      "slug": "576e25fa7f569cf353a9a8cf",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN022",
+      "slug": "5f1a600d784acaee236a3a1d",
+      "disposition": "hold",
+      "reason": "Person and exhibit",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN025",
+      "slug": "4bd4b6ebe2881ac74d0a9a6a",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN026",
+      "slug": "f34b228d10e62b9cc0e847b8",
+      "disposition": "hold",
+      "reason": "Campers prominent",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN027",
+      "slug": "99ed6d808ae44af94c8ced6c",
+      "disposition": "hold",
+      "reason": "Vehicles and people prominent",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN029",
+      "slug": "258d1136bd1acf503cf46ffd",
+      "disposition": "hold",
+      "reason": "Vehicle prominent",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN030",
+      "slug": "bda2e776c55766515c2546b5",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN031",
+      "slug": "aaccc855226f56d53a285545",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN033",
+      "slug": "3919420e51b0a115031365a9",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN034",
+      "slug": "9a86dfdaf8bd492650bb095b",
+      "disposition": "hold",
+      "reason": "Interior exhibit",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN035",
+      "slug": "c1f1977a4e3e8be9fb172584",
+      "disposition": "hold",
+      "reason": "Interior exhibit",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN037",
+      "slug": "0a93c5c6c7879357912b41ab",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN038",
+      "slug": "666ec1dc960c8fd3104171e4",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:unzen-amakusa:PIN001",
+      "slug": "e29a4e820317c263a7209a68",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:unzen-amakusa:PIN007",
+      "slug": "101f01ac4830a00405a18ff4",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:unzen-amakusa:PIN008",
+      "slug": "f889c7df7e4d92db6ffd1a7a",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:unzen-amakusa:PIN009",
+      "slug": "b3cc4d482f72ae37668b052b",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:unzen-amakusa:PIN024",
+      "slug": "74a397ff5070ee89617dd529",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:unzen-amakusa:PIN026",
+      "slug": "62d5c4ff411e1b1edf9bc50f",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:unzen-amakusa:PIN027",
+      "slug": "8629ac8dfda54a96a4096ab8",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:unzen-amakusa:PIN028",
+      "slug": "ef799baca491c90ba4d85360",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:unzen-amakusa:PIN030",
+      "slug": "4404e8793b102c610931e5b4",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:unzen-amakusa:PIN033",
+      "slug": "6952b2fe96e55bf22cd1fd39",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:yakushima:PIN010",
+      "slug": "e6cb74934cf8ceacbdaa0ce3",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:yakushima:PIN028",
+      "slug": "15d42640ddae984bdf03d5ec",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:yambaru:PIN009",
+      "slug": "e2c4aa8717efe6981b108aae",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:yambaru:PIN010",
+      "slug": "c0dfe19ba3374ba1a21319a8",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:yoshino-kumano:PIN021",
+      "slug": "4ab0e8b458ce5bb7667a3f35",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:yoshino-kumano:PIN022",
+      "slug": "9db85e2330dfc69cb9ec0fc2",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:yoshino-kumano:PIN023",
+      "slug": "2b22ced58389ae781c16a187",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:yoshino-kumano:PIN036",
+      "slug": "1a1a8cb5ec8b97f3cc70c322",
+      "disposition": "adopt",
+      "reason": "No detected embedded author/rights metadata",
+      "metadata_flags": []
+    },
+    {
+      "resource_id": "national_park_spots:amami-gunto:PIN037",
+      "slug": "fbdf88fc7176529901f653ab",
+      "disposition": "adopt",
+      "reason": "EXIF Copyright field contains only null bytes; no named rights holder detected",
+      "metadata_flags": [
+        "Copyright"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:bandai-asahi:PIN032",
+      "slug": "6e81491a5d59b7781a4927ba",
+      "disposition": "adopt",
+      "reason": "XMP dc:rights contains whitespace only; no named rights holder detected",
+      "metadata_flags": [
+        "XMP rights/creator"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:daisen-oki:PIN046",
+      "slug": "95e06abbcb3e554c59462245",
+      "disposition": "adopt",
+      "reason": "EXIF Copyright field contains only null bytes; no named rights holder detected",
+      "metadata_flags": [
+        "Copyright"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:daisetsuzan:PIN024",
+      "slug": "caab3077882786a2c8f84963",
+      "disposition": "hold",
+      "reason": "Named third-party author/rights metadata",
+      "metadata_flags": [
+        "Artist",
+        "Copyright",
+        "XPAuthor",
+        "IPTC(2, 80)",
+        "IPTC(2, 116)",
+        "XMP rights/creator"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:fuji-hakone-izu:PIN057",
+      "slug": "b87ce328dc631bcc5c81ba4e",
+      "disposition": "adopt",
+      "reason": "EXIF Copyright field contains only null bytes; no named rights holder detected",
+      "metadata_flags": [
+        "Copyright"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:kerama-shoto:PIN010",
+      "slug": "b5a3c36a3a530bddcff09459",
+      "disposition": "hold",
+      "reason": "Interpretive sign/graphic, separate rights review",
+      "metadata_flags": [
+        "IPTC(2, 120)"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:kerama-shoto:PIN035",
+      "slug": "155cd173cf70b78b012a2420",
+      "disposition": "adopt",
+      "reason": "EXIF Copyright field contains only null bytes; no named rights holder detected",
+      "metadata_flags": [
+        "Copyright"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:kirishima-kinkowan:PIN038",
+      "slug": "47f9e0b13dadd54070e8e56c",
+      "disposition": "adopt",
+      "reason": "EXIF Copyright field contains only null bytes; no named rights holder detected",
+      "metadata_flags": [
+        "Copyright"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:nikko:PIN039",
+      "slug": "b87e9e490567d57d58ffe248",
+      "disposition": "adopt",
+      "reason": "IPTC caption is generic OLYMPUS DIGITAL CAMERA; no named rights holder detected",
+      "metadata_flags": [
+        "IPTC(2, 120)"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN035",
+      "slug": "e151d450057f684c8484027b",
+      "disposition": "adopt",
+      "reason": "IPTC caption is generic OLYMPUS DIGITAL CAMERA; no named rights holder detected",
+      "metadata_flags": [
+        "IPTC(2, 120)"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN036",
+      "slug": "4feea749fab5aba20f310a63",
+      "disposition": "hold",
+      "reason": "Named third-party author/rights metadata",
+      "metadata_flags": [
+        "Copyright",
+        "IPTC(2, 116)",
+        "XMP rights/creator"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:sanriku-fukko:PIN041",
+      "slug": "d2c42124c4376174dac57c09",
+      "disposition": "adopt",
+      "reason": "EXIF Copyright field contains only null bytes; no named rights holder detected",
+      "metadata_flags": [
+        "Copyright"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:yakushima:PIN029",
+      "slug": "cd76979b81f05b2bbc80aa15",
+      "disposition": "adopt",
+      "reason": "IPTC caption is generic OLYMPUS DIGITAL CAMERA; no named rights holder detected",
+      "metadata_flags": [
+        "IPTC(2, 120)"
+      ]
+    },
+    {
+      "resource_id": "national_park_spots:yoshino-kumano:PIN026",
+      "slug": "b996cdec89c9b775c390614f",
+      "disposition": "adopt",
+      "reason": "EXIF Copyright field contains only null bytes; no named rights holder detected",
+      "metadata_flags": [
+        "Copyright"
+      ]
+    }
+  ],
+  "method": "Review remaining downloaded official source photos, inspect flagged metadata values, and exclude named rights holders, prominently depicted people or artwork, and private accommodation without stronger source-specific rights evidence."
+}
