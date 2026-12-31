@@ -1,0 +1,20 @@
+{
+  "review_date": "2026-12-31",
+  "publisher": "観光庁",
+  "policy_url": "https://www.mlit.go.jp/tagengo-db/sitepolicy.html",
+  "specific_attention_url": "https://www.mlit.go.jp/tagengo-db/attention.html",
+  "unchanged_whole_or_partial_text": "commercial_use_permitted_without_notification_under_publisher_conditions",
+  "source_citation_required": true,
+  "program_notice_required": true,
+  "program_notice_english_default": "This English-language text was created by the Japan Tourism Agency.",
+  "program_notice_english_fy2024_reference": "https://www.mlit.go.jp/tagengo-db/attention.html",
+  "program_notice_english_fy2024": "This English text was written based on interviews by a native English writer as part of the Japan Tourism Agency’s Promoting Multilingual Support for Sightseeing Destinations around Japan project in FY2024.",
+  "objective_fact_update_exception": "prior_approval_not_required_but_edit_indication_and_source_required",
+  "other_media_or_other_exceptional_modification": "prior_consultation_and_approval_required",
+  "other_language_translation": "notification_required",
+  "third_party_rights": "independent_item_specific_verification_required_even_when_no_credit_marker_visible",
+  "currentness": "publisher_warns_information_may_change_after_creation",
+  "associated_address": "not_proof_of_subject_location",
+  "media": "original_intended_medium_not_a_blanket_web_release_authorization",
+  "scope": "english_text_only_no_photos_no_geodata_no_automatic_edits"
+}
