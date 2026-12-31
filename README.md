@@ -2,9 +2,17 @@
 
 日本全国の観光資源を収集・保存し、英語圏向け観光サービスの基礎とするデータプロジェクト。
 
-## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）・直接原典解説の草稿完了（tourism-guide-v3）
+## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）・直接原典解説の草稿完了（tourism-guide-v3）・観光庁多言語解説照合（tourism-tagengo-review-v1）
 
 累計（2026-12-30、`data/manifests/coverage.json`）：原本 15,605 ファイル、770,287,368 バイト、CSVデータ行 192,044 行。
+
+### 観光庁多言語解説照合 tourism-tagengo-review-v1（2026-12-31）
+
+保存済み観光庁原典**9,310解説（全件日本語・英語本文あり、2018〜2024年）**を初期掲載20,751候補へ照合。前版143参照と新規85表記差参照、計228参照（168候補）を個別レビュー。**160参照・150候補で解説対象の対応を支持**（優先候補100件）。56参照は展示題材・関連文脈等、9参照は別対象、3参照は原典住所と本文の矛盾で保留。99候補（優先53）は既存草稿・原典保留がなく単一の支持参照を持ち、英語原文利用の個別確認へ進める。613草稿・保留3件は更新せず、清津峡の観光庁原典は代替出典候補として記録した。
+
+観光庁の一般規約は商用利用を条件付きで認めるが、具体的注意事項では改変の制限、特定変更の事前承認、他言語翻訳の通知、制作事業の表示を求めている。原文の非改変利用を優先し、全参照の最終権利・現況確認を残す。原典関連住所を物理地点とみなさず、名寄せ・座標・原本・写真・ウェブ公開に変更なし。原文本文は既存原典ZIPの参照とハッシュを保持し、新たに全文転載しない。
+
+成果物：[summary.json](data/normalized/tourism-tagengo-review-v1/summary.json)、[個別照合入力](data/editorial/tourism-tagengo-review-v1/pair-review.tsv)、[利用条件確認](data/editorial/tourism-tagengo-review-v1/policy-review.json)、[再生成手順](docs/TOURISM_TAGENGO_REVIEW_V1.md)。全成果物再生成のバイト一致を検証済み。
 
 ### 直接原典解説の草稿完了 tourism-guide-v3（2026-12-31）
 

@@ -1,0 +1,18 @@
+{
+  "review_date": "2026-12-31",
+  "publisher": "Japan Tourism Agency",
+  "general_terms_url": "https://www.mlit.go.jp/tagengo-db/sitepolicy.html",
+  "specific_usage_guidance_url": "https://www.mlit.go.jp/tagengo-db/attention.html",
+  "general_terms_version": "2023-03-15; Government Standard Terms of Use 2.0",
+  "commercial_use": "permitted_subject_to_applicable_conditions",
+  "verbatim_use": "all_or_part_unchanged_without_notification; attribution_and_third_party_rights_review_required",
+  "adaptation": "specific_guidance_generally_disallows_changes; objective_factual_updates_exception_without_prior_approval; other_media_or_necessary_clarity_changes_require_prior_consultation_and_approval",
+  "translation": "specific_guidance_requires_notification_after_translation",
+  "attribution": "source_database_and_individual_page_url_plus_project_creation_notice; consult_specific_guidance_for_FY2024_wording",
+  "unchanged_text_creation_notice_en": "This English-language text was created by the Japan Tourism Agency.",
+  "fy2024_creation_notice": "Use the FY2024-specific English notice stated in the guidance page, after confirming applicable source year.",
+  "location_warning": "Associated address may belong to an organization, not the subject described.",
+  "current_information_warning": "Operating hours, services, access, prices and other facts may have changed since writing.",
+  "decision": "apply_specific_guidance_conservatively; do_not_adapt_or_translate_or_publish_in_this_phase; preserve_original_text_by_hash_and_pointer; item_specific_rights_and_currentness_review_pending",
+  "review_method": "official pages read via web search on review date; no re-download or byte comparison of individual source page versions"
+}

@@ -1,0 +1,229 @@
+resource_id	source_record_id	review_status	subject_evidence_note	external_corroboration_urls
+hermes:opaque:cbc6b7247aa322e399e47ebc	tagengo:R6-00472	subject_supported	Park monuments honoring Kibi no Makibi, not a biography-only text.	
+municipal_csv:0ae73f18de16bdebd0b62134:1409	tagengo:R1-00309	subject_supported	Toji branch temple and its scholarship history.	
+municipal_csv:0ae73f18de16bdebd0b62134:1546	tagengo:R5-00183	subject_supported	Shrine known for sake production and sacred water.	
+municipal_csv:0ae73f18de16bdebd0b62134:1556	tagengo:R5-00167	subject_supported	Kyoto Kasuga-linked shrine and deer motifs.	
+municipal_csv:0ae73f18de16bdebd0b62134:1560	tagengo:R5-00168	subject_supported	Temple on Mt. Oshio in the Oharano area.	
+municipal_csv:0ae73f18de16bdebd0b62134:1561	tagengo:R5-00170	subject_supported	Nishiyama temple linked to Ariwara no Narihira.	
+municipal_csv:0ae73f18de16bdebd0b62134:1564	tagengo:R5-00169	subject_supported	Mt. Kamose temple overlooking Kyoto basin.	
+municipal_csv:0ae73f18de16bdebd0b62134:1569	tagengo:R5-00185	subject_supported	Bamboo conservation and educational park; chome notation differs.	
+municipal_csv:0ae73f18de16bdebd0b62134:1606	tagengo:R1-00320	subject_supported	Sanbo-in abbot residence at Daigoji; not entire temple complex.	
+municipal_csv:0ae73f18de16bdebd0b62134:1610	tagengo:R1-00319	subject_supported	Daigoji temple complex in southeastern Kyoto.	
+municipal_csv:0ae73f18de16bdebd0b62134:169	tagengo:R2-01530	subject_supported	Historic Kaya silk-crepe merchant road; retain both texts.	
+municipal_csv:0ae73f18de16bdebd0b62134:169	tagengo:R2-01531	subject_supported	Cultural heritage of Kaya merchant road; retain both texts.	
+municipal_csv:0ae73f18de16bdebd0b62134:187	tagengo:R2-01532	subject_supported	Bito silk merchant family residence in Kaya.	
+municipal_csv:0ae73f18de16bdebd0b62134:208	tagengo:R2-01544	subject_supported	Tango shrine with links to Ise Jingu.	
+municipal_csv:0ae73f18de16bdebd0b62134:209	tagengo:R2-01546	subject_supported	Miyazu former merchant residence.	
+municipal_csv:0ae73f18de16bdebd0b62134:216	tagengo:R2-01543	subject_supported	Temple at southern entrance of Amanohashidate.	
+municipal_csv:0ae73f18de16bdebd0b62134:217	tagengo:R2-01545	subject_supported	Temple on mountain overlooking Amanohashidate.	
+municipal_csv:0ae73f18de16bdebd0b62134:487	tagengo:R4-00617	subject_supported	Miyama thatched-roof settlement, not one building.	
+municipal_csv:0ae73f18de16bdebd0b62134:502	tagengo:R4-00625	subject_supported	Indigo museum in a Kayabuki no Sato farmhouse.	
+municipal_csv:0ae73f18de16bdebd0b62134:551	tagengo:R5-00188	subject_supported	Body describes bamboo path and Terado Otsuka burial mound; official Muko page connects path to Bamboo Park. The JTA associated address is not the route location.	https://www.city.muko.kyoto.jp/site/rekishi/1066.html
+municipal_csv:0ae73f18de16bdebd0b62134:576	tagengo:R5-00178	subject_supported	Nagaokakyo temple noted for peonies.	
+municipal_csv:0ae73f18de16bdebd0b62134:578	tagengo:R5-00176	subject_supported	Nagaokakyo Tenjin shrine.	
+municipal_csv:0ae73f18de16bdebd0b62134:581	tagengo:R5-00177	subject_supported	Yokokuji temple, also named Yanagidani Kannon in body.	
+municipal_csv:0ae73f18de16bdebd0b62134:582	tagengo:R5-00173	subject_supported	Shoryuji Buddhist temple; not castle park.	
+municipal_csv:0ae73f18de16bdebd0b62134:602	tagengo:R5-00180	subject_supported	Shrine associated with historical perilla oil production.	
+municipal_csv:0ae73f18de16bdebd0b62134:832	tagengo:R6-00426	subject_supported	Yubune outdoor recreation forest park; address omits administrative subdivision.	
+municipal_csv:0ae73f18de16bdebd0b62134:833	tagengo:R6-00431	subject_supported	Tenjin shrine in Wazuka; second media version reviewed separately.	
+municipal_csv:0ae73f18de16bdebd0b62134:928	tagengo:R2-01437	subject_supported	Historic Kyoto geiko district; do not treat associated street address as district point.	
+municipal_csv:0ae73f18de16bdebd0b62134:930	tagengo:R2-01444	subject_supported	Kyoto Nichiren temple and art collection.	
+municipal_csv:0ae73f18de16bdebd0b62134:936	tagengo:R2-01430	subject_supported	Body identifies textile center, not merely Nishijin weaving; street addresses use different descriptions.	
+municipal_csv:0ae73f18de16bdebd0b62134:952	tagengo:R2-01434	subject_supported	Body covers museum and Raku family pottery collection.	
+municipal_csv:0ae73f18de16bdebd0b62134:956	tagengo:R2-01442	subject_supported	Myorenji Nichiren temple in Kyoto, same named neighborhood and number.	
+municipal_csv:0ae73f18de16bdebd0b62134:960	tagengo:R2-01422	subject_supported	Shokokuji temple grounds and related art museum.	
+municipal_csv:0ae73f18de16bdebd0b62134:961	tagengo:R2-01431	subject_supported	Kyoto archaeological museum and excavation displays.	
+municipal_csv:0ae73f18de16bdebd0b62134:967	tagengo:R2-01423	subject_supported	Kyoto Kitano shrine devoted to Sugawara no Michizane.	
+municipal_csv:323cb40874ed03f2148ea83c:10	tagengo:R5-00149	subject_supported	Nagahama railway museum in historic station.	
+municipal_csv:323cb40874ed03f2148ea83c:11	tagengo:R5-00150	subject_supported	Nagahama guesthouse and garden near railway station.	
+municipal_csv:323cb40874ed03f2148ea83c:12	tagengo:R5-00156	subject_supported	Nagahama museum about historical Kunitomo metalwork.	
+municipal_csv:323cb40874ed03f2148ea83c:16	tagengo:R5-00155	subject_supported	Temple on Omote-mon street with historic art.	
+municipal_csv:323cb40874ed03f2148ea83c:2	tagengo:R5-00153	subject_supported	Museum displaying Nagahama festival floats.	
+municipal_csv:323cb40874ed03f2148ea83c:20	tagengo:R5-00158	subject_supported	Museum commemorating five Nagahama figures.	
+municipal_csv:323cb40874ed03f2148ea83c:23	tagengo:R5-00157	subject_supported	Eastern Nagahama folk museum and traditional homes.	
+municipal_csv:323cb40874ed03f2148ea83c:30	tagengo:R6-00080	subject_supported	Odani castle ruins, not adjacent museum; multi-locality directory address.	
+municipal_csv:323cb40874ed03f2148ea83c:31	tagengo:R5-00159	subject_supported	Museum near Odani castle hill, not the ruins themselves.	
+municipal_csv:323cb40874ed03f2148ea83c:35	tagengo:R5-00160	subject_supported	Museum of Kannon statues in Kohoku, Takatsuki.	
+municipal_csv:323cb40874ed03f2148ea83c:4	tagengo:R5-00152	subject_supported	Kaiyodo figure museum in Nagahama.	
+municipal_csv:323cb40874ed03f2148ea83c:40	tagengo:R6-00079	subject_supported	Keisokuji linked to Kokosanji; address aligns after prefecture.	
+municipal_csv:323cb40874ed03f2148ea83c:5	tagengo:R5-00148	subject_supported	Nagahama castle-history museum, not generic castle.	
+municipal_csv:323cb40874ed03f2148ea83c:6	tagengo:R5-00151	subject_supported	Yanmar museum and interactive exhibits.	
+municipal_csv:3d9dd65efa3520487289c5d6:2	tagengo:R6-00467	subject_supported	Ibara museum devoted to sculptor Denchu; not only biography.	
+municipal_csv:588bddf1a26fd267feaa5d92:34	tagengo:R1-00506	subject_supported	Hiroshima tower overlooking Peace Memorial Park; same source also matches observation-deck candidate, retain shared-source conflict.	
+municipal_csv:5d4c9108e980a29c3d2f13da:14	tagengo:R3-00217	subject_supported	Historic road connecting Keshoui well and Usa Jingu bridge; different associated point is not a route address.	
+municipal_csv:654a459c1557f7ce7b394f9a:344	tagengo:R5-00519	subject_supported	Kishiku shrine and protected forest on Fukue.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00779	context_only	Christian history banner and magistrate-office artifacts; not a general museum introduction.	
+municipal_csv:654a459c1557f7ce7b394f9a:653	tagengo:H30-01196	context_only	Onidake volcanic group and formation of the Fukue landscape; broader geology than single summit.	
+municipal_csv:654a459c1557f7ce7b394f9a:653	tagengo:H30-01209	subject_supported	Text explicitly describes Onidake cone and summit approach on Fukue, despite different locality metadata.	
+municipal_csv:654a459c1557f7ce7b394f9a:653	tagengo:R5-00514	subject_supported	315-meter Onidake summit south of Fukue port; keep separate from other versions.	
+municipal_csv:654a459c1557f7ce7b394f9a:659	tagengo:H30-01206	context_only	Geological origin of Arakawa thermal spring; not identifiable bathhouse or current bathing information, differing lot number.	
+municipal_csv:654a459c1557f7ce7b394f9a:659	tagengo:H30-01219	context_only	Natural artesian thermal spring at Arakawa; not exact bathhouse identity or access confirmation.	
+municipal_csv:654a459c1557f7ce7b394f9a:802	tagengo:R4-00637	subject_supported	Harunotsuji ancient settlement on Iki Island.	
+municipal_csv:654a459c1557f7ce7b394f9a:825	tagengo:R4-00641	subject_supported	Site of Katsumoto Castle on Iki; metadata identifies same locality.	
+municipal_csv:654a459c1557f7ce7b394f9a:925	tagengo:R4-00660	subject_supported	Stone pagoda burial monuments on Hinoshima.	
+municipal_csv:93ede4566bad259311a3e26f:3	tagengo:R2-00904	different_subject_or_locality	Text explicitly calls described shrine an auxiliary of the Kagoshima mainland shrine; source metadata is Kuchinoerabu Island.	
+municipal_csv:9a6a2a003c798f29fbd83b5d:15	tagengo:R6-00372	subject_supported	Takeshima aquarium focused on Mikawa Bay marine life; same address apart from prefecture.	
+municipal_csv:a701361cf86538d0c8dfefad:15	tagengo:R2-01046	subject_supported	Entsuin next to Zuiganji in Matsushima.	
+municipal_csv:a701361cf86538d0c8dfefad:295	tagengo:R1-02089	subject_supported	Balanced sacred boulder at Tsuriishi Shrine in Ishinomaki.	
+municipal_csv:a701361cf86538d0c8dfefad:298	tagengo:R1-02075	subject_supported	Cape is explicitly at Ishinomaki-Minami Sanriku boundary per city page; both catalog addresses on corresponding sides.	https://www.city.ishinomaki.miyagi.jp/cont/10250000/-map/001/20130224154442.html
+municipal_csv:a701361cf86538d0c8dfefad:338	tagengo:R3-00010	subject_supported	Aoba Castle Honmaru Kaikan museum, dining and shop complex.	
+municipal_csv:a701361cf86538d0c8dfefad:565	tagengo:R3-00004	subject_supported	Sendai annual jazz festival, not fixed venue or office; schedule is historical.	
+municipal_csv:a701361cf86538d0c8dfefad:593	tagengo:R2-00620	different_subject_or_locality	Body describes a coastal seabird-covered rock near Kabushima in Hachinohe; directory is inland Sendai Akiu.	
+municipal_csv:a701361cf86538d0c8dfefad:674	tagengo:R2-00612	context_only	Entire long-distance coastal trail and Hachinohe segment; directory specifies Shiogama, segment not confirmed.	
+municipal_csv:a701361cf86538d0c8dfefad:776	tagengo:R6-00306	subject_supported	Toyoma historical museum and Watanabe collection; same locality and lot.	
+municipal_csv:a701361cf86538d0c8dfefad:85	tagengo:R3-00009	subject_supported	Aoba Castle Exhibition Hall, distinct from Honmaru Kaikan.	
+municipal_csv:a701361cf86538d0c8dfefad:888	tagengo:R2-01036	context_only	Aerobatic demonstration team and viewing context, not visitable base or guaranteed flight schedule.	
+municipal_csv:d2ee81220509965d0a39f698:2	tagengo:R5-00409	subject_supported	Taketa memorial museum about composer Taki Rentaro.	
+municipal_csv:d2ee81220509965d0a39f698:3	tagengo:R5-00412	subject_supported	Taketa Hanamizuki bathhouse complex.	
+municipal_csv:f0310ad2439568934c3a29d4:160	tagengo:R5-00357	subject_supported	Yamaga museum devoted to decorated burial mounds.	
+municipal_csv_recovery:e34419b994ee9d11ccc2d872:64	tagengo:R2-01795	subject_supported	Tokushima river cruise via Ryogokubashi pier; no schedule validation.	
+municipal_tourism_supplement:3cd8712a04fd926817dd321a	tagengo:R2-01738	subject_supported	Hotel Kamogawaso and garden in Takehara; variant text.	
+municipal_tourism_supplement:3cd8712a04fd926817dd321a	tagengo:R2-01739	subject_supported	Hotel Kamogawaso in Takehara, same destination; variant text.	
+municipal_tourism_supplement:3ecb84f468d74d469f1a106c	tagengo:R1-01781	subject_supported	Nukui dam on Takiyama River; shared town/lot.	
+municipal_tourism_supplement:6eb636770b6445d3d862b627	tagengo:R2-00321	subject_supported	Forest park east of Hiroshima; city confirms 10173 matching JTA, directory lot 173 remains a recorded conflict.	https://www.city.hiroshima.lg.jp/facility/park/1031867.html
+municipal_tourism_supplement:83c5724b5990a774501764ed	tagengo:R2-00302	subject_supported	Hiroshima winter illumination event on Peace Boulevard, not metadata office.	
+municipal_tourism_supplement:96582404bce06a1970746fe2	tagengo:R2-01746	subject_supported	Kyukamura hotel on Okunoshima; preserve both versions.	
+municipal_tourism_supplement:96582404bce06a1970746fe2	tagengo:R2-01747	subject_supported	Kyukamura accommodation on Okunoshima; preserve both versions.	
+municipal_tourism_supplement:cb33e99a82c7f2864f0c4ee0	tagengo:R2-00303	subject_supported	Autumn chrysanthemum exhibition at Hiroshima Castle, not fixed facility.	
+municipal_tourism_supplement:d0f4f7d45d9847b50d6dd815	tagengo:R2-01744	subject_supported	Takehara Port ferry and shopping station; preserve versions.	
+municipal_tourism_supplement:d0f4f7d45d9847b50d6dd815	tagengo:R2-01745	subject_supported	Takehara Port station and services; preserve versions.	
+municipal_tourism_supplement:dc0df00fd0294003dc8a6682	tagengo:R1-00495	subject_supported	Itsukushima Shrine at Miyajima; address equivalent with prefecture added.	
+municipal_tourism_supplement:e8606d38f9910b91efad4e45	tagengo:R2-00330	subject_supported	Miyajima aquarium focused on Seto Inland Sea.	
+municipal_xlsx:44f13fac6ef76c2018dfb1de:1:11	tagengo:R3-00549	subject_supported	Ozawa brewery in Sawai, Ome; tours and operation not confirmed.	
+nagaokakyo_parks:ed2135e52607076e20012b54	tagengo:R5-00192	subject_supported	Shoryuji Castle Park in Nagaokakyo, not same-named temple.	
+national_park_spots:akan-mashu:PIN004	tagengo:R1-01921	subject_supported	Onneto lake at foot of Meakan, five-color lake; compare MOE description.	
+national_park_spots:akan-mashu:PIN004	tagengo:R1-01922	subject_supported	Onneto lake at foot of Meakan in Akan-Mashu; separate versions.	
+national_park_spots:amami-gunto:PIN003	tagengo:R5-00539	subject_supported	Western Tokunoshima cape with uplifted limestone cliffs.	
+national_park_spots:ashizuri-uwakai:PIN022	tagengo:R1-02495	subject_supported	Ashizuri Peninsula coastal cliffs and Kuroshio; MOE likewise describes Kuroshio.	
+national_park_spots:bandai-asahi:PIN005	tagengo:R1-02114	subject_supported	Bandai volcano shaped by eruptions, consistent with MOE landform context.	
+national_park_spots:bandai-asahi:PIN006	tagengo:R6-00313	subject_supported	Adatara 1700-meter volcano, alternative text.	
+national_park_spots:bandai-asahi:PIN006	tagengo:R6-00314	subject_supported	Adatara volcanic peak at Nihonmatsu, alternative text.	
+national_park_spots:bandai-asahi:PIN029	tagengo:R1-02116	subject_supported	Hibara lake formed after Bandai eruption; subject matches MOE.	
+national_park_spots:chichibu-tama-kai:PIN021	tagengo:R3-00526	subject_supported	Mitake visitor center and mountain information at same address.	
+national_park_spots:chubu-sangaku:PIN001	tagengo:R5-00495	subject_supported	350-meter waterfall originating near Mt Tate, same MOE feature.	
+national_park_spots:daisen-oki:PIN003	tagengo:R1-02712	subject_supported	Nakanoshima red scoria cliffs and heart-shaped opening match MOE feature; English name draft differs and requires review.	
+national_park_spots:daisen-oki:PIN004	tagengo:R1-02634	subject_supported	Izumo lighthouse and tallest stone structure match MOE description.	
+national_park_spots:daisetsuzan:PIN004	tagengo:R6-00156	subject_supported	Lake Shikaribetsu with 810-meter altitude; text includes activities/event context; current offering unverified.	
+national_park_spots:fuji-hakone-izu:PIN005	tagengo:R1-00131	subject_supported	Collective Fuji Five Lakes, not associated street address.	
+national_park_spots:fuji-hakone-izu:PIN021	tagengo:R2-00683	subject_supported	Hakone Visitor Center near Kojiri at same address.	
+national_park_spots:fuji-hakone-izu:PIN043	tagengo:R1-01102	subject_supported	Volcanic Owakudani in Hakone; source associated location not geothermal site.	
+national_park_spots:hakusan:PIN004	tagengo:R2-00149	subject_supported	Hakusui artificial lake at Oshirakawa in Hakusan park.	
+national_park_spots:hakusan:PIN021	tagengo:R1-02336	context_only	Visitor center brochure includes park guidance, captions and historical opening dates; not clean general guide copy.	
+national_park_spots:joshinetsu-kogen:PIN019	tagengo:R1-02192	subject_supported	Text explicitly identifies Kiyotsu River gorge in Tokamachi/Yuzawa and geological features, unlike defective MOE text. Keep MOE hold and separate alternate source.	
+national_park_spots:kirishima-kinkowan:PIN004	tagengo:R6-00499	subject_supported	Ikeda caldera lake with giant eels and legends, matching MOE location and lake scale.	
+national_park_spots:kirishima-kinkowan:PIN006	tagengo:R1-02939	subject_supported	924-meter Kaimon volcanic cone in southern Satsuma.	
+national_park_spots:kushiro-shitsugen:PIN001	tagengo:R1-01971	subject_supported	Lookout over Kushiro wetland and Kushiro river, matches MOE.	
+national_park_spots:kushiro-shitsugen:PIN010	tagengo:R2-00565	context_only	Sedge tussocks in Kushiro wetlands are a natural phenomenon, not a single attraction point.	
+national_park_spots:minamialps:PIN005	tagengo:R6-00198	subject_supported	Kitadake 3193-meter peak and eastern rock wall, matches MOE.	
+national_park_spots:minamialps:PIN007	tagengo:R6-00200	subject_supported	Three named Ho-o peaks and their elevations, matches MOE.	
+national_park_spots:rishiri-rebun-sarobetsu:PIN007	tagengo:R1-01858	subject_supported	Mikaeridai lookout and hiking trail start at Rishiri.	
+national_park_spots:sanriku-fukko:PIN009	tagengo:R2-00623	subject_supported	Tanesashi coastal natural lawn and past grazing, matches MOE.	
+national_park_spots:shiretoko:PIN006	tagengo:R1-01861	subject_supported	Body identifies Shiretoko highest peak and Rausu/Shari trailheads; metadata Kushiro is associated only, not mountain location.	
+national_park_spots:shiretoko:PIN023	tagengo:R2-00544	subject_supported	Rusa Field House education center facing Nemuro Strait; same address.	
+national_park_spots:yakushima:PIN008	tagengo:H30-01419	subject_supported	Yakushima ravine forest and ancient trees, differing altitude range requires editorial review.	
+national_park_spots:yakushima:PIN008	tagengo:R5-00527	context_only	Entrance/trail guide provides wider route detail rather than identical general ravine overview.	
+national_park_spots:yakushima:PIN009	tagengo:H30-01427	subject_supported	Yakusugi Land recreational forest and old stumps, consistent with MOE.	
+national_park_spots:yakushima:PIN022	tagengo:H30-01449	subject_supported	Cultural village center near Miyanoura ferry port.	
+national_park_spots:yakushima:PIN023	tagengo:H30-01450	subject_supported	Yakusugi museum dedicated to cedar and forestry, same address.	
+national_park_spots:yakushima:PIN024	tagengo:H30-01434	subject_supported	Ancient Jomon Sugi individual on Yakushima; preserve separate editions and age uncertainty.	
+national_park_spots:yakushima:PIN024	tagengo:R5-00530	subject_supported	Same Jomon cedar dimensions as alternate text; no age certainty.	
+national_park_spots:yakushima:PIN025	tagengo:H30-01431	subject_supported	Wilson stump with hollow on Yakushima; historical dates vary by account.	
+national_park_spots:yakushima:PIN025	tagengo:R5-00534	subject_supported	Same Wilson stump and hollow dimensions; alternate account, no automatic selection.	
+national_park_spots:yakushima:PIN026	tagengo:H30-01428	subject_supported	Kigen Sugi at Anbo forest road and ancient cedar, matches MOE context.	
+national_park_spots:yambaru:PIN003	tagengo:R1-03016	subject_supported	Hiji Falls in Yambaru and forest trail context; different associated address not trail point.	
+national_park_spots:yoshino-kumano:PIN002	tagengo:R1-02364	subject_supported	Sandanbeki rock cliffs; not guaranteed cave admission.	
+national_park_spots:yoshino-kumano:PIN004	tagengo:R1-02362	subject_supported	Hashigui-iwa rock row about 850 meters long, matches MOE.	
+national_park_spots:yoshino-kumano:PIN024	tagengo:R1-02357	subject_supported	Engetsuto rock island off Shirahama with arch.	
+national_park_spots:yoshino-kumano:PIN025	tagengo:R1-02347	subject_supported	Senjojiki coastal rock terrace in Shirahama.	
+national_park_spots:yoshino-kumano:PIN026	tagengo:R1-02358	subject_supported	Phoenix Fold geological formation on Susami coast; access restrictions need current confirmation.	
+national_park_spots:yoshino-kumano:PIN027	tagengo:R1-02369	subject_supported	Southern tip of Honshu and lighthouse context, matches MOE cape.	
+scent_landscapes:aacafb8566eb266cd96871f7	tagengo:R2-01063	subject_supported	Noshiro coastal pine forest established for wind protection.	
+selected_bathing_beaches:a9dee21be2bdf14a438517f0	tagengo:R2-01892	subject_supported	Megijima island near Takamatsu, not point location.	
+selected_bathing_beaches:f0ab62a76ce85455505ff073	tagengo:R2-00356	subject_supported	Kikugahama beach in Hagi near castle ruins.	
+selected_irrigation_ponds:5127b7dcbd248f4b84c91761	tagengo:R2-01062	subject_supported	Otomo-numa artificial reservoir in Noshiro region and migratory birds.	
+selected_irrigation_ponds:9f9ec82ec413bff304ee61e1	tagengo:R1-00953	subject_supported	Iruka agricultural reservoir in Inuyama.	
+municipal_csv:0ae73f18de16bdebd0b62134:1240	tagengo:R1-01729	subject_supported	Treasure museum of Toyokuni shrine with Hideyoshi artifacts; adjacent address descriptions consistent.	
+municipal_csv:0ae73f18de16bdebd0b62134:1550	tagengo:R5-00181	subject_supported	Body explains bamboo temple nickname, same Nishikyo address.	
+municipal_csv:0ae73f18de16bdebd0b62134:1558	tagengo:R5-00171	subject_supported	Shojiji temple near Mt Oshio and flowering trees, same address.	
+municipal_csv:0ae73f18de16bdebd0b62134:271	tagengo:R2-01553	subject_supported	Amanohashidate sandbar and sacred history; special scenic designation qualifier.	
+municipal_csv:0ae73f18de16bdebd0b62134:332	tagengo:R2-01556	conflicting_source_metadata_hold	Japanese and English describe Rinzai founder Guchu and Yakushido in Fukuchiyama; JTA address instead matches different Soto temple in Kyoto. Keep metadata conflict.	https://www.city.fukuchiyama.lg.jp/soshiki/7/1113.html;https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=34
+municipal_csv:0ae73f18de16bdebd0b62134:332	tagengo:R2-01557	conflicting_source_metadata_hold	Body names Guchu founder consistent with Fukuchiyama municipal description; JTA address belongs to different Kyoto temple. Hold.	https://www.city.fukuchiyama.lg.jp/soshiki/7/1113.html;https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=34
+municipal_csv:0ae73f18de16bdebd0b62134:332	tagengo:R2-01558	conflicting_source_metadata_hold	Body describes Rinzai founder Guchu; JTA address instead corresponds to Kyoto Soto temple. Hold.	https://www.city.fukuchiyama.lg.jp/soshiki/7/1113.html;https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=34
+municipal_csv:0ae73f18de16bdebd0b62134:337	tagengo:R1-00319	different_subject_or_locality	Text describes Kyoto city's Daigoji complex in Fushimi, not Fukuchiyama.	
+municipal_csv:0ae73f18de16bdebd0b62134:574	tagengo:R2-01538	different_subject_or_locality	Temple near Mt Kimino and Fukuchiyama address, not Nagaokakyo.	
+municipal_csv:0ae73f18de16bdebd0b62134:574	tagengo:R5-00175	subject_supported	Seizan Jodo head temple in Nishiyama; same Nagaokakyo address.	
+municipal_csv:0ae73f18de16bdebd0b62134:588	tagengo:R5-00184	subject_supported	Former residence designed by Fujii Koji in Oyamazaki.	
+municipal_csv:0ae73f18de16bdebd0b62134:590	tagengo:R5-00179	subject_supported	Hoshakuji described as treasure temple; same Oyamazaki lot.	
+municipal_csv:0ae73f18de16bdebd0b62134:596	tagengo:R2-01446	different_subject_or_locality	Source body identifies temple adjacent to Kitano Tenmangu; metadata says Kyotanabe, neither establishes Yamazaki Shoten in Oyamazaki.	
+municipal_csv:0ae73f18de16bdebd0b62134:697	tagengo:R5-00172	different_subject_or_locality	Source locality is Kyoto Nishikyo Oharano, not Yawata.	
+municipal_csv:0ae73f18de16bdebd0b62134:697	tagengo:R6-00436	different_subject_or_locality	Mt Buppoji temple in Wazuka, not Yawata.	
+municipal_csv:0ae73f18de16bdebd0b62134:697	tagengo:R6-00437	different_subject_or_locality	Mt Buppoji temple in Wazuka, not Yawata.	
+municipal_csv:0ae73f18de16bdebd0b62134:833	tagengo:R6-00432	subject_supported	Pamphlet variant for Wazuka Tenmangu, same named shrine.	
+municipal_csv:0ae73f18de16bdebd0b62134:881	tagengo:R3-00072	subject_supported	Both Kamigamo and Kamo Wakeikazuchi names appear, same address.	
+municipal_csv:23ac3dc4f0cdd9fcba6f9664:53	tagengo:R1-00212	different_subject_or_locality	Historic Nara capital great temple at Noborioji, not Kashihara Hachitsuri.	
+municipal_csv:323cb40874ed03f2148ea83c:9	tagengo:R5-00154	subject_supported	Noh museum in Nagahama former sake warehouse.	
+municipal_csv:5d4c9108e980a29c3d2f13da:2	tagengo:R3-00230	subject_supported	Overview of Usa Jingu shrine at same lot.	
+municipal_csv:654a459c1557f7ce7b394f9a:135	tagengo:R5-00708	subject_supported	Omura-zakura trees at Omura Shrine, not general shrine; nearby lot differences remain.	
+municipal_csv:654a459c1557f7ce7b394f9a:136	tagengo:R5-00705	context_only	Flower-season guide to Omura park, not general park/Kushima Castle guide.	
+municipal_csv:654a459c1557f7ce7b394f9a:143	tagengo:R4-00658	subject_supported	Myojoin temple in Fukue, same lot.	
+municipal_csv:654a459c1557f7ce7b394f9a:333	tagengo:R4-00659	subject_supported	Daihoji in Tamanoura, same lot.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00781	context_only	Christian history timeline, not museum overview.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00782	context_only	Hidden-Christian historical chronology, not museum overview.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00783	context_only	Specific artifacts of hidden Christians; museum exhibition context.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00784	context_only	Historical persecution topic, not museum overview.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00785	context_only	Historical suppression topic, not museum overview.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00786	context_only	Shimabara rebellion and Portuguese ban chronology, museum context.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00787	context_only	Hidden-Christian history, museum context.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00789	context_only	Hidden-Christian discovery, museum context.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00790	context_only	Urakami crackdown history, museum context.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00791	context_only	Lifting Christian prohibition history, museum context.	
+municipal_csv:654a459c1557f7ce7b394f9a:557	tagengo:R1-00792	context_only	Kakure Kirishitan practice, museum context.	
+municipal_csv:a701361cf86538d0c8dfefad:960	tagengo:R6-00305	subject_supported	Former Mizusawa prefectural office and its history, same street/lot after repeated-city typo.	
+municipal_tourism_supplement:4a540842733f744c397e606b	tagengo:R2-00304	subject_supported	Hiroshima Ebisu festival, not a fixed office or guaranteed annual date.	
+municipal_tourism_supplement:59f6fe1d7c84352f04526165	tagengo:R2-00307	subject_supported	Hiroshima Sumiyoshi festival, event scope.	
+municipal_tourism_supplement:77fec10817c2a27283e85c50	tagengo:R2-00319	subject_supported	Tsutsumigaura nature park on northeastern Miyajima Island.	
+municipal_tourism_supplement:8456dcb87be61cb8a3f9a42f	tagengo:R1-01772	subject_supported	Mt Osorakan peak and seasonal activities; metadata address is associated, not point.	
+municipal_tourism_supplement:d066759556d0fa0102d45dba	tagengo:R1-01771	subject_supported	Mt Shinnyu and mountain grasslands; exact activities and address not validated.	
+municipal_tourism_supplement:d19a6c41a4f62ddb6ce438a8	tagengo:R1-00506	context_only	Text covers entire Orizuru Tower; observation deck is narrower scope and another directory row matches same source.	
+municipal_tourism_supplement:e9cd775089e3f48d3c9a7b02	tagengo:R2-01781	subject_supported	Kure Maritime Museum identified with matching Yamato Museum title and lot.	
+municipal_tourism_supplement:f81ac9eddeec4e931b624212	tagengo:R2-01782	subject_supported	Kure JMSDF museum identified with matching Kure museum and lot.	
+national_park_spots:hakusan:PIN023	tagengo:R1-02331	subject_supported	Murodo lodge and hiking base facility near Gozengamine; not an exact building or access verification.	
+national_park_spots:myoko-togakushi-renzan:PIN001	tagengo:R1-02311	subject_supported	Naena waterfall formed by Seki River geology, same Myoko area.	
+national_park_spots:setonaikai:PIN002	tagengo:R1-02547	subject_supported	Mt Shiude on Shonai peninsula in Mitoyo.	
+national_park_spots:setonaikai:PIN031	tagengo:R6-00228	subject_supported	Body explicitly places Ojigatake on Tamano-Kurashiki border; associated industry building address not mountain.	
+national_park_spots:towada-hachimantai:PIN022	tagengo:R1-01999	context_only	Hakkoda mountain area; associated information center not text subject.	
+national_park_spots:towada-hachimantai:PIN022	tagengo:R1-02000	context_only	Sukayu hot spring, not information center.	
+national_park_spots:towada-hachimantai:PIN022	tagengo:R1-02001	context_only	Jigoku-numa pond, not information center.	
+national_park_spots:towada-hachimantai:PIN022	tagengo:R1-02002	context_only	Fukashi-Yu steam facility, not information center.	
+national_park_spots:towada-hachimantai:PIN022	tagengo:R1-02003	context_only	Sukayu campsite, not information center.	
+national_park_spots:towada-hachimantai:PIN022	tagengo:R1-02004	context_only	Tamoyachi marshland trail, not information center.	
+national_park_spots:towada-hachimantai:PIN022	tagengo:R1-02005	context_only	Kenashitai marsh trail, not information center.	
+national_park_spots:towada-hachimantai:PIN022	tagengo:R1-02006	context_only	Odake hiking course, not information center.	
+national_park_spots:towada-hachimantai:PIN022	tagengo:R1-02007	context_only	Southern Hakkoda hiking course, not information center.	
+national_park_spots:towada-hachimantai:PIN022	tagengo:R1-02008	context_only	Hakkoda ropeway, not information center.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01981	context_only	Mt Iwate wildlife exhibit topic, not visitor center description.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01982	context_only	Mt Iwate trees exhibit topic, not visitor center description.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01983	context_only	Yakehashiri lava flow life exhibit topic, not visitor center description.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01984	context_only	Lichens exhibit topic, not visitor center description.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01985	context_only	Dry-condition alpine plants, not visitor center description.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01987	context_only	Caldera alpine plants, not visitor center description.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01988	context_only	Alpine plant adaptations, not visitor center description.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01989	context_only	Iwate volcanic group geology, not visitor center description.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01990	context_only	Kakkonda Gorge and Genbudo Cave, not visitor center.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01991	context_only	Geothermal energy and springs, not visitor center.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01992	context_only	Mt Iwate volcanic landscape, not visitor center.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01993	context_only	Volcanic eruption deposits, not visitor center.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01994	context_only	Iwate caldera lakes, not visitor center.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01995	context_only	Geothermal effects on vegetation, not visitor center.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01996	context_only	Ojigokudani fumarole, not visitor center.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01997	context_only	Genbudo Cave collapse, not visitor center.	
+national_park_spots:towada-hachimantai:PIN024	tagengo:R1-01998	context_only	Amihari Onsen, not visitor center.	
+national_park_spots:towada-hachimantai:PIN034	tagengo:R1-02039	context_only	Hachimantai volcanic rocks and magma, not visitor center.	
+national_park_spots:towada-hachimantai:PIN034	tagengo:R1-02040	context_only	Mt Yakeyama flora, not visitor center.	
+national_park_spots:towada-hachimantai:PIN034	tagengo:R1-02041	context_only	Wetlands at base of Mt Yakeyama, not visitor center.	
+national_park_spots:towada-hachimantai:PIN034	tagengo:R1-02042	context_only	Tamagawa Onsen, not visitor center.	
+national_park_spots:towada-hachimantai:PIN034	tagengo:R1-02043	context_only	Acidic spring water, not visitor center.	
+national_park_spots:towada-hachimantai:PIN034	tagengo:R1-02044	context_only	Hot-spring water chemistry and effects, not visitor center.	
+national_park_spots:towada-hachimantai:PIN034	tagengo:R1-02045	context_only	Hot-spring hazards, not visitor center.	
+national_park_spots:yakushima:PIN002	tagengo:H30-01421	subject_supported	Oko waterfall on Yakushima, source reading and location compatible.	
+selected_irrigation_ponds:5f5e6d079b70d8cdf6d29c49	tagengo:R1-02555	subject_supported	Manno reservoir in Kagawa, reading qualifier; same town.	
