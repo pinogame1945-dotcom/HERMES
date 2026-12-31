@@ -1,0 +1,170 @@
+{
+  "summary": {
+    "schema_version": "tourism-photo-v5",
+    "collection_date": "2026-12-31",
+    "guide_candidates": 653,
+    "remaining_targets_at_start": 267,
+    "national_park_draft_targets": 260,
+    "other_commentary_targets": 7,
+    "live_source_pages": 33,
+    "downloaded_candidates": 241,
+    "embedded_metadata_flags": 14,
+    "visually_reviewed_candidates": 112,
+    "visually_held": 10,
+    "assets": 102,
+    "unique_resource_ids": 102,
+    "prefectures": 23,
+    "bytes": 27403406,
+    "license_counts": {
+      "PDL1.0 (site default; third-party exceptions apply)": 102
+    },
+    "subject_scope_counts": {
+      "official_guide_associated_view": 79,
+      "official_guide_theme": 23
+    },
+    "unadopted_national_park_targets": 158,
+    "cumulative_assets": 488,
+    "cumulative_prefectures": 40,
+    "cumulative_bytes": 115038485,
+    "remaining_guides": 165,
+    "generated_images": 0,
+    "published_guide_pages": 0,
+    "policy_url": "https://www.env.go.jp/nature/nationalparks/terms/",
+    "policy_snapshot_sha256": "8cd2a2710ab8f69712841df6d1061ab952fa2ff819ef18acd5186aedeb755360"
+  },
+  "source_pages": {
+    "akan-mashu": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/akan-mashu/spot/",
+      "sha256": "604b18a2293d2d8de60a2a99e303dfa84629dcf7ca976474ae359d0e754fec8d"
+    },
+    "amami-gunto": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/amami-gunto/spot/",
+      "sha256": "e2f886c9b86a341483e5345ba98ff2de81592ba6c134110384fe4186df85f65e"
+    },
+    "ashizuri-uwakai": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/ashizuri-uwakai/spot/",
+      "sha256": "2ab1a074ef464c6c93d0d39f9ee5a0ad2c7110a938066f5426004f1fc13bc286"
+    },
+    "aso-kuju": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/aso-kuju/spot/",
+      "sha256": "ea0be56a25ba68bd1514a328940589705be0b8936df0b38da9b54642f004e1a4"
+    },
+    "bandai-asahi": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/bandai-asahi/spot/",
+      "sha256": "7badd78b9c42487abbfb38bf658a05112e3fd71a43fd36d01e8772f1a305c8b1"
+    },
+    "chubu-sangaku": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/chubu-sangaku/spot/",
+      "sha256": "6f53db6be52b245d5569ced4819172a528f164a20ab1ed08a87168f112749ec3"
+    },
+    "daisen-oki": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/spot/",
+      "sha256": "48f5a26f309e8253010b6bee57c5b0bb11ad9bac45e67fdbc8994aba088e8001"
+    },
+    "daisetsuzan": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/daisetsuzan/spot/",
+      "sha256": "c1112b1bcdd22dc2abaa69138b089dc3ec5a1acaaa3914d8a8082c3a327847a5"
+    },
+    "fuji-hakone-izu": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/fuji-hakone-izu/spot/",
+      "sha256": "fc818755615cd28548c9628f1ac1d880f3cdd0541eb67944ee3b3d7df965ed24"
+    },
+    "hakusan": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/hakusan/spot/",
+      "sha256": "407b620605a5d9fd72fc6b568ad9b3eb77d04df95f3ab1c93a925d22ee196e04"
+    },
+    "iriomote-ishigaki": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/iriomote-ishigaki/spot/",
+      "sha256": "76772f7d80e582a91dbba3d54e784d420201ad2ee1e9cb4edf1588e27344feb2"
+    },
+    "ise-shima": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/ise-shima/spot/",
+      "sha256": "b89fd0386c712825a27579439c70b88af79fe238cb659d133a722e03354ea5e2"
+    },
+    "joshinetsu-kogen": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/joshinetsu-kogen/spot/",
+      "sha256": "459ec9a14e5c3797bf8c8842addeb04626041f1c9913372d5558404313d3cbc2"
+    },
+    "kerama-shoto": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/kerama-shoto/spot/",
+      "sha256": "b3a2cfd10eb11dbcce318d06c3c57f2cf96287e7cd9b1b7ff8ff1f99a0ec2096"
+    },
+    "kirishima-kinkowan": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/kirishima-kinkowan/spot/",
+      "sha256": "344e3411aa8923702c1ae962adf5163b9486bcdf07642c35617f79dbce1a238e"
+    },
+    "kushiro-shitsugen": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/kushiro-shitsugen/spot/",
+      "sha256": "a4c3d12392884a009b081eac34ce8a29d46bcffd93e69113706b3a95eb695d5c"
+    },
+    "minamialps": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/minamialps/spot/",
+      "sha256": "129d0103a8128d06003289511e585964446477737f8bf8eeda2db449ac491bf0"
+    },
+    "myoko-togakushi-renzan": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/myoko-togakushi-renzan/spot/",
+      "sha256": "30a99ae1335cac8317ed0eaa25c0f04c05127d626582569a38dec71f33949d57"
+    },
+    "nikko": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/nikko/spot/",
+      "sha256": "3e945180755e1481ea0cd07571f9f36e614718efbf3a73da12eb288bd3a56747"
+    },
+    "ogasawara": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/ogasawara/spot/",
+      "sha256": "2d0677e072a16127e6034fffc274f23a800429ef6b1609efdae9f3636b668f78"
+    },
+    "oze": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/oze/spot/",
+      "sha256": "5f98c80978e7497f5c8cf16c11329b340d65f4e81c5905a36f64ecf1db4cccd7"
+    },
+    "rishiri-rebun-sarobetsu": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/rishiri-rebun-sarobetsu/spot/",
+      "sha256": "d62768f5160643d31f723d88f94221b30fc1d0fa289c6d6954c237eabdd7c480"
+    },
+    "saikai": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/saikai/spot/",
+      "sha256": "535085fc7a168c10a4ceeb72686b23706975eb779e4727e27e7bd1888115df0c"
+    },
+    "sanin-kaigan": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/sanin-kaigan/spot/",
+      "sha256": "a41e29b3d7fa6bce2badeffdaa5df8427c44ade4e43659751425b2105df84b8d"
+    },
+    "sanriku-fukko": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/sanriku-fukko/spot/",
+      "sha256": "fd54a109037bbc3175e9d2fb08cacceec51b6ef3fdd4ec8606953cc7f22388e0"
+    },
+    "setonaikai": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/setonaikai/spot/",
+      "sha256": "c4bbc22d64ca7d1beb35ba0adea5de5b235fd7961af25e21f5be5bc9fa9bb48a"
+    },
+    "shikotsu-toya": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/shikotsu-toya/spot/",
+      "sha256": "747e6aa3c09bf31d058d71ab2b2ea82d4e1cb027cd483465bc762bafdc3f6e1e"
+    },
+    "shiretoko": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/shiretoko/spot/",
+      "sha256": "314b88ac5b8de58eacc35eaf1332ae54cf0986cd4c68446014585c532b059df4"
+    },
+    "towada-hachimantai": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/towada-hachimantai/spot/",
+      "sha256": "53a94d2a132ca312242316f3bc1ac07d069bbd914eb0f3eaafd348bec4d745a3"
+    },
+    "unzen-amakusa": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/unzen-amakusa/spot/",
+      "sha256": "fc93702bda9fca2efb1d6e234d1749e91c51a263fe343844ae6a35c7471765ec"
+    },
+    "yakushima": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/yakushima/spot/",
+      "sha256": "fcb5f4d4ddc8895566626864cd66bb06419d92a4734875c07d101c00338e75d3"
+    },
+    "yambaru": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/yambaru/spot/",
+      "sha256": "380afd7ab314da68f7cfda1598d3424b1d7068282cbb23e88f04277ca59a47e6"
+    },
+    "yoshino-kumano": {
+      "url": "https://www.env.go.jp/nature/nationalparks/list/yoshino-kumano/spot/",
+      "sha256": "a7a05c8a6c5dca5fdf80728879ae52f5b4411baaad71b182ed2348fe608d1be0"
+    }
+  },
+  "method": "Live Ministry spot pages matched to archived source SHA-256 and anchor; JPEG content downloaded; rights metadata screening; first 112 eligible records reviewed; remaining records deferred."
+}

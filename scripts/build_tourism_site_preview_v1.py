@@ -85,7 +85,7 @@ def detail(g):
         if ph["requested_attribution"] and ph["requested_attribution"] != credit:
             credit += " / " + ph["requested_attribution"]
         scope = (" · " + ph["scope_note"]) if ph.get("scope_note") else ""
-        asset_label = "Wikimedia original" if ph.get("rendered_asset_type") == "original" else "Wikimedia thumbnail"
+        asset_label = {"original": "Wikimedia original", "official_source_jpeg": "Official national park website photograph"}.get(ph.get("rendered_asset_type"), "Wikimedia thumbnail")
         photo = (f'<figure class="place-photo"><img src="../photos/{esc(Path(ph["image_path"]).name)}" '
                  f'alt="{esc(g["title"])}" width="{ph["width"]}" height="{ph["height"]}">'
                  f'<figcaption>{esc(credit)} · {link(ph["file_page"], ph["file_title"])} · '
