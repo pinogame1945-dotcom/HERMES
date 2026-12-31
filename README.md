@@ -2,9 +2,15 @@
 
 日本全国の観光資源を収集・保存し、英語圏向け観光サービスの基礎とするデータプロジェクト。
 
-## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）
+## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）
 
 累計（2026-12-30、`data/manifests/coverage.json`）：原本 15,605 ファイル、770,287,368 バイト、CSVデータ行 192,044 行。
+
+### 英語ガイド第2制作バッチ tourism-guide-v2（2026-12-31）
+
+既存68草稿・写真候補10件・初期掲載20,751件を保持し、公式日本語解説を根拠とした英語ガイド草稿を**226件追加、累計294件（34国立公園・30都道府県）**へ。12国立公園の未処理候補を対象にし、追加草稿の対象種別（場所89・施設74・エリア30・テーマ22・組織6・ルート5）を付記。単一施設ではない観光テーマ等を訪問地点と断定しない。直接原典解説616件の残り320件は草稿未作成、2件は原典説明が住所のみ・第三者サイトの明示引用のため追加確認へ分離する。既存名寄せ・優先候補13,980件・座標・利用条件の判定は変更せず、写真追加・画像取得・ウェブ公開なし。
+
+成果物：[summary.json](data/normalized/tourism-guide-v2/summary.json)、[追加英語草稿](data/editorial/tourism-guide-v2/national-park-drafts-batch02.tsv)、[原典確認保留](data/editorial/tourism-guide-v2/source-review-holds.tsv)、[再生成手順](docs/TOURISM_GUIDE_V2.md)。英語名称案と英語本文は公開前レビュー待ち。v1の再生成互換性とv2のバイト一致、既存草稿・写真・照合候補の不変性を検証。
 
 ### 英語ガイド・写真準備差分 tourism-guide-v1（2026-12-31）
 

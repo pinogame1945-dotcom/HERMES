@@ -1,0 +1,200 @@
+{
+  "all_work_states": {
+    "cross_source_text_identity_review": 90,
+    "direct_original_ja_translation": 320,
+    "direct_original_source_additional_review": 2,
+    "english_guide_draft": 294,
+    "research_required": 19026,
+    "source_name_en_only_needs_research": 1019
+  },
+  "artifacts": [
+    {
+      "bytes": 180455,
+      "member": "queue.jsonl",
+      "path": "guide-work-queue-001.zip",
+      "records": 3000,
+      "sha256": "569898ab91fc2ad85a64f6c4372b67779bcf1a35282648adbbf73d39146f9f19"
+    },
+    {
+      "bytes": 123251,
+      "member": "queue.jsonl",
+      "path": "guide-work-queue-002.zip",
+      "records": 3000,
+      "sha256": "06162ac7be3ccf2117948ada1b3867e1310617293026d6f8d5193c4c042a4459"
+    },
+    {
+      "bytes": 97994,
+      "member": "queue.jsonl",
+      "path": "guide-work-queue-003.zip",
+      "records": 3000,
+      "sha256": "2e3335ff4c354812ce996a0e5582bf105e70e5e3623fde67244b340dbf295a0e"
+    },
+    {
+      "bytes": 122866,
+      "member": "queue.jsonl",
+      "path": "guide-work-queue-004.zip",
+      "records": 3000,
+      "sha256": "ffa1a63aaf27d9751b39389ebc23ace843bfa6b9c21747d0e95de482847c64f9"
+    },
+    {
+      "bytes": 126239,
+      "member": "queue.jsonl",
+      "path": "guide-work-queue-005.zip",
+      "records": 3000,
+      "sha256": "263c0d4e57ac135dfa612da19067cbcf0b34ca68e50ab75b3ca3cca3831799cf"
+    },
+    {
+      "bytes": 118037,
+      "member": "queue.jsonl",
+      "path": "guide-work-queue-006.zip",
+      "records": 3000,
+      "sha256": "4175ac242c3f17d53398acbd856db0bc7f0adf6707a2d0e37656175ca29c8ee3"
+    },
+    {
+      "bytes": 187410,
+      "member": "queue.jsonl",
+      "path": "guide-work-queue-007.zip",
+      "records": 2751,
+      "sha256": "1c9b80f9c9bfadc77335c18a11ed3b1ffb7373f2d7f6668c70f577899b74d903"
+    },
+    {
+      "bytes": 29018,
+      "member": "links.jsonl",
+      "path": "cross-source-text-links-001.zip",
+      "records": 143,
+      "sha256": "8ca2de390b515fd42ef0ab2ea66779ba7535cfe579b8032877ac62810ae80677"
+    },
+    {
+      "bytes": 62682,
+      "member": "guides.jsonl",
+      "path": "english-guide-drafts-001.zip",
+      "records": 294,
+      "sha256": "cb05f1adbb111c451407fc665b64c1b58a12300662bec5388c18d7135a68e6c4"
+    },
+    {
+      "bytes": 1883,
+      "member": "photos.jsonl",
+      "path": "photo-candidates-001.zip",
+      "records": 10,
+      "sha256": "7ac90cba3a6bd9f00f9aa7401f987cb2dcc85ece80838b0ff5708e4b77291e00"
+    },
+    {
+      "bytes": 1105,
+      "member": "holds.jsonl",
+      "path": "source-review-holds-001.zip",
+      "records": 2,
+      "sha256": "6e4c94cacc2b76d1eaceab3f3e91936375d6fb073fdbdffb4b27add3cd9e3a14"
+    }
+  ],
+  "cross_source_candidate_links": 143,
+  "direct_original_english_priority": 0,
+  "direct_original_source_additional_review": 2,
+  "direct_original_text_initial": 616,
+  "direct_original_text_priority": 616,
+  "downloaded_photo_binaries": 0,
+  "guide_draft_national_parks": 34,
+  "guide_draft_prefectures": 30,
+  "guide_drafts": 294,
+  "initial_directory_candidates": 20751,
+  "input_sha256": {
+    "data/editorial/tourism-guide-v1/national-park-drafts.tsv": "80ae66d2bd3b19cce31e61158d253d616a6abf5bd86ffc539e41bc346664d8aa",
+    "data/editorial/tourism-guide-v1/photo-candidates.tsv": "0e86ab727723a4af148b66c8c67a3f953f27a534013052e8930b9e4b7e1df07a",
+    "data/editorial/tourism-guide-v2/national-park-drafts-batch02.tsv": "07baaa65a2634121b7c50110f963c6c343a91d40eaf97b64871ac69f5f31ca78",
+    "data/editorial/tourism-guide-v2/source-review-holds.tsv": "88a81b70b8f6458ff621e8eac4aca756867f3911b36fb38df8df4c4722e6a947",
+    "data/normalized/tourism-readiness-v1/editorial-preparation-001.zip": "a81be64c71bf5f6225563e7d54fe236b80da8a4e22882f81ddf6db9568eb634c",
+    "data/normalized/tourism-readiness-v1/editorial-preparation-002.zip": "26caabfb074cf1de61064cd2dc44b35272c0e038941d8b13bfdf0ee2a62ed903",
+    "data/normalized/tourism-readiness-v1/editorial-preparation-003.zip": "bdf8dcacd6ad62ce8fefdc8e01a05af0da9481d4bfe80bb7e0bcb72677839049",
+    "data/normalized/tourism-readiness-v1/editorial-preparation-004.zip": "ad41e6bc3c3057f727e081ff2d0c10133aada05af096373f57fc5b68258d0ef1",
+    "data/normalized/tourism-readiness-v1/editorial-preparation-005.zip": "e2218068c337f6f0e3e07eb80dc84104bebce0d84df37d8a5a592ddbb30820a0",
+    "data/normalized/tourism-readiness-v1/summary.json": "ab1703ae02e18e3006a67b9c9f8a7e95f5812eaaeaca43a91f25a0bff727ed7b",
+    "data/normalized/tourism-release-v1/summary.json": "97f387fd50f6362569c0b2bcdff4da28cf4417a45597a5022989935d57b3effa",
+    "data/normalized/tourism-release-v1/visitor-experience-directory-001.zip": "28a0af69bbe91f020df60705c981d883a9e14195e8933e17b0b6e44d565444e3",
+    "data/normalized/tourism-release-v1/visitor-place-directory-001.zip": "123d3d3624c9c616434564f2be463a537ff831f49892dee149dd11e14b6a208f",
+    "data/normalized/tourism-release-v1/visitor-place-directory-002.zip": "dff6e66427f0208c7b10a5f255dc32eeb09f622bd8015274a7b63db3fbbc9eb4",
+    "data/normalized/tourism-release-v1/visitor-place-directory-003.zip": "655a1351d172ca505e1f7d845ea43f35a660f823311dd68f38d318b956caeea5",
+    "data/normalized/tourism-release-v1/visitor-place-directory-004.zip": "3a5e3ece30b4d276290674cf52ae3aaaca127e9d91186cdea3a9558550bbba49",
+    "data/normalized/tourism-release-v1/visitor-place-directory-005.zip": "39bed32e63eceeaa2fd83a1346e765346906c8d5d6dd7662669ae3da9eb33907",
+    "data/normalized/v1/forest_recreation-records-01.zip": "d90ff7b13324a5490890e8ef2168d753835b8cf0a81ec9a379c0100a1b75c2b8",
+    "data/normalized/v1/forest_recreation-texts-01.zip": "d1e62ffcaa139c16f70abcb404eef5e5aa2a02c7799db56d3d06a847c3f74d2a",
+    "data/normalized/v1/national_park_spots-records-01.zip": "190fd23a41c9cb215ee5fa051e7de942b87500511c06e8c8b89c860869ea9e9c",
+    "data/normalized/v1/national_park_spots-texts-01.zip": "c68a2824a38f1b7bbd240ee2cdd0b4f61f8c379d61812edab83f90bc6ee89593",
+    "data/normalized/v1/national_park_spots-texts-02.zip": "d49e115854f1afde2b219d81c5ab4473ce4a6a4f758561de747f2d6b41bc242a",
+    "data/normalized/v1/national_park_spots-texts-03.zip": "68977856a8fd8ef4907f787f4f491c324f240d31ee08231ca367432b43679f78",
+    "data/normalized/v1/sources-01.zip": "6a5e382c99f679f13b7a446bb76fb7360aeaa0b830f72715691cf602f88133cc",
+    "data/normalized/v1/sources-02.zip": "eb334687854cf86f5ed5df37b87f412d053f742b0e28cf3e27263ee13e043af6",
+    "data/normalized/v1/sources-03.zip": "1812abc803dc86a3b40ad6e6e217b050eff123b9dc7e8a61779da157b7852773",
+    "data/normalized/v1/sources-04.zip": "330d5bf32aeea224ff1770528691e767d390419eb7e3b612cc83f2b5b26c1757",
+    "data/normalized/v1/sources-05.zip": "d0d778d55a758abe803004508045ce65655c5331ea0c53d1dd3f3c2867a83648",
+    "data/normalized/v1/sources-06.zip": "ed9114a19cde0ae7bcdb91201715263faf51a55782733078b79037a46bf00acb",
+    "data/normalized/v1/sources-07.zip": "4f22dade2cd6f4046b2ef127d3ea2dfc141aa80f56548049cb34d1d9da1ff3cb",
+    "data/normalized/v1/sources-08.zip": "2a91eab3fc99493aab56886de46ea3ea37b8ec8d534642715f5e86f582a1ca34",
+    "data/normalized/v1/summary.json": "ddf51100eb958b1f94e48e31e60a6e07cdcc0acdf5258b277636577ccb535b8d",
+    "data/normalized/v1/tagengo-records-01.zip": "fb3bd00bfce972cbd9b747e42dd7385f9df22e0b8930923d55465107e8760517",
+    "data/normalized/v1/tagengo-records-02.zip": "1ef52bb28ca9b50cb41fd74c45d9e310e573de4333ec4c4beafcbec51e6bf104",
+    "data/normalized/v1/tagengo-records-03.zip": "7ad26be8c574ee7ca6da1a81b1d36d5e8cefa1b5d6d63633c435ab29a23ca124",
+    "data/normalized/v1/tagengo-records-04.zip": "9b427f9753f822bd3c65a95416a7ceca380e82deb2ebe3ab8d09f67016da920f",
+    "data/normalized/v1/tagengo-records-05.zip": "0e9829a2b827058c068b94cd21fd5b1d81a674327d0deb1d86317c54d4d1ef08",
+    "data/normalized/v1/tagengo-texts-01.zip": "4145f237cfc53ce6c0adc21eb3aa1d7b9550419b38400e258390a26bec2ffa65",
+    "data/normalized/v1/tagengo-texts-02.zip": "3ba050b5d56ba4b8cf0daf0c7e4655c4fafd1800fb206920c3bc1d9efe5376bf",
+    "data/normalized/v1/tagengo-texts-03.zip": "1e377a0239a265d61af73830a9217eaafdc00c6c4f76bf6a623af2da048b3f4f",
+    "data/normalized/v1/tagengo-texts-04.zip": "ce2a6ec3309916d5497cbb5d141dc70a6171bbb66386e07e2b49be2eb416b9d5",
+    "data/normalized/v1/tagengo-texts-05.zip": "e94dc526585ed0fa1b7403e5a9a6009bc20c9c46be80aafa1d5c0d054c9a3dce",
+    "data/normalized/v1/tagengo-texts-06.zip": "bab50891563ad87c49030a6542c654d154d7d85981e9b053973665d0095bd90a",
+    "data/normalized/v1/tagengo-texts-07.zip": "0c7b9d21e6181ac066d3b9d9d46d75831a6cb9960d9e7f01a48de110274104c1",
+    "data/normalized/v1/tagengo-texts-08.zip": "797ca4bb2926923e2c3905bd3d445f2b4079244803433bc50d463f68e0130b6b",
+    "data/normalized/v1/tagengo-texts-09.zip": "c4a9dd9fa99c64602bac84ee87d0030df24a84156dd94591dc3335688508d8ee",
+    "data/normalized/v1/tagengo-texts-10.zip": "8e54e42376bde8f463cf663614af004583369e28abb876ae19038087c2ca972e",
+    "data/normalized/v1/tagengo-texts-11.zip": "4831d54fd787813a53fa68f597f45fd04cc6b953c6615530d427ad11315383c3",
+    "data/normalized/v1/tagengo-texts-12.zip": "5e03571fb5d9243da12651d0fa4d62ffd439d4a181d31e4649367dafea7923b8",
+    "data/normalized/v1/tagengo-texts-13.zip": "a9fd24061c8cf64dab294516fe95c83e7a13f9077d1480731ff279410905e8ce",
+    "data/normalized/v1/tagengo-texts-14.zip": "ca2f00d445e20e462811696b8c12e94bbe1edbc2d508ca63d89401587da3c851",
+    "data/normalized/v1/tagengo-texts-15.zip": "ad947b8e427bbc92ca17aac2c51ba5fd0806dff00b4f98a181681b3bb3149d64",
+    "data/normalized/v1/tagengo-texts-16.zip": "5dce57d5c304cbfd315eff248c6b1745e35a9729afd0e015b4f5f2ab9a1f0745",
+    "data/normalized/v1/tagengo-texts-17.zip": "9cb879d4f767806ca153d17b3c5cfbc171a7b0b0bfc48e31d36230a335ba9678",
+    "data/normalized/v1/tagengo-texts-18.zip": "5d7c66a832a7f4ed05df307776e2ebdfb36a8844fcb3343fd474d3ec52ea9f28",
+    "data/normalized/v1/tagengo-texts-19.zip": "335c45cc8dc22684e101fc89c90a210b56326e77f10af78421b7712b5d9aa4d1"
+  },
+  "new_guide_drafts": 226,
+  "new_guide_national_parks": 12,
+  "new_guide_subject_kinds": {
+    "area": 30,
+    "facility": 74,
+    "organization": 6,
+    "place": 89,
+    "route": 5,
+    "theme": 22
+  },
+  "photo_metadata_candidates": 10,
+  "prefectures": 47,
+  "previous_guide_drafts": 68,
+  "priority_candidates": 13980,
+  "priority_cross_source_candidate_links": 96,
+  "priority_cross_source_candidates_with_original_en": 96,
+  "priority_prefectures": 47,
+  "priority_resources_with_cross_source_candidates": 87,
+  "priority_tagengo_unique_both_sides": 79,
+  "priority_work_states": {
+    "cross_source_text_identity_review": 46,
+    "direct_original_ja_translation": 320,
+    "direct_original_source_additional_review": 2,
+    "english_guide_draft": 294,
+    "research_required": 13162,
+    "source_name_en_only_needs_research": 156
+  },
+  "published_resources": 0,
+  "review_date": "2026-12-31",
+  "schema_version": "tourism-guide-v2",
+  "source_english_names_initial": 1021,
+  "source_english_names_priority": 157,
+  "source_identity_merges": 0,
+  "source_policy_review": {
+    "environment_ministry": {
+      "scope": "general_site_policy_requires_attribution_and_edit_notice_item_exceptions_pending",
+      "url": "https://www.env.go.jp/mail.html"
+    },
+    "tourism_agency": {
+      "scope": "general_site_policy_allows_commercial_reuse_under_conditions_identity_and_item_review_pending",
+      "url": "https://www.mlit.go.jp/tagengo-db/sitepolicy.html"
+    }
+  }
+}

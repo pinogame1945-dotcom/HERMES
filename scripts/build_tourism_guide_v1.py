@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 NORM = ROOT / "data/normalized"
 EDITORIAL = ROOT / "data/editorial/tourism-guide-v1"
 DEFAULT = NORM / "tourism-guide-v1"
+EDITORIAL_V2 = ROOT / "data/editorial/tourism-guide-v2"
 PRIORITY = "editorial_preparation_source_evidence_corroborated"
 REVIEW_DATE = "2026-12-31"
 PARK_POLICY = "https://www.env.go.jp/mail.html"
@@ -77,9 +78,13 @@ def emit(out, prefix, member, rows, artifacts, chunk=3000):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", type=Path, default=DEFAULT)
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--version", choices=("v1", "v2"), default="v1")
     args = parser.parse_args()
-    out = args.out
+    is_v2 = args.version == "v2"
+    out = args.out or (NORM / f"tourism-guide-{args.version}")
+    require(not (is_v2 and out.resolve() == DEFAULT.resolve()), "v2 must not overwrite v1")
+    require(not (not is_v2 and out.resolve() == (NORM / "tourism-guide-v2").resolve()), "v1 must not overwrite v2")
     out.mkdir(parents=True, exist_ok=True)
     deps = {}
     rel = keyed(checked(NORM / "tourism-release-v1", ("visitor-place-directory-", "visitor-experience-directory-"), deps), "resource_id")
@@ -118,11 +123,24 @@ def main():
 
     guide_rows, links, photo_rows, queue = [], [], [], []
     draft_map = {}
-    for d in tsv(EDITORIAL / "national-park-drafts.tsv", deps):
+    prior_drafts = tsv(EDITORIAL / "national-park-drafts.tsv", deps)
+    new_drafts = tsv(EDITORIAL_V2 / "national-park-drafts-batch02.tsv", deps) if is_v2 else []
+    holds = {}
+    if is_v2:
+        for hold in tsv(EDITORIAL_V2 / "source-review-holds.tsv", deps):
+            rid = hold["record_id"]
+            require(rid in recs and rid not in holds and rid.startswith("national_park_spots:"), f"invalid hold: {rid}")
+            require(hold["review_reason"] in {"address_only_no_descriptive_content", "external_website_explicitly_cited_in_source_description"}, f"unknown hold reason {rid}")
+            require(hold["review_action"].strip(), f"missing review action {rid}")
+            holds[rid] = hold
+        for d in new_drafts:
+            require(d["subject_kind"] in {"place", "area", "route", "theme", "facility", "organization"}, f"invalid subject kind {d['record_id']}")
+    for d in prior_drafts + new_drafts:
         rid = d["record_id"]
         require(rid not in draft_map, f"duplicate draft: {rid}")
         require(rid.startswith("national_park_spots:") and rid in recs, f"unexpected draft source {rid}")
         require(d["description_en_draft"].strip() and d["name_en_draft"].strip(), f"empty draft {rid}")
+        require(rid not in holds, f"held source cannot be drafted: {rid}")
         draft_map[rid] = d
     photo_map = defaultdict(list)
     for ph in tsv(EDITORIAL / "photo-candidates.tsv", deps):
@@ -136,6 +154,8 @@ def main():
         require(ph["creator"].strip() and ph["subject_evidence"].strip(), f"missing photo evidence {ph}")
         photo_map[ph["record_id"]].append(ph)
     seen_drafts, photo_pages = set(), set()
+    seen_holds = set()
+    hold_rows = []
 
     for resource_id, (r, _) in sorted(rel.items()):
         p = prep[resource_id][0]
@@ -170,6 +190,18 @@ def main():
                                             has_original_en="en" in ev["text_languages"]))
 
         draft = draft_map.get(rid)
+        hold = holds.get(rid)
+        if hold:
+            require(is_priority and direct and "ja" in direct["text_languages"], f"hold must be an exact priority observation: {rid}")
+            require(rid not in seen_holds, f"hold mapped to multiple resources: {rid}")
+            seen_holds.add(rid)
+            tx = texts[rid][0]["texts"]["ja"]
+            if hold["review_reason"] == "address_only_no_descriptive_content":
+                require(tx.strip().startswith("〒") and len(tx) < 100, f"address-only hold fails source-text test: {rid}")
+            else:
+                require(hold["third_party_source_url"] and hold["third_party_source_url"] in tx, f"third-party URL not present in source: {rid}")
+            hold_rows.append(dict(hold, resource_id=resource_id, name_ja=r["name_ja"],
+                                  evidence=direct, status="additional_source_review_pending", publication_status="not_published"))
         photo_ids = []
         if draft:
             require(is_priority and direct, f"draft must attach to priority exact display observation: {rid}")
@@ -205,7 +237,17 @@ def main():
                                    text_rights_status="publisher_policy_consistent_pending_item_review",
                                    current_visitability="unverified", map_status=p["map_status"],
                                    photo_candidate_ids=photo_ids, publication_status="not_published"))
-        method = ("english_guide_draft" if draft else "direct_original_en_review" if direct and "en" in direct["text_languages"]
+            if draft.get("subject_kind"):
+                kind = draft["subject_kind"]
+                guide_rows[-1]["editorial_subject_kind"] = kind
+                guide_rows[-1]["editorial_subject_type_review"] = {
+                    "theme": "theme_not_single_visitable_point", "route": "route_not_single_visitable_point",
+                    "area": "area_or_multi_feature_not_single_visitable_point",
+                    "organization": "organization_not_confirmed_visitable_attraction",
+                    "facility": "facility_access_and_current_operation_pending",
+                    "place": "place_identity_and_access_pending",
+                }[kind]
+        method = ("english_guide_draft" if draft else "direct_original_source_additional_review" if hold else "direct_original_en_review" if direct and "en" in direct["text_languages"]
                   else "direct_original_ja_translation" if direct and "ja" in direct["text_languages"]
                   else "cross_source_text_identity_review" if candidate_links else
                   "source_name_en_only_needs_research" if r["name_en_source"] else "research_required")
@@ -220,7 +262,10 @@ def main():
                           media_state="file_page_metadata_recorded_binary_pending" if photo_ids else "photo_research_required",
                           current_visitability="unverified", rights_clearance="not_determined", map_status=p["map_status"],
                           publication_status="not_published"))
+        if hold:
+            queue[-1]["source_description_review_reason"] = hold["review_reason"]
     require(seen_drafts == set(draft_map), "unattached guide drafts")
+    require(seen_holds == set(holds), "unattached source holds")
     require(len(photo_pages) == sum(map(len, photo_map.values())), "unattached photo candidate")
     require(len(queue) == len(rel), "queue coverage mismatch")
     pqueue = [r for r in queue if r["priority"]]
@@ -229,7 +274,9 @@ def main():
     emit(out, "cross-source-text-links", "links.jsonl", links, artifacts)
     emit(out, "english-guide-drafts", "guides.jsonl", guide_rows, artifacts)
     emit(out, "photo-candidates", "photos.jsonl", photo_rows, artifacts)
-    summary = dict(schema_version="tourism-guide-v1", review_date=REVIEW_DATE, initial_directory_candidates=len(queue),
+    if hold_rows:
+        emit(out, "source-review-holds", "holds.jsonl", hold_rows, artifacts)
+    summary = dict(schema_version=f"tourism-guide-{args.version}", review_date=REVIEW_DATE, initial_directory_candidates=len(queue),
                    priority_candidates=len(pqueue), prefectures=len({r["prefecture_code"] for r in queue}),
                    priority_prefectures=len({r["prefecture_code"] for r in pqueue}),
                    priority_work_states=counters(r["guide_work_state"] for r in pqueue),
@@ -250,6 +297,11 @@ def main():
                    source_policy_review={"environment_ministry":{"url":PARK_POLICY,"scope":"general_site_policy_requires_attribution_and_edit_notice_item_exceptions_pending"},
                                          "tourism_agency":{"url":TAGENGO_POLICY,"scope":"general_site_policy_allows_commercial_reuse_under_conditions_identity_and_item_review_pending"}},
                    source_identity_merges=0, input_sha256=deps, artifacts=artifacts)
+    if is_v2:
+        summary.update(previous_guide_drafts=len(prior_drafts), new_guide_drafts=len(new_drafts),
+                       direct_original_source_additional_review=len(hold_rows),
+                       new_guide_subject_kinds=counters(d["subject_kind"] for d in new_drafts),
+                       new_guide_national_parks=len({recs[d["record_id"]][0]["metadata"]["park_slug"] for d in new_drafts}))
     (out / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, sort_keys=True, indent=2)+"\n", encoding="utf-8")
     print(json.dumps({k: v for k,v in summary.items() if k not in ("input_sha256", "artifacts")}, ensure_ascii=False, indent=2))
 
