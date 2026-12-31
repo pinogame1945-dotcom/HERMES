@@ -1,0 +1,501 @@
+{
+  "canonical_terms": {
+    "cc_by_2_1_jp": {
+      "canonical_url": "https://creativecommons.org/licenses/by/2.1/jp/",
+      "conditions": [
+        "credit_and_license_reference",
+        "indicate_changes",
+        "retain_supplied_rights_notices",
+        "no_additional_restrictions",
+        "separate_third_party_rights"
+      ],
+      "review_url": "https://creativecommons.org/licenses/by/2.1/jp/legalcode",
+      "summary_ja": "営利目的を含む利用・翻案が認められるが、表示・ライセンス参照・既存注意書き等の条件を守る。第三者権利は別確認。"
+    },
+    "cc_by_4_0": {
+      "canonical_url": "https://creativecommons.org/licenses/by/4.0/",
+      "conditions": [
+        "credit_and_license_reference",
+        "indicate_changes",
+        "retain_supplied_rights_notices",
+        "no_additional_restrictions",
+        "separate_third_party_rights"
+      ],
+      "review_url": "https://creativecommons.org/licenses/by/4.0/legalcode.ja",
+      "summary_ja": "条件の範囲内で営利目的の再利用・翻案が可能。出典とライセンス及び編集の明示、第三者権利の確認を要する。"
+    },
+    "pdl_1_0": {
+      "canonical_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "conditions": [
+        "credit_and_license_reference",
+        "indicate_changes",
+        "no_false_endorsement",
+        "publisher_specific_exceptions",
+        "separate_third_party_rights"
+      ],
+      "review_url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+      "summary_ja": "個別条件の対象外のコンテンツは商用利用・翻案が可能。出典、加工の明示、採用者の重要情報と第三者権利を確認する。"
+    }
+  },
+  "crs_recovery": {
+    "coordinate_operation": "EPSG:9936",
+    "crs_reference_url": "https://www.mlit.go.jp/toshi/park/content/001992594.pdf",
+    "operation_accuracy_m": 1.0,
+    "operation_reference": "EPSG database / PROJ installed registry, operation 9936; GDAL explicit operation; accuracy is transformation only, not source location accuracy",
+    "original_role": "source_catalog_coordinate",
+    "source_coordinate_column_names": [
+      "緯度",
+      "経度",
+      "座標系"
+    ],
+    "source_crs": "EPSG:6668",
+    "source_keys": [
+      "194f1bb8833906024175dc73",
+      "e8b01968f28ae3dc6b1bfa2d"
+    ],
+    "source_raw_crs": "JGD2011",
+    "target_crs": "EPSG:4326"
+  },
+  "dataset_page_reviews": [
+    {
+      "creator": "京都府観光連盟",
+      "evidence_scope": "dataset_page_label_not_file_version",
+      "license_family": "cc_by_4_0",
+      "publisher": "京都府",
+      "title": "観光施設一覧",
+      "url": "https://data.bodik.jp/dataset/260002_kankou_shisetsu"
+    },
+    {
+      "creator": "長崎県観光連盟",
+      "evidence_scope": "dataset_page_label_not_file_version",
+      "license_family": "cc_by_4_0",
+      "publisher": "長崎県",
+      "title": "ながさき旅ネット 観光スポット情報",
+      "url": "https://data.bodik.jp/dataset/420000_nagasakitabinet"
+    },
+    {
+      "creator": "都市整備部 公園緑地課",
+      "evidence_scope": "dataset_page_label_not_file_version",
+      "license_family": "cc_by_4_0",
+      "publisher": "豊田市",
+      "title": "都市公園・地域広場・緑地",
+      "url": "https://data.bodik.jp/dataset/232114_urban_parks"
+    },
+    {
+      "creator": "宇治市デジタル政策課",
+      "evidence_scope": "dataset_page_label_not_file_version",
+      "license_family": "cc_by_4_0",
+      "publisher": "宇治市",
+      "title": "公園",
+      "url": "https://data.bodik.jp/dataset/262048_park"
+    },
+    {
+      "creator": "公園緑政課",
+      "evidence_scope": "dataset_page_label_not_file_version",
+      "license_family": "cc_by_4_0",
+      "publisher": "四日市市",
+      "title": "公園一覧表",
+      "url": "https://data.bodik.jp/dataset/242021_00081"
+    },
+    {
+      "creator": "観光政策課",
+      "evidence_scope": "dataset_page_label_not_file_version",
+      "license_family": "cc_by_4_0",
+      "publisher": "沖縄県",
+      "title": "観光ポイント一覧",
+      "url": "https://data.bodik.jp/dataset/470007_tourist_attraction"
+    },
+    {
+      "creator": "観光文化部観光振興課",
+      "evidence_scope": "dataset_page_label_not_file_version",
+      "license_family": "cc_by_4_0",
+      "publisher": "熊本県",
+      "title": "熊本県観光施設一覧",
+      "url": "https://data.bodik.jp/dataset/430005_04"
+    },
+    {
+      "creator": null,
+      "evidence_scope": "dataset_page_label_not_file_version",
+      "license_family": "cc_by_4_0",
+      "publisher": "長岡京市",
+      "title": "市内の公園一覧",
+      "url": "https://data.bodik.jp/dataset/262099_kouen"
+    },
+    {
+      "creator": "デジタル行政推進局",
+      "evidence_scope": "dataset_page_label_not_file_version",
+      "license_family": "cc_by_4_0",
+      "publisher": "長浜市",
+      "title": "公園",
+      "url": "https://data.bodik.jp/dataset/252034_park"
+    },
+    {
+      "creator": "都市計画課",
+      "evidence_scope": "dataset_page_label_not_file_version",
+      "license_family": "cc_by_4_0",
+      "publisher": "日進市",
+      "title": "公園一覧",
+      "url": "https://data.bodik.jp/dataset/232301_p_8006_8006"
+    },
+    {
+      "creator": "都市計画課",
+      "evidence_scope": "dataset_page_label_not_file_version",
+      "license_family": "cc_by_4_0",
+      "publisher": "射水市役所",
+      "title": "公園一覧",
+      "url": "https://opendata.city.imizu.toyama.jp/dataset/park"
+    }
+  ],
+  "discovery_inputs": [
+    {
+      "path": "catalog/bodik_discovery.json",
+      "sha256": "00bdb782ae75e357fc000b3192aef4b82425f91f493dd142a86212a5d967173d"
+    },
+    {
+      "path": "catalog/regional_discovery.json",
+      "sha256": "1bc5a35eb649190934a25a992293b314457daea21619488cf89058b852c318f5"
+    }
+  ],
+  "input_main_commit": "62d62804fa86d4e03d7d9ae93554879f7d11281a",
+  "manifest_inputs": [
+    {
+      "path": "data/manifests/bodik.json",
+      "sha256": "5bbc5c975cca93eec3a4e58e9e49492394b0a2cfcbdb531ec9771b509af034a2"
+    },
+    {
+      "path": "data/manifests/regional.json",
+      "sha256": "d0df14634e0efc866d55d99da71f748c1100747d67488354812a28551c8e15f6"
+    },
+    {
+      "path": "data/manifests/municipal_batch_records.zip",
+      "sha256": "6d0ca34471760468001468b987dfd6dfe7f22637dfc8f0e075451a924d5b85d6"
+    },
+    {
+      "path": "data/manifests/candidate_round_records.zip",
+      "sha256": "5827ec1b4fb869694f19d323baed3525835761e197ed4adb7326f69f771c945e"
+    },
+    {
+      "path": "data/manifests/local_experience_records.zip",
+      "sha256": "8dea055792e0adce7e9e0553fa71f9e074d3fa081b0ecaf4411ccdc5cc63f94a"
+    },
+    {
+      "path": "data/manifests/national_park_tourism_records.zip",
+      "sha256": "64d1131d55f0e0f157593ed90b7b20041f2ec9e92eae95d683f0a553d1266130"
+    },
+    {
+      "path": "data/manifests/historic_places_records.zip",
+      "sha256": "96bb57390c3530c2743c4c6d3a5c75ef50d964ad119fac51f59ec7b396e692a0"
+    },
+    {
+      "path": "data/manifests/regional_supplement.json",
+      "sha256": "2c67b456505174de918a5d2d1a4cf527e22a99db81d721c2d034f972a42bc0e5"
+    },
+    {
+      "path": "data/manifests/industry_supplement_records.zip",
+      "sha256": "450a47039a462fed2d5a21e80ae425920c3c5cc217dc49b17d67f74524a043f6"
+    },
+    {
+      "path": "data/manifests/water_heritage_records.zip",
+      "sha256": "ab8bc8692bd041342f501f5c00b4aec320ccd667121c834be21d298a0592b180"
+    },
+    {
+      "path": "data/manifests/ibaraki_supplement_records.zip",
+      "sha256": "80a9a37bdf815a2d88d27edf02b6ee1a7d96022751d3b977a8d882e643b0c9ec"
+    },
+    {
+      "path": "data/manifests/marine_tourism_records.zip",
+      "sha256": "25f9c2ca17d8cca96fe6d7f1a81dacd4c027c95469d2db6052f6d53f555bc837"
+    }
+  ],
+  "note": "No photos, descriptions or translated content acquired. Source-pattern checks are not legal clearance or current visitability confirmation. Three connector copies had mismatches against Git blob hashes; these were not used and no originals were modified.",
+  "publisher_policy_reviews": [
+    {
+      "host": "catalog.data.metro.tokyo.lg.jp",
+      "license_family": "cc_by_4_0",
+      "path_prefix": "/dataset/",
+      "policy_id": "tokyo_catalog",
+      "scope_note_ja": "東京都カタログの標準条件。個別注記優先、タイトル・権利者・ライセンスと改変表示。ロゴ等の個別条件に留意。",
+      "url": "https://portal.data.metro.tokyo.lg.jp/terms/"
+    },
+    {
+      "host": "www.harp.lg.jp",
+      "license_family": "cc_by_4_0",
+      "path_prefix": "/opendata/",
+      "policy_id": "hokkaido_harp",
+      "scope_note_ja": "参加自治体の提供データに標準CC BY 4.0。個別条件優先、作成者・リソース名・URL、第三者権利の確認。",
+      "url": "https://www.harp.lg.jp/opendata/terms.html"
+    },
+    {
+      "host": "opendata.pref.shizuoka.jp",
+      "license_family": "cc_by_2_1_jp",
+      "path_prefix": "/",
+      "policy_id": "shizuoka_catalog",
+      "scope_note_ja": "公式FAQの標準CC BY 2.1の記載。個別注記優先。利用規約URL https://opendata.pref.shizuoka.jp/privacy.html を併せて確認対象とする。",
+      "url": "https://opendata.pref.shizuoka.jp/faq/docs/4361.html"
+    },
+    {
+      "host": "opendata.pref.tokushima.lg.jp",
+      "license_family": "cc_by_4_0",
+      "path_prefix": "/",
+      "policy_id": "tokushima_catalog",
+      "scope_note_ja": "公式FAQの標準CC BY 4.0。個別注記優先。利用規約 https://opendata.pref.tokushima.lg.jp/kiyaku.html 。",
+      "url": "https://opendata.pref.tokushima.lg.jp/faq/docs/2270.html"
+    },
+    {
+      "host": "www.mlit.go.jp",
+      "license_family": "pdl_1_0",
+      "path_prefix": "/",
+      "policy_id": "mlit_web",
+      "scope_note_ja": "国土交通省サイト既定のPDL1.0。加工明示、例外・測量成果等の個別条件あり。",
+      "url": "https://www.mlit.go.jp/link.html"
+    },
+    {
+      "host": "www.maff.go.jp",
+      "license_family": "pdl_1_0",
+      "path_prefix": "/",
+      "policy_id": "maff_web",
+      "scope_note_ja": "農林水産省サイト既定のPDL1.0。個別権利表記と重要情報を確認。",
+      "url": "https://www.maff.go.jp/j/use/link.html"
+    },
+    {
+      "host": "www.env.go.jp",
+      "license_family": "pdl_1_0",
+      "path_prefix": "/",
+      "policy_id": "env_web",
+      "scope_note_ja": "環境省サイト既定のPDL1.0。個別権利表記と重要情報を確認。",
+      "url": "https://www.env.go.jp/mail.html"
+    },
+    {
+      "host": "www.pref.okayama.lg.jp",
+      "license_family": "pdl_1_0",
+      "path_prefix": "/",
+      "policy_id": "okayama_web",
+      "scope_note_ja": "岡山県サイト既定のPDL1.0。写真・図画・動画・音声等は適用外で個別承認を要する旨を明示。",
+      "url": "https://www.pref.okayama.lg.jp/page/detail-4318.html"
+    }
+  ],
+  "raw_file_sha256_review_scope": [
+    "0120f76b2a5c1dff718c2e23",
+    "012d305c1b1633f25a7cbe67",
+    "0201f59fe342a77adc65f616",
+    "020de25ded02615980214a6d",
+    "027da4a3f2d010c017fce5d9",
+    "03055953e8c80cc96455e866",
+    "0341781b350923e98dcaed42",
+    "0603af451888cd1a036847cb",
+    "07521a782440501eacbfe5d6",
+    "09ac838df0c9f083515406dd",
+    "09c4ef5521e5b3612b9e712a",
+    "0bfd75495defa17f62d0c08f",
+    "0eac0ab0a97c78341e27071b",
+    "0f939efb4c118c4cc5acaeda",
+    "1017854b7a53464aa7c1b695",
+    "10ca1d878fe984180d19b4d0",
+    "12aae223f7a5fba7483320fa",
+    "138aa302ac58e9bde2746992",
+    "1414b284cb93896164c91bdf",
+    "1476400b8b542bbe25256057",
+    "150aa90e6d71792c5c24680b",
+    "16253cab34bdea5e00b9ead5",
+    "1742f4a63b89b055e32f4427",
+    "17e4d3ea28558f6484dd61df",
+    "188b349bfa5aff4fad2f518f",
+    "18dd7f57ff57a79a28fd25f5",
+    "194f1bb8833906024175dc73",
+    "1d18011644fb43f0cb5a5c69",
+    "1de7817d130d90d212a9c88d",
+    "1f89cb8f1692cf896b07fa01",
+    "29d2ca1801ba60f2c70b2359",
+    "29e9a7a81f4daec114b30538",
+    "2b29f7363ccfa644d846cf43",
+    "2bce77b70c40faac05801911",
+    "2c0bd498c14962948acf37af",
+    "2c0ceacedf0d255d7cc55e28",
+    "3330194cc195905ef1a5f168",
+    "3702746c78cc12e4743449cf",
+    "383c65a97af01e087752044b",
+    "3982e80ae37ff1c9aa1fda85",
+    "39cb57d56d39c6efd5bc75e1",
+    "3ccea728a67ff818a972db31",
+    "40b6a9306d48851e88433b36",
+    "414a0cd9d0e668dedb08254f",
+    "42a0535e1e8bd50430232e14",
+    "43432215d7a81d796f90dd5a",
+    "43ac1e66dbe275f2f9bd6eba",
+    "444b0265eae2c2bd07f1a98c",
+    "446ea0f08f9f145486bd54d6",
+    "45c5006b63cb79fc4b3ae853",
+    "469b88297aac4505ba8ca259",
+    "47eed61bb935e808582602f3",
+    "4849a06037c012db667d0af0",
+    "49b58eaa023bbdcd6c0d02ad",
+    "49ef3d4b77ab94ff9c1c59f0",
+    "49ffb9fab3784b42d0008756",
+    "4f3a4da70b9419f8f459db75",
+    "4f5081a8c8cd73f1164e07b8",
+    "51471101506b0a1bdb920e9a",
+    "5189a7d80581210ce493b5ca",
+    "51fa05c25deded74d1dc3a51",
+    "52c796eabd914e37a2ba42e4",
+    "5301ce9260425fde5cdf3488",
+    "5340f12f19ce6fb55797eb9e",
+    "538cebb8bb4b43728837cdf9",
+    "54083f5411c02b36ba8dbeaa",
+    "54265f3389db00f6c3a7d73e",
+    "5451816c8796cfbadab4f67e",
+    "554cf71590b65e7087c144a2",
+    "55624f80dd6fc0f5210a6f1f",
+    "568f81b823156f8c119f3ed4",
+    "56bef2128ece0226821afa37",
+    "56c195c600a3b55b632e403e",
+    "5708af939044b3030a66ba27",
+    "57ce5c253c23cb6b704810d1",
+    "59279707fd13e196e89eb019",
+    "5a328d7995d02b59d5338702",
+    "5a9861d45120456c1207bcb6",
+    "5bfece5c119d4d2d6e312418",
+    "608cba0bf9a94c0df0a8a89f",
+    "61330deca59f764084c41816",
+    "618b5b9bd509cce74daab98b",
+    "6275fca10c38581f5478e072",
+    "629313a201c40b849bbad387",
+    "62e65a4595ff07c8a716aded",
+    "65f258ae04972cdeb3ba8f11",
+    "6bf9d508e4d8319edbfbe787",
+    "6f9bd30587a1a370de86f23f",
+    "700d0e2f79ed65fbc1bbec7e",
+    "713dc1ded504440434f75135",
+    "73afecb0cc2b27a6208456d4",
+    "73c5735d1be0d3782064b937",
+    "73ca2b6b537fc97d79f4038c",
+    "74866dd4d0e8e611d868d740",
+    "7571038dd01245b0d589b4ce",
+    "79f8b36221ef26aa02cd40dc",
+    "7b58d74447fb59e60283b237",
+    "7baefa6969603e14881da764",
+    "7c4d9e8147efe200986915bf",
+    "7e313f9f3a87d37c362ff7d9",
+    "7e579389ab0e5c9bd31929d2",
+    "7e75d01b35995a18e5561b5a",
+    "7f4408cc9d7f94899fc0bfbc",
+    "8125ae1f8396018717ca448e",
+    "821aef1a70cc77114c312a30",
+    "835cda9908a547441882d3f7",
+    "83dfc2037655d8b2ad2d4ab5",
+    "8532beaa38f563e1f13cc476",
+    "881ff6f573bd16ddf7f3dbf7",
+    "88ce8407b254e47b508fe1bc",
+    "8907d470ae8bc8d61eebb728",
+    "8985ba44e6dc3aa612cb131a",
+    "89ba3a707b62868c11c3a747",
+    "8bf082ef3fec16a8383cc602",
+    "8c421f1f322ad07beb56240f",
+    "8d5ccdb8ddeb02c31141001f",
+    "8f030c0777381af2a98895ce",
+    "909fa94c64605e61a7853bd3",
+    "9295bf268a54d0a689429c7f",
+    "930fa1502bc32ca7d8189a81",
+    "9367928a73a81d6c84022de6",
+    "945c9504a5416e51636e50d9",
+    "958b7964517a79c9225e780f",
+    "9602cb352ab8a36ad1e07cd2",
+    "97dc35e5bd97e4decda66ed2",
+    "97e09ee1ab2e77e33ae68b4d",
+    "9879f86a1fbd9c162c3ae66e",
+    "99a8003e70f53dbbec29fa2a",
+    "99b90be5076840c17cfeef32",
+    "9d83c8e57ae2eda74d09100b",
+    "9db2cf6b2e62189712241a59",
+    "9e21f0f2e70dfabbb89055a9",
+    "9f3988656a5c34c216127635",
+    "9f84e7930de956bb041b6b15",
+    "a0644ad83bc9c5d4a5374a75",
+    "a25dfb17e0695cffa6dffd22",
+    "a2e046c7773d1b16d750e556",
+    "a4e75c212112607df2a0d895",
+    "a5178068e1ec0471ef41c60c",
+    "a51df18669d6d339d0bc50c4",
+    "a7179847fa7edbaf4df6acf0",
+    "a970174123ff589fb0c23aae",
+    "aca41d3ebf9431cd035f5443",
+    "aeb97f0d3f78460d3f78f64f",
+    "af4af1e29fbfaddd16ba94fd",
+    "b0ab8724ccba9958f8768ff8",
+    "b272c657b87e20a8a2c2001c",
+    "b31a2e338711afe187d4c104",
+    "b3801cf8e3c35fa3f6a2c262",
+    "b459e5d6be731f2c33d118ef",
+    "b47f84981bd973dbe2561fec",
+    "b68a03dca2156b712d69d0d5",
+    "bbcaee4cf9736f7bce501764",
+    "bd2947d7cdc930e30b69f307",
+    "bd4016f8fbf90dcba5b04b51",
+    "bdd0fe6e1469f88a0e544b51",
+    "c325697a77d33a3f21e653d6",
+    "c5b165a36f73b95972abb31d",
+    "c73c950854cb127d9cb4f980",
+    "c88464a251e6780c02bdeb7c",
+    "c886690ca39f70f0ef5a108e",
+    "c88b9616bf8b1264802fc75a",
+    "ca8d98fecd16a880aa32c601",
+    "cad532663459b3d6a635f9f6",
+    "cbfafa9b4883d65816ce01f8",
+    "cc0e44d15b7d3cffe30b7b3c",
+    "cc5ed591aa28079e73d000be",
+    "cd33344ac76c4a3318fa3c27",
+    "cfc3ecba4b52e6619a402cb1",
+    "d01e0f67fd20b67cdd577e7f",
+    "d0d612dc182e79198c5652a1",
+    "d2180681ddd82cace85a1da8",
+    "d26ad49c863d45c47c3c5173",
+    "d31c009ae117ab2d4a69f4a5",
+    "da31d73576e6bd672d841b98",
+    "da4a694acb84d470776a265d",
+    "debf836db8d09b30b5d31954",
+    "dec1969b41617815747bd5cb",
+    "df1e7789bd9df996fd5fafc1",
+    "dfc6a568c59a3903806f29cf",
+    "e1b5472ca32a0a4035983ca6",
+    "e1bb9666955efd9ae382bbbf",
+    "e3f797f0655da5652850034b",
+    "e7095968bfe75511a6e0b540",
+    "e72a96b87ca7035e1a01b77a",
+    "e75a71a8cdafb50e29b9d0a1",
+    "e8aedafa54cfd333bebfcd69",
+    "e8b01968f28ae3dc6b1bfa2d",
+    "e922a5686d46953a8590ff0e",
+    "ed5dd3b5ced66c29f9c692ee",
+    "ee777f10f694e7e4669d7353",
+    "efae44a3b7582b8b990559fb",
+    "f054c65f603e6dfdb73e7387",
+    "f10be942e169f6d63720b178",
+    "f16861ea18be0a5bfe74b8f3",
+    "f2924751753d3951c6f755b4",
+    "f29353ab6a1c928cf5b075a4",
+    "f344585345b3e638a21936db",
+    "f4721e404e8b264f51774368",
+    "f4fa52a736b95ce77997b9a1",
+    "f5265ba7475c81885eaa45dc",
+    "f6cfb36aed9f5ab4ccbd0cf8",
+    "f85934ad3a3806125d2e8fa8",
+    "f92cb13f4c888c7c7b2360a0",
+    "f9d85162d16dc235406e53d7",
+    "fdd87e19a57a767df60fd483",
+    "fde5b01dee5159ce137d3937"
+  ],
+  "raw_retrieval_copy_mismatch_excluded": [
+    "aee205b7e418b62cadc4597b",
+    "df710076b3acd2f64b7c1ebe",
+    "e99bce96284d7bbf186b6b42"
+  ],
+  "recorded_evidence_kind": "manual web-text review of official terms/catalogue pages; not raw HTML or exact current file bytes",
+  "reviewed_date": "2026-12-31",
+  "schema_version": "tourism-readiness-evidence-v1",
+  "source_page_access_unconfirmed": [
+    "https://opendata.pref.saitama.lg.jp/resources/669",
+    "https://miyagi.dataeye.jp/resources/368",
+    "https://opendata.pref.saitama.lg.jp/pages/terms",
+    "https://hiroshima-opendata.dataeye.jp/pages/terms",
+    "https://www.okayama-opendata.jp/pages/terms"
+  ]
+}

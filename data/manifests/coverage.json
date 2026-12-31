@@ -1494,5 +1494,63 @@
     "summary_path": "data/normalized/tourism-release-v1/summary.json",
     "statistics_path": "data/normalized/tourism-release-v1/statistics.json",
     "note": "Additive factual initial directory projection. Candidate peers, mixed catalogues and unresolved license metadata remain in review. No legal clearance, verified map coordinates, translation, photos or website publication."
+  },
+  "tourism_readiness_v1": {
+    "canonical_terms_reviewed": 3,
+    "coordinate_operation": "EPSG:9936",
+    "coordinate_operation_accuracy_m": 1.0,
+    "coordinate_recovered_listing_candidates": 90,
+    "coordinate_recovered_source_keys": 2,
+    "corroborated_evidence_prefecture_count": 47,
+    "dataset_page_reviews": 11,
+    "discovery_metadata_corroborated_sources": 153,
+    "editorial_preparation_state_counts": {
+      "editorial_preparation_manifest_evidence_only": 6201,
+      "editorial_preparation_source_evidence_corroborated": 13980,
+      "source_copy_retrieval_recheck": 570
+    },
+    "existing_ids_modified": 0,
+    "input_directory_candidates": 20751,
+    "input_release_summary_sha256": "97f387fd50f6362569c0b2bcdff4da28cf4417a45597a5022989935d57b3effa",
+    "input_tourism_master_summary_sha256": "0c2d5f0b634197036795508c85b1b0e863c43edc0384c227cc2d2eaaea646531",
+    "legal_clearance": "not_determined",
+    "manifest_inputs_sha256_verified": 12,
+    "manual_evidence_sha256": "300768c5f512c26c38e58e956c2f6c8aa4ba5dde241f6c75eae4534b654817ef",
+    "map_status_counts": {
+      "no_source_point": 9358,
+      "source_explicit_crs_transformed_wgs84_position_unverified": 90,
+      "source_point_requires_crs_or_role_review": 11303
+    },
+    "name_marker_review_candidates": 89,
+    "photo_permission": "not_determined",
+    "point_source_keys_total": 256,
+    "publisher_policy_reviews": 8,
+    "raw_point_candidates_all_source_keys_revalidated": 9902,
+    "raw_point_source_keys_scanned": 149,
+    "raw_point_source_keys_with_crs_token_hits": 2,
+    "raw_source_sha256_size_revalidated": 207,
+    "schema_version": "tourism-readiness-v1",
+    "source_keys_reviewed": 411,
+    "source_license_family_counts": {
+      "cc_by_2_1_jp": 41,
+      "cc_by_4_0": 259,
+      "pdl_1_0": 111
+    },
+    "source_license_id_alias_differences": 2,
+    "source_manifest_exact_url_bytes_sha256_matches": 411,
+    "source_retrieval_copy_mismatch_excluded": 3,
+    "source_rights_evidence_tier_counts": {
+      "acquisition_manifest_only": 229,
+      "dataset_page_label_corroborated": 13,
+      "publisher_policy_default_corroborated": 169
+    },
+    "statistics_sha256": "6c40c322155f481342330797d024aa84e3fe9a6c1ca82251af16655705774230",
+    "translation_status": "not_started",
+    "website_publication": "not_published",
+    "snapshot": "2026-12-31",
+    "summary_path": "data/normalized/tourism-readiness-v1/summary.json",
+    "statistics_path": "data/normalized/tourism-readiness-v1/statistics.json",
+    "evidence_path": "catalog/tourism_readiness_evidence_v1.json",
+    "note": "Source evidence tiers and explicit row-level JGD2011 recovery. Three connector retrieval copies with Git blob mismatches excluded; no originals changed. Legal clearance, actual position and visitability, media rights and translation remain separate."
   }
 }
