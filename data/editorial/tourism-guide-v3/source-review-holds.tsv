@@ -1,0 +1,2 @@
+record_id	review_reason	review_action	third_party_source_url	conflicting_record_id
+national_park_spots:joshinetsu-kogen:PIN019	source_description_subject_mismatch_exact_duplicate	The source text is identical to PIN003 Onuma Pond and describes that lake rather than Kiyotsu Gorge. Obtain independent official gorge description before drafting.		national_park_spots:joshinetsu-kogen:PIN003

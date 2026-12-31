@@ -1,0 +1,5 @@
+record_id	publisher	source_url	review_scope	status
+national_park_spots:nikko:PIN042	日光市	https://www.city.nikko.lg.jp/kanko_bunka_sports/activity/1/1/6186.html	Rest house and Kisugedaira park facility description	needs_exact_identity_and_terms_review
+national_park_spots:sanriku-fukko:PIN021	環境省	https://www.env.go.jp/press/press_05924.html	Ministry identifies facility in Hachinohe; event notice only; seek permanent facility description	needs_exact_identity_and_terms_review
+national_park_spots:sanriku-fukko:PIN021	種差海岸インフォメーションセンター	https://tanesashi.info/facility.html	Facility description and purpose; check specific reuse conditions	needs_exact_identity_and_terms_review
+national_park_spots:joshinetsu-kogen:PIN019	十日町市	https://www.city.tokamachi.lg.jp/soshiki/nakasatoshisho/chiikishinkoka/1/gyomu/1450421453063.html	Gorge and viewing tunnel description	needs_exact_identity_and_terms_review

@@ -9,6 +9,7 @@ NORM = ROOT / "data/normalized"
 EDITORIAL = ROOT / "data/editorial/tourism-guide-v1"
 DEFAULT = NORM / "tourism-guide-v1"
 EDITORIAL_V2 = ROOT / "data/editorial/tourism-guide-v2"
+EDITORIAL_V3 = ROOT / "data/editorial/tourism-guide-v3"
 PRIORITY = "editorial_preparation_source_evidence_corroborated"
 REVIEW_DATE = "2026-12-31"
 PARK_POLICY = "https://www.env.go.jp/mail.html"
@@ -79,12 +80,13 @@ def emit(out, prefix, member, rows, artifacts, chunk=3000):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path)
-    parser.add_argument("--version", choices=("v1", "v2"), default="v1")
+    parser.add_argument("--version", choices=("v1", "v2", "v3"), default="v1")
     args = parser.parse_args()
-    is_v2 = args.version == "v2"
+    is_v2 = args.version in ("v2", "v3")
+    is_v3 = args.version == "v3"
     out = args.out or (NORM / f"tourism-guide-{args.version}")
-    require(not (is_v2 and out.resolve() == DEFAULT.resolve()), "v2 must not overwrite v1")
-    require(not (not is_v2 and out.resolve() == (NORM / "tourism-guide-v2").resolve()), "v1 must not overwrite v2")
+    for version in ("v1", "v2", "v3"):
+        require(version == args.version or out.resolve() != (NORM / f"tourism-guide-{version}").resolve(), f"{args.version} must not overwrite {version}")
     out.mkdir(parents=True, exist_ok=True)
     deps = {}
     rel = keyed(checked(NORM / "tourism-release-v1", ("visitor-place-directory-", "visitor-experience-directory-"), deps), "resource_id")
@@ -126,11 +128,18 @@ def main():
     prior_drafts = tsv(EDITORIAL / "national-park-drafts.tsv", deps)
     new_drafts = tsv(EDITORIAL_V2 / "national-park-drafts-batch02.tsv", deps) if is_v2 else []
     holds = {}
+    hold_inputs = []
     if is_v2:
-        for hold in tsv(EDITORIAL_V2 / "source-review-holds.tsv", deps):
+        hold_inputs.extend(tsv(EDITORIAL_V2 / "source-review-holds.tsv", deps))
+    if is_v3:
+        prior_drafts += new_drafts
+        new_drafts = tsv(EDITORIAL_V3 / "national-park-drafts-batch03.tsv", deps)
+        hold_inputs.extend(tsv(EDITORIAL_V3 / "source-review-holds.tsv", deps))
+    if is_v2:
+        for hold in hold_inputs:
             rid = hold["record_id"]
             require(rid in recs and rid not in holds and rid.startswith("national_park_spots:"), f"invalid hold: {rid}")
-            require(hold["review_reason"] in {"address_only_no_descriptive_content", "external_website_explicitly_cited_in_source_description"}, f"unknown hold reason {rid}")
+            require(hold["review_reason"] in {"address_only_no_descriptive_content", "external_website_explicitly_cited_in_source_description", "source_description_subject_mismatch_exact_duplicate"}, f"unknown hold reason {rid}")
             require(hold["review_action"].strip(), f"missing review action {rid}")
             holds[rid] = hold
         for d in new_drafts:
@@ -198,6 +207,12 @@ def main():
             tx = texts[rid][0]["texts"]["ja"]
             if hold["review_reason"] == "address_only_no_descriptive_content":
                 require(tx.strip().startswith("〒") and len(tx) < 100, f"address-only hold fails source-text test: {rid}")
+            elif hold["review_reason"] == "source_description_subject_mismatch_exact_duplicate":
+                conflicting = hold["conflicting_record_id"]
+                require(conflicting in recs and conflicting != rid and conflicting.startswith("national_park_spots:"), f"invalid conflict record {rid}")
+                require(tx == texts[conflicting][0]["texts"]["ja"], f"duplicate source description mismatch {rid}")
+                require(norm(recs[conflicting][0]["name_ja"]) != norm(recs[rid][0]["name_ja"]), f"conflicting names not distinct {rid}")
+                hold = dict(hold, conflicting_evidence=evidence(conflicting))
             else:
                 require(hold["third_party_source_url"] and hold["third_party_source_url"] in tx, f"third-party URL not present in source: {rid}")
             hold_rows.append(dict(hold, resource_id=resource_id, name_ja=r["name_ja"],

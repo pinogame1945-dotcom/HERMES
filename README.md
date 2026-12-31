@@ -2,9 +2,15 @@
 
 日本全国の観光資源を収集・保存し、英語圏向け観光サービスの基礎とするデータプロジェクト。
 
-## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）
+## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）・直接原典解説の草稿完了（tourism-guide-v3）
 
 累計（2026-12-30、`data/manifests/coverage.json`）：原本 15,605 ファイル、770,287,368 バイト、CSVデータ行 192,044 行。
+
+### 直接原典解説の草稿完了 tourism-guide-v3（2026-12-31）
+
+残る直接日本語原典解説320件を処理。**319件を追加し、英語ガイド草稿は累計613件（34国立公園・39都道府県）**。616件中3件は原典の住所のみ・第三者出典明記・別地点説明の完全重複のため保留。通常の直接解説翻訳待ちは0件。新規草稿は場所127・施設93・テーマ48・エリア35・組織10・ルート6。清津峡の原典本文が大沼池の説明と一致することを検証し、元データは上書きせず両観測の参照証跡を保留台帳へ保存した。別の公式情報源候補は独立台帳に記録し、未確認のまま草稿へ混ぜない。
+
+成果物：[summary.json](data/normalized/tourism-guide-v3/summary.json)、[追加英語草稿](data/editorial/tourism-guide-v3/national-park-drafts-batch03.tsv)、[原典確認保留](data/editorial/tourism-guide-v3/source-review-holds.tsv)、[代替出典候補](data/editorial/tourism-guide-v3/alternate-source-review-candidates.tsv)、[再生成手順](docs/TOURISM_GUIDE_V3.md)。初期候補20,751件・優先13,980件は不変。草稿は公開前レビュー待ち、個別利用条件・現況・写真・地図座標の最終確認は未完了。今回の写真追加・ウェブ公開はなし。
 
 ### 英語ガイド第2制作バッチ tourism-guide-v2（2026-12-31）
 
