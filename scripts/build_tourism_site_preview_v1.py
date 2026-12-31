@@ -84,10 +84,11 @@ def detail(g):
         credit = ph["author"]
         if ph["requested_attribution"] and ph["requested_attribution"] != credit:
             credit += " / " + ph["requested_attribution"]
-        photo = (f'<figure class="place-photo"><img src="../photos/{esc(g["slug"])}.jpg" '
+        scope = (" · " + ph["scope_note"]) if ph.get("scope_note") else ""
+        photo = (f'<figure class="place-photo"><img src="../photos/{esc(Path(ph["image_path"]).name)}" '
                  f'alt="{esc(g["title"])}" width="{ph["width"]}" height="{ph["height"]}">'
                  f'<figcaption>{esc(credit)} · {link(ph["file_page"], ph["file_title"])} · '
-                 f'{link(ph["license_url"], ph["license_id"])} · Wikimedia thumbnail, no local edits</figcaption></figure>')
+                 f'{link(ph["license_url"], ph["license_id"])} · Wikimedia thumbnail, no local edits{esc(scope)}</figcaption></figure>')
     body = f"""<article class="detail"><a class="back" href="../index.html">All guides</a>
 <p class="eyebrow">{esc(g["prefecture"])} · {esc(g["label"])}</p>
 <h1>{esc(g["title"])}</h1><p class="ja" lang="ja">{esc(g["name_ja"])}</p>
@@ -155,24 +156,31 @@ def build(out, include_photos=False):
     (out/"guides").mkdir()
     photo_count = 0
     if include_photos:
-        layer = ROOT / "data/media/tourism-photo-v1"
-        manifest = layer / "manifest.json"
-        deps[str(manifest.relative_to(ROOT))] = sha(manifest.read_bytes())
-        photo_rows = json.loads(manifest.read_bytes())["photos"]
+        media = ROOT / "data/media"
+        layers = sorted(media.glob("tourism-photo-v[0-9]*"))
+        require(layers, "no photo layers")
         by_resource = {g["resource_id"]: g for g in guides}
         (out/"photos").mkdir()
-        for ph in photo_rows:
-            g = by_resource[ph["resource_id"]]
-            require(g["slug"] == ph["slug"] and "photo" not in g, "invalid or duplicate photo attachment")
-            src = layer / "images" / (g["slug"]+".jpg")
-            b = src.read_bytes()
-            require(len(b) == ph["byte_size"] and sha(b) == ph["sha256"], f"photo hash mismatch: {src}")
-            require(ph["image_path"] == "images/"+src.name, "unexpected image path")
-            require(bool(ph["author"] and ph["license_url"] and ph["file_page"]), "missing photo credit")
-            deps[str(src.relative_to(ROOT))] = ph["sha256"]
-            (out/"photos"/src.name).write_bytes(b)
-            g["photo"] = ph
-            photo_count += 1
+        seen_photos = set()
+        for layer in layers:
+            manifest = layer / "manifest.json"
+            deps[str(manifest.relative_to(ROOT))] = sha(manifest.read_bytes())
+            photo_rows = json.loads(manifest.read_bytes())["photos"]
+            for ph in photo_rows:
+                g = by_resource[ph["resource_id"]]
+                require(g["slug"] == ph["slug"] and "photo" not in g, "invalid or duplicate photo attachment")
+                name = Path(ph["image_path"]).name
+                require(name in {g["slug"]+".jpg",g["slug"]+".png"} and ph["image_path"] == "images/"+name, "unexpected image path")
+                src = layer / "images" / name
+                b = src.read_bytes()
+                require(len(b) == ph["byte_size"] and sha(b) == ph["sha256"], f"photo hash mismatch: {src}")
+                require(ph["sha256"] not in seen_photos, "duplicate photo content")
+                seen_photos.add(ph["sha256"])
+                require(bool(ph["author"] and ph["license_url"] and ph["file_page"]), "missing photo credit")
+                deps[str(src.relative_to(ROOT))] = ph["sha256"]
+                (out/"photos"/name).write_bytes(b)
+                g["photo"] = ph
+                photo_count += 1
     for g in guides:
         (out/"guides"/(g["slug"]+".html")).write_text(detail(g), encoding="utf-8")
     for asset in ["style.css", "index.js"]:
