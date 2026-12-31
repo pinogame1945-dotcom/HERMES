@@ -78,10 +78,20 @@ def detail(g):
     address = ""
     if g["source_address"]:
         address = f'<dl class="meta"><dt>Source address</dt><dd lang="ja">{esc(g["source_address"])}</dd></dl>'
+    photo = ""
+    if g.get("photo"):
+        ph = g["photo"]
+        credit = ph["author"]
+        if ph["requested_attribution"] and ph["requested_attribution"] != credit:
+            credit += " / " + ph["requested_attribution"]
+        photo = (f'<figure class="place-photo"><img src="../photos/{esc(g["slug"])}.jpg" '
+                 f'alt="{esc(g["title"])}" width="{ph["width"]}" height="{ph["height"]}">'
+                 f'<figcaption>{esc(credit)} · {link(ph["file_page"], ph["file_title"])} · '
+                 f'{link(ph["license_url"], ph["license_id"])} · Wikimedia thumbnail, no local edits</figcaption></figure>')
     body = f"""<article class="detail"><a class="back" href="../index.html">All guides</a>
 <p class="eyebrow">{esc(g["prefecture"])} · {esc(g["label"])}</p>
 <h1>{esc(g["title"])}</h1><p class="ja" lang="ja">{esc(g["name_ja"])}</p>
-<div class="description">{esc(g["description"])}</div>
+{photo}<div class="description">{esc(g["description"])}</div>
 {address}
 <section class="source"><h2>Sources</h2>{source}</section>
 <p class="note">Editorial preview. Current access, locations and item-specific rights have not been finally confirmed. This page is not a published visitor guide.</p></article>"""
@@ -98,7 +108,7 @@ def index(guides):
 <noscript>Enable JavaScript to search the guide list.</noscript><nav aria-label="Results pages" class="pager"><button id="prev" type="button">Previous</button><span id="page-number"></span><button id="next" type="button">Next</button></nav>"""
     return layout("Explore Japan", body, scripts='<script src="guides.js"></script><script src="index.js"></script>')
 
-def build(out):
+def build(out, include_photos=False):
     deps = {}
     release = keyed(checked_rows("tourism-release-v1", ("visitor-place-directory-", "visitor-experience-directory-"), deps))
     drafts = keyed(checked_rows("tourism-guide-v3", ("english-guide-drafts-",), deps))
@@ -143,6 +153,26 @@ def build(out):
     require(len({g["slug"] for g in guides}) == len(guides), "duplicate page slug")
     out.mkdir(parents=True)
     (out/"guides").mkdir()
+    photo_count = 0
+    if include_photos:
+        layer = ROOT / "data/media/tourism-photo-v1"
+        manifest = layer / "manifest.json"
+        deps[str(manifest.relative_to(ROOT))] = sha(manifest.read_bytes())
+        photo_rows = json.loads(manifest.read_bytes())["photos"]
+        by_resource = {g["resource_id"]: g for g in guides}
+        (out/"photos").mkdir()
+        for ph in photo_rows:
+            g = by_resource[ph["resource_id"]]
+            require(g["slug"] == ph["slug"] and "photo" not in g, "invalid or duplicate photo attachment")
+            src = layer / "images" / (g["slug"]+".jpg")
+            b = src.read_bytes()
+            require(len(b) == ph["byte_size"] and sha(b) == ph["sha256"], f"photo hash mismatch: {src}")
+            require(ph["image_path"] == "images/"+src.name, "unexpected image path")
+            require(bool(ph["author"] and ph["license_url"] and ph["file_page"]), "missing photo credit")
+            deps[str(src.relative_to(ROOT))] = ph["sha256"]
+            (out/"photos"/src.name).write_bytes(b)
+            g["photo"] = ph
+            photo_count += 1
     for g in guides:
         (out/"guides"/(g["slug"]+".html")).write_text(detail(g), encoding="utf-8")
     for asset in ["style.css", "index.js"]:
@@ -157,7 +187,7 @@ def build(out):
                    guide_candidates=len(guides), draft_guides=len(drafts), original_commentary_candidates=len(tagengo),
                    guide_prefectures=len({g["prefecture"] for g in guides}),
                    guide_pages=len(guides), html_pages=len(guides)+1, publication_allowed=0,
-                   photographs_displayed=0, map_pins_displayed=0, build_mode="local_editorial_preview_only",
+                   photographs_displayed=photo_count, map_pins_displayed=0, build_mode="local_editorial_preview_only",
                    prefecture_counts=dict(sorted(Counter(g["prefecture"] for g in guides).items())),
                    input_sha256=dict(sorted(deps.items())),
                    html_sha256={p.relative_to(out).as_posix():sha(p.read_bytes()) for p in sorted(out.rglob("*.html"))})
@@ -167,13 +197,14 @@ def build(out):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True, help="new output directory outside the repository")
+    parser.add_argument("--photos", action="store_true", help="include the collected Wikimedia photo layer in local preview")
     args = parser.parse_args()
     out = args.out.resolve()
     require(not out.is_relative_to(ROOT), "output must be outside repository to avoid unintentional publication")
     require(not out.exists(), "choose a new output directory")
     out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out.parent) as tmp:
-        result = build(Path(tmp)/"site")
+        result = build(Path(tmp)/"site", include_photos=args.photos)
         (Path(tmp)/"site").rename(out)
     print(json.dumps({k:v for k,v in result.items() if k not in ("input_sha256","html_sha256")},ensure_ascii=False,indent=2))
 

@@ -1,0 +1,263 @@
+[
+  {
+    "slug": "547c2c049a871dc3d42a255e",
+    "title": "Mount Sekizen Cherry Blossom Ridge",
+    "name_ja": "積善山の桜並木",
+    "prefecture": "Ehime",
+    "resolved_title": "積善山",
+    "filename": "Ehime_géolocalisation_relief.svg",
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "87d5c44a89e6c6d7db990328",
+    "title": "Lake Hibara",
+    "name_ja": "桧原湖",
+    "prefecture": "Fukushima",
+    "resolved_title": "桧原湖",
+    "filename": "Fukushima-ken_géolocalisation_relief.svg",
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "cebbac22485babf0746fe36d",
+    "title": "Mount Shibutsu",
+    "name_ja": "至仏山",
+    "prefecture": "Gunma",
+    "resolved_title": "至仏山",
+    "filename": "Japan_Oze-Nikko_topographic_map.webp",
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "57bbbe6b9b9c83cb394dede1",
+    "title": "Mount Misen",
+    "name_ja": "弥山",
+    "prefecture": "Hiroshima",
+    "resolved_title": "弥山 (宮島)",
+    "filename": null,
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "4b2435d86972cb4d45bd2bf2",
+    "title": "Unosu Cliffs",
+    "name_ja": "鵜の巣断崖",
+    "prefecture": "Iwate",
+    "resolved_title": "鵜の巣断崖",
+    "filename": null,
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "5ccf85b7ea6c102f0dc1dccf",
+    "title": "Kamafuta Shrine",
+    "name_ja": "釜蓋神社",
+    "prefecture": "Kagoshima",
+    "resolved_title": "射楯兵主神社",
+    "filename": "Itate-Hyozu-jinja,_shinmon.jpg",
+    "reason": "ambiguous shrine title; lead image is not reliably the Kagoshima shrine"
+  },
+  {
+    "slug": "d0739fdd84c76e267e1457bf",
+    "title": "Kanchi-in",
+    "name_ja": "観智院",
+    "prefecture": "Kyoto",
+    "resolved_title": "観智院",
+    "filename": null,
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "41d1579490c4b55ed946d2c2",
+    "title": "Kanrantei and Matsushima Bay",
+    "name_ja": "観瀾亭",
+    "prefecture": "Miyagi",
+    "resolved_title": "観瀾亭",
+    "filename": null,
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "785f6aa8e0ef6a1b126d1ec9",
+    "title": "Ama Beach",
+    "name_ja": "阿真ビーチ",
+    "prefecture": "Okinawa",
+    "resolved_title": "阿真海岸",
+    "filename": null,
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "632f3a00cfdc336f1dc4b7bf",
+    "title": "Hiji Falls",
+    "name_ja": "比地大滝",
+    "prefecture": "Okinawa",
+    "resolved_title": "比地大滝",
+    "filename": null,
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "af67501c1b2776faba12ba59",
+    "title": "Nishibama Beach",
+    "name_ja": "北浜ビーチ",
+    "prefecture": "Okinawa",
+    "resolved_title": "北浜ビーチ",
+    "filename": null,
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "cdaeab91787d2404e1fdcb5a",
+    "title": "Sakai City Hall Observation Lobby",
+    "name_ja": "MI-TEさかい（堺市役所21階展望ロビー）",
+    "prefecture": "Osaka",
+    "resolved_title": "堺市役所",
+    "filename": "SakaiCityHall_2024_10.jpg",
+    "reason": "building exterior is not the observation lobby"
+  },
+  {
+    "slug": "6a73a846958e663f179250f6",
+    "title": "Keiunkan Historic Guesthouse & Garden",
+    "name_ja": "慶雲館",
+    "prefecture": "Shiga",
+    "resolved_title": "慶雲館 (長浜市)",
+    "filename": null,
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "d481d2e7f45a93c14daf6a0b",
+    "title": "Mount Nantai",
+    "name_ja": "男体山",
+    "prefecture": "Tochigi",
+    "resolved_title": "男体山",
+    "filename": "Mount_nantai_and_lake_chuzenji.jpg",
+    "reason": "duplicate lead image already associated with Lake Chuzenji"
+  },
+  {
+    "slug": "1aec1c616f49ef25a4310b27",
+    "title": "Mitake Gorge",
+    "name_ja": "御岳渓谷",
+    "prefecture": "Tokyo",
+    "resolved_title": "御岳渓谷",
+    "filename": null,
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "83ec75015a82e1ed5f716cf3",
+    "title": "Fuji Five Lakes",
+    "name_ja": "富士五湖",
+    "prefecture": "Yamanashi",
+    "resolved_title": "富士五湖",
+    "filename": "Japan_Mount_Fuji_relief_location_map.webp",
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "2aa02da4b290338c6b0fb391",
+    "title": "Nishizawa Gorge",
+    "name_ja": "西沢渓谷",
+    "prefecture": "Yamanashi",
+    "resolved_title": "西沢渓谷と東沢渓谷",
+    "filename": "Yamanashi_géolocalisation_relief.svg",
+    "reason": "no free raster lead photograph"
+  },
+  {
+    "slug": "4b38ef955d0860689bac310e",
+    "title": "Mount Adatara",
+    "name_ja": "安達太良山",
+    "prefecture": "Fukushima",
+    "resolved_title": "安達太良山",
+    "filename": "Mount_Adatara_seen_from_the_SE.jpg",
+    "reason": "unsupported license Public domain"
+  },
+  {
+    "slug": "0a6338ca8a4e6c24a13c00ff",
+    "title": "Mount Kaimon",
+    "name_ja": "開聞岳",
+    "prefecture": "Kagoshima",
+    "resolved_title": "開聞岳",
+    "filename": "Kaimondake_2005_3_19.jpg",
+    "reason": "unsupported license Public domain"
+  },
+  {
+    "slug": "182118706acf201dc87020d6",
+    "title": "Matsuno’o Taisha Shrine",
+    "name_ja": "松尾大社",
+    "prefecture": "Kyoto",
+    "resolved_title": "松尾大社",
+    "filename": "Matsunoo-taisha_honden-1.JPG",
+    "reason": "unsupported license CC0"
+  },
+  {
+    "slug": "a039b5d86ce30a483e099bbb",
+    "title": "Shuon’an (Ikkyuji Temple)",
+    "name_ja": "酬恩庵一休寺",
+    "prefecture": "Kyoto",
+    "resolved_title": "酬恩庵",
+    "filename": "Ikkyuji_Somon_DSCN1286_20101117.JPG",
+    "reason": "unsupported license Public domain"
+  },
+  {
+    "slug": "3ec0bdeae7fe2a040d71237e",
+    "title": "Yogen’in Temple",
+    "name_ja": "養源院",
+    "prefecture": "Kyoto",
+    "resolved_title": "養源院",
+    "filename": "Yougen-in.JPG",
+    "reason": "missing author"
+  },
+  {
+    "slug": "091a7928aa3e14b2abed50f6",
+    "title": "Togakushi Mountain Range",
+    "name_ja": "戸隠連峰",
+    "prefecture": "Nagano",
+    "resolved_title": "戸隠山",
+    "filename": "Mount_Togakushi_from_Kagami_Pond.jpg",
+    "reason": "unsupported license CC0"
+  },
+  {
+    "slug": "6a9eec8570b2bdcd0ef162e5",
+    "title": "Mount Yoshino Cherry Blossoms",
+    "name_ja": "吉野山の桜",
+    "prefecture": "Nara",
+    "resolved_title": "吉野山",
+    "filename": "Cherry_blossoms_at_Yoshinoyama_01.jpg",
+    "reason": "unsupported license CC BY 2.1 jp"
+  },
+  {
+    "slug": "c0ed8b374bd0d71fff25d7cf",
+    "title": "Mount Myoko",
+    "name_ja": "妙高山",
+    "prefecture": "Niigata",
+    "resolved_title": "妙高山",
+    "filename": "Mt_Myoko_from_Northeast.JPG",
+    "reason": "unsupported license Public domain"
+  },
+  {
+    "slug": "37263d0e6ecdd944b4e8ecb3",
+    "title": "Hossawa Falls",
+    "name_ja": "払沢の滝",
+    "prefecture": "Tokyo",
+    "resolved_title": "払沢の滝",
+    "filename": "Hossawa_Falls.jpg",
+    "reason": "unsupported license Public domain"
+  },
+  {
+    "slug": "731c3f1aa8c128eea0f99742",
+    "title": "Shomyo Falls",
+    "name_ja": "称名滝",
+    "prefecture": "Toyama",
+    "resolved_title": "称名滝",
+    "filename": "Shomyo_Falls,_zenkei.jpg",
+    "reason": "unsupported license CC0"
+  },
+  {
+    "slug": "828606f1ce016d150456f258",
+    "title": "Nachi Falls",
+    "name_ja": "那智の大滝",
+    "prefecture": "Wakayama",
+    "resolved_title": "那智滝",
+    "filename": "Nachi_Falls_2025-10-13.jpg",
+    "reason": "unsupported license CC0"
+  },
+  {
+    "slug": "d8ac1348c4c1a9da9a984bc0",
+    "title": "Mount Kita",
+    "name_ja": "北岳",
+    "prefecture": "Yamanashi",
+    "resolved_title": "北岳",
+    "filename": "Mount_Kita_from_Mount_Nakashirane_2001-10-03.JPG",
+    "reason": "unsupported license CC0"
+  }
+]
