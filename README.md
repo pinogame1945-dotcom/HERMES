@@ -2,9 +2,17 @@
 
 日本全国の観光資源を収集・保存し、英語圏向け観光サービスの基礎とするデータプロジェクト。
 
-## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）
+## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）
 
 累計（2026-12-30、`data/manifests/coverage.json`）：原本 15,605 ファイル、770,287,368 バイト、CSVデータ行 192,044 行。
+
+### 英語ガイド・写真準備差分 tourism-guide-v1（2026-12-31）
+
+初期掲載候補20,751件・全国47都道府県を、優先13,980件とそれ以外を維持したまま英語ガイド・写真の作業台帳へ投影。公式日本語解説が直接対応する国立公園の616候補中、**68件（34国立公園・26都道府県）**に原典根拠を併記した独自英語ガイド草稿を作成。548件は未翻訳。原典英語名称1,021件（優先157件）と編集英語名称を別項目に保存。英語名称・本文は公開前編集レビュー待ち。
+
+観光庁多言語解説DB等の名称・都道府県一致候補143参照を作成。優先候補87資源・96参照の保存済み原典に英語本文があることを検証。うち観光庁DBとの双方一意な名称・都道府県一致79参照を個別確認候補に区分し、同一施設と自動認定しない。Wikimedia Commonsの作者・CCライセンス・対象説明・サイズを確認できた実写候補10件も写真台帳に登録（画像本体未取得、視覚検査・最終権利確認待ち）。
+
+成果物：[summary.json](data/normalized/tourism-guide-v1/summary.json)、[英語草稿入力](data/editorial/tourism-guide-v1/national-park-drafts.tsv)、[写真候補入力](data/editorial/tourism-guide-v1/photo-candidates.tsv)、[説明・再生成手順](docs/TOURISM_GUIDE_V1.md)。既存のID・原典・座標・利用条件判定を変更せず、ウェブ未公開。
 
 ### 座標・出典追加監査 tourism-readiness-audit-v2（2026-12-31）
 
@@ -22,7 +30,7 @@
 
 原典点がある候補の参照256出典中149原典を再検証・座標系記載の探索対象とした。東京都教育庁の博物館・博物館類似施設CSV2原典では、原典の「座標系」列がJGD2011である90掲載について、行位置・名称・住所・緯度経度を元候補と完全一致で確認。**90掲載の明示原典CRS（EPSG:6668）を復元し、EPSG:9936（公称変換精度1m）を明示指定してWGS84（EPSG:4326）へ変換**。原典座標・測地系・行参照・変換後座標を併記する。1mは座標変換操作の精度で、施設の実位置精度ではない。座標の実在・現況確認は未実施。残り11,303件の原典点はCRS等の確認待ち、9,358件は原典点なし。推定座標の追加は行わない。原典名称に記号マーカーのある89件も編集レビュー指定。
 
-成果物：[summary.json](data/normalized/tourism-readiness-v1/summary.json)、[statistics.json](data/normalized/tourism-readiness-v1/statistics.json)、[公式規約・座標根拠台帳](catalog/tourism_readiness_evidence_v1.json)、[再生成・検証手順](docs/NORMALIZATION.md)。全成果物の再生成時バイト一致を確認済み。次は編集準備優先候補について観光地の現況・個別利用条件を確認しつつ写真・英語ガイドの準備へ。写真取得・翻訳・ウェブ公開は未着手。
+成果物：[summary.json](data/normalized/tourism-readiness-v1/summary.json)、[statistics.json](data/normalized/tourism-readiness-v1/statistics.json)、[公式規約・座標根拠台帳](catalog/tourism_readiness_evidence_v1.json)、[再生成・検証手順](docs/NORMALIZATION.md)。全成果物の再生成時バイト一致を確認済み。次は編集準備優先候補について観光地の現況・個別利用条件を確認しつつ写真・英語ガイドの準備へ。この段階では写真取得・翻訳・ウェブ公開は未着手。
 
 ### 初期掲載用候補投影 tourism-release-v1（2026-12-31）
 
@@ -253,7 +261,7 @@ python3 scripts/collect_regional_supplement.py --out .
 
 GitHub Actionsとローカルの取得可否が異なる場合がある。原本を失わないようハッシュを確認し、取得済みデータを保持する。
 
-行数はCSVのデータ行数であり、ユニーク観光地数ではない。サイト構築・翻訳は後工程。原本からの正規化は上記の差分レイヤーを参照。
+行数はCSVのデータ行数であり、ユニーク観光地数ではない。英語化は草稿段階、サイト構築は後工程。原本からの正規化は上記の差分レイヤーを参照。
 
 全国GISの地物数は`data/manifests/national.json`に別掲する。駅ジオメトリ・バス停地物は一意の物理施設数ではない。
 
