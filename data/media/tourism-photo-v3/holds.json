@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "held_file_attempts": 13,
+    "unresolved_selected_targets": 8
+  },
+  "holds": [
+    {
+      "slug": "3ec0bdeae7fe2a040d71237e",
+      "title": "Yogen’in Temple",
+      "name_ja": "養源院",
+      "prefecture": "Kyoto",
+      "kind": "commentary",
+      "park": null,
+      "filename": "Yougen-in.JPG",
+      "lookup": "commons search or Wikipedia article image",
+      "reason": "missing author"
+    },
+    {
+      "slug": "cfec3259a05761e9e9ac478b",
+      "title": "Futamiura",
+      "name_ja": "二見浦",
+      "prefecture": "Mie",
+      "kind": "draft",
+      "park": "ise-shima",
+      "filename": "Meotoiwa.jpg",
+      "lookup": "commons search or Wikipedia article image",
+      "reason": "missing author"
+    },
+    {
+      "slug": "711bee9d7cb9efa8f4847c1e",
+      "title": "Lake Panke",
+      "name_ja": "パンケ沼園地",
+      "prefecture": "Hokkaido",
+      "kind": "draft",
+      "park": "rishiri-rebun-sarobetsu",
+      "filename": "Lake Panke-numa, and Mt.Rishiri.jpg",
+      "lookup": "commons search or Wikipedia article image",
+      "reason": "missing author"
+    },
+    {
+      "slug": "591b5730b4c4a8aa5fb16ecf",
+      "title": "Sobetsu Park",
+      "name_ja": "壮瞥公園",
+      "prefecture": "Hokkaido",
+      "kind": "draft",
+      "park": "shikotsu-toya",
+      "filename": "Laketoya02.jpg",
+      "lookup": "commons search or Wikipedia article image",
+      "reason": "unsupported license FAL"
+    },
+    {
+      "slug": "cfec3259a05761e9e9ac478b",
+      "title": "Futamiura",
+      "name_ja": "二見浦",
+      "prefecture": "Mie",
+      "kind": "draft",
+      "park": "ise-shima",
+      "filename": "Futanigaura.jpg",
+      "lookup": "commons search or Wikipedia article image",
+      "reason": "public domain dedication not explicitly identified"
+    },
+    {
+      "slug": "b6b1c15f72d8cf04e932aac6",
+      "title": "Senpiro Falls",
+      "name_ja": "千尋滝（せんぴろのたき）",
+      "prefecture": "Kagoshima",
+      "kind": "draft",
+      "park": "yakushima",
+      "filename": "Senpiro Fall Yakushima 01.jpg",
+      "lookup": "commons search or Wikipedia article image",
+      "reason": "missing author"
+    },
+    {
+      "slug": "088a6b592dd706385f8d0a18",
+      "title": "Daibosatsu Pass",
+      "name_ja": "大菩薩峠",
+      "prefecture": "Yamanashi",
+      "file_title": "View from Daibosatsu-Pass 01.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_from_Daibosatsu-Pass_01.jpg",
+      "filename": "View from Daibosatsu-Pass 01.jpg",
+      "license_id": "CC BY-SA 3.0",
+      "description": "View from Daibosatsu-Pass, Yamanashi, Japan.",
+      "reason": "not a usable JPEG/PNG"
+    },
+    {
+      "slug": "884c1837b7907f58894205d4",
+      "title": "Hamayu Coastal Lily",
+      "name_ja": "ハマユウ",
+      "prefecture": "Mie",
+      "file_title": "Hamayuusou Ufuagarijima.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Hamayuusou_Ufuagarijima.jpg",
+      "filename": "Hamayuusou Ufuagarijima.jpg",
+      "license_id": "CC BY-SA 4.0",
+      "description": "ハマユウ荘うふあがり島（北大東島の宿泊施設）",
+      "reason": "Source photo depicts a lodging facility called Hamayu on Kitadaito, not the flower."
+    },
+    {
+      "slug": "49e80ea44ff097aa3fff7282",
+      "title": "Coastal Lagoons of Ise-Shima",
+      "name_ja": "海跡湖",
+      "prefecture": "Mie",
+      "file_title": "Sugarioike.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Sugarioike.jpg",
+      "filename": "Sugarioike.jpg",
+      "license_id": "CC BY-SA 4.0",
+      "description": "Sugarioike, a pond seen from Mount Hiwa in Owase, Mie Prefecture, Japan.",
+      "reason": "Source names a pond in Owase; location in the target national park is not established."
+    },
+    {
+      "slug": "38a49b1f31a8c86cb800c31f",
+      "title": "Katsurajima Island",
+      "name_ja": "桂島",
+      "prefecture": "Shimane",
+      "file_title": "桂島 - panoramio.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:%E6%A1%82%E5%B3%B6_-_panoramio.jpg",
+      "filename": "桂島 - panoramio.jpg",
+      "license_id": "CC BY-SA 3.0",
+      "description": "桂島",
+      "reason": "Commons categories identify Shiogama, Miyagi, not Shimane."
+    },
+    {
+      "slug": "bb24e20838d7179544eff9c4",
+      "title": "Jogasaki Coast",
+      "name_ja": "城ケ崎",
+      "prefecture": "Shizuoka",
+      "file_title": "Jyogasaki.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Jyogasaki.jpg",
+      "filename": "Jyogasaki.jpg",
+      "license_id": "CC BY-SA 4.0",
+      "description": "阿尾城跡のある城ケ崎（阿尾漁港側より撮影）",
+      "reason": "Commons categories identify Toyama, not the Izu coast in Shizuoka."
+    },
+    {
+      "slug": "c5a133f7c7fddd808aaebbfe",
+      "title": "Minamizaki, Hahajima",
+      "name_ja": "母島南崎",
+      "prefecture": "Tokyo",
+      "file_title": "View from Hahajima-Island and the Minamizaki Tokyo,JAPAN.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:View_from_Hahajima-Island_and_the_Minamizaki_Tokyo,JAPAN.jpg",
+      "filename": "View from Hahajima-Island and the Minamizaki Tokyo,JAPAN.jpg",
+      "license_id": "CC BY-SA 3.0",
+      "description": "View towards the north from the Kofuji mountain on Hahajima in Ogasawara Village, Tokyo, Japan",
+      "reason": "View north from Kofuji, not the target southern cape; conflicting structured license metadata also warrants review."
+    },
+    {
+      "slug": "bc0dc0755cd4ee37e75f06f6",
+      "title": "Senjojiki Rock Plateau",
+      "name_ja": "千畳敷",
+      "prefecture": "Wakayama",
+      "file_title": "千畳敷IMGP1549.JPG",
+      "file_page": "https://commons.wikimedia.org/wiki/File:%E5%8D%83%E7%95%B3%E6%95%B7IMGP1549.JPG",
+      "filename": "千畳敷IMGP1549.JPG",
+      "license_id": "CC BY-SA 4.0",
+      "description": "千畳敷馬毛島側",
+      "reason": "Source identifies Nishinoomote, Kagoshima, not Wakayama."
+    }
+  ]
+}
