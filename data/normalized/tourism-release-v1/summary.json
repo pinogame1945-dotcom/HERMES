@@ -1,0 +1,156 @@
+{
+  "all_nonselected_tourism_candidates": 43179,
+  "artifacts": [
+    {
+      "bytes": 173327,
+      "member": "directory.jsonl",
+      "path": "visitor-place-directory-001.zip",
+      "records": 4000,
+      "sha256": "123d3d3624c9c616434564f2be463a537ff831f49892dee149dd11e14b6a208f"
+    },
+    {
+      "bytes": 113239,
+      "member": "directory.jsonl",
+      "path": "visitor-place-directory-002.zip",
+      "records": 4000,
+      "sha256": "dff6e66427f0208c7b10a5f255dc32eeb09f622bd8015274a7b63db3fbbc9eb4"
+    },
+    {
+      "bytes": 141182,
+      "member": "directory.jsonl",
+      "path": "visitor-place-directory-003.zip",
+      "records": 4000,
+      "sha256": "655a1351d172ca505e1f7d845ea43f35a660f823311dd68f38d318b956caeea5"
+    },
+    {
+      "bytes": 120237,
+      "member": "directory.jsonl",
+      "path": "visitor-place-directory-004.zip",
+      "records": 4000,
+      "sha256": "3a5e3ece30b4d276290674cf52ae3aaaca127e9d91186cdea3a9558550bbba49"
+    },
+    {
+      "bytes": 166947,
+      "member": "directory.jsonl",
+      "path": "visitor-place-directory-005.zip",
+      "records": 3912,
+      "sha256": "39bed32e63eceeaa2fd83a1346e765346906c8d5d6dd7662669ae3da9eb33907"
+    },
+    {
+      "bytes": 52294,
+      "member": "directory.jsonl",
+      "path": "visitor-experience-directory-001.zip",
+      "records": 839,
+      "sha256": "28a0af69bbe91f020df60705c981d883a9e14195e8933e17b0b6e44d565444e3"
+    },
+    {
+      "bytes": 84075,
+      "member": "review.jsonl",
+      "path": "editorial-review-001.zip",
+      "records": 5000,
+      "sha256": "78fb6317fcf603adf52acb48124fe87d6983bb7a0a0df187e7e2c18a871472a9"
+    },
+    {
+      "bytes": 97583,
+      "member": "review.jsonl",
+      "path": "editorial-review-002.zip",
+      "records": 5000,
+      "sha256": "72d0076787805c7f9cc94b9e09faad492d02a23eefcd5ac21ee0db7972023c0a"
+    },
+    {
+      "bytes": 97437,
+      "member": "review.jsonl",
+      "path": "editorial-review-003.zip",
+      "records": 5000,
+      "sha256": "4c000f4c2291df1ac7fc356e7c0b4eedfa545c8749e1aada8adedec94513f9fe"
+    },
+    {
+      "bytes": 153207,
+      "member": "review.jsonl",
+      "path": "editorial-review-004.zip",
+      "records": 5000,
+      "sha256": "dd1ef02ecc0e67a37950a53219c18bc305bd1a21f185ddd6d45b2cc2df810c34"
+    },
+    {
+      "bytes": 144968,
+      "member": "review.jsonl",
+      "path": "editorial-review-005.zip",
+      "records": 5000,
+      "sha256": "e4630fd6fc04683ad2bed3fa3d5671d4152d7bb6a418d594a178757a21ddc461"
+    },
+    {
+      "bytes": 16027,
+      "member": "review.jsonl",
+      "path": "editorial-review-006.zip",
+      "records": 835,
+      "sha256": "2c12edd0c633d3a0b82642df5ae94ff55e10aa673d3dcb160723038a34a84fed"
+    },
+    {
+      "bytes": 89388,
+      "member": "sources.jsonl",
+      "path": "source-review-001.zip",
+      "records": 476,
+      "sha256": "6bd1452218c801b5870562f0324ec41ee818f13ede23e45430806ae38abefab5"
+    }
+  ],
+  "existing_ids_modified": 0,
+  "identity_status_counts": {
+    "reference_relationship_review_no_staged_peer": 1805,
+    "single_source_observation": 16998,
+    "verified_catalogue_correspondence": 756,
+    "verified_same_catalogue_entity": 1192
+  },
+  "initial_directory_by_scope": {
+    "visitor_experience": 839,
+    "visitor_place": 19912
+  },
+  "initial_directory_candidates": 20751,
+  "input_artifact_count": 33,
+  "input_staged_candidates": 46586,
+  "input_tourism_master_summary_sha256": "0c2d5f0b634197036795508c85b1b0e863c43edc0384c227cc2d2eaaea646531",
+  "legal_clearance": "not_determined",
+  "map_status_counts": {
+    "no_source_point": 9358,
+    "source_point_requires_crs_or_role_review": 11393
+  },
+  "mixed_scope_source_keys": 3,
+  "new_editorial_review_candidates": 25835,
+  "prefectures_represented": 47,
+  "prior_withheld_candidates": 17344,
+  "review_primary_reason_counts": {
+    "event_currentness_and_scope_review": 146,
+    "mixed_catalogue_row_scope_review": 2327,
+    "multiple_prefectures_review": 70,
+    "name_scope_review": 19,
+    "name_variants_review": 2,
+    "same_name_prefecture_peer": 21771,
+    "source_terms_or_version_review": 1500
+  },
+  "review_reason_memberships": {
+    "event_currentness_and_scope_review": 146,
+    "mixed_catalogue_row_scope_review": 2327,
+    "multiple_prefectures_review": 72,
+    "name_scope_review": 36,
+    "name_variants_review": 2,
+    "same_name_prefecture_peer": 22389,
+    "source_terms_or_version_review": 1876,
+    "unresolved_candidate_peer": 22389
+  },
+  "schema_version": "tourism-release-v1",
+  "selected_source_keys": 411,
+  "source_address_present": 19361,
+  "source_attribution_basis_counts_selected": {
+    "generated_from_publisher_and_source_url": 167,
+    "source_register_verbatim": 244
+  },
+  "source_english_names_present": 1021,
+  "source_license_metadata_gate_counts": {
+    "cc_by_2_1_jp": 46,
+    "cc_by_4_0": 296,
+    "pdl_1_0": 126,
+    "terms_or_version_review": 8
+  },
+  "source_register_entries": 476,
+  "statistics_sha256": "a0cf4ee40acabe8f252800d0bee238db5defabc3ca07f661171054bef2e547f9",
+  "website_publication": "not_published"
+}

@@ -1427,5 +1427,72 @@
     "summary_path": "data/normalized/tourism-master-v1/summary.json",
     "statistics_path": "data/normalized/tourism-master-v1/statistics.json",
     "note": "Staged screening of source listings, not confirmed unique physical destinations or final commercial/publication clearance. Existing IDs and sources retained; unresolved CRS and candidate relationships remain explicitly flagged."
+  },
+  "tourism_release_v1": {
+    "all_nonselected_tourism_candidates": 43179,
+    "existing_ids_modified": 0,
+    "identity_status_counts": {
+      "reference_relationship_review_no_staged_peer": 1805,
+      "single_source_observation": 16998,
+      "verified_catalogue_correspondence": 756,
+      "verified_same_catalogue_entity": 1192
+    },
+    "initial_directory_by_scope": {
+      "visitor_experience": 839,
+      "visitor_place": 19912
+    },
+    "initial_directory_candidates": 20751,
+    "input_artifact_count": 33,
+    "input_staged_candidates": 46586,
+    "input_tourism_master_summary_sha256": "0c2d5f0b634197036795508c85b1b0e863c43edc0384c227cc2d2eaaea646531",
+    "legal_clearance": "not_determined",
+    "map_status_counts": {
+      "no_source_point": 9358,
+      "source_point_requires_crs_or_role_review": 11393
+    },
+    "mixed_scope_source_keys": 3,
+    "new_editorial_review_candidates": 25835,
+    "prefectures_represented": 47,
+    "prior_withheld_candidates": 17344,
+    "review_primary_reason_counts": {
+      "event_currentness_and_scope_review": 146,
+      "mixed_catalogue_row_scope_review": 2327,
+      "multiple_prefectures_review": 70,
+      "name_scope_review": 19,
+      "name_variants_review": 2,
+      "same_name_prefecture_peer": 21771,
+      "source_terms_or_version_review": 1500
+    },
+    "review_reason_memberships": {
+      "event_currentness_and_scope_review": 146,
+      "mixed_catalogue_row_scope_review": 2327,
+      "multiple_prefectures_review": 72,
+      "name_scope_review": 36,
+      "name_variants_review": 2,
+      "same_name_prefecture_peer": 22389,
+      "source_terms_or_version_review": 1876,
+      "unresolved_candidate_peer": 22389
+    },
+    "schema_version": "tourism-release-v1",
+    "selected_source_keys": 411,
+    "source_address_present": 19361,
+    "source_attribution_basis_counts_selected": {
+      "generated_from_publisher_and_source_url": 167,
+      "source_register_verbatim": 244
+    },
+    "source_english_names_present": 1021,
+    "source_license_metadata_gate_counts": {
+      "cc_by_2_1_jp": 46,
+      "cc_by_4_0": 296,
+      "pdl_1_0": 126,
+      "terms_or_version_review": 8
+    },
+    "source_register_entries": 476,
+    "statistics_sha256": "a0cf4ee40acabe8f252800d0bee238db5defabc3ca07f661171054bef2e547f9",
+    "website_publication": "not_published",
+    "snapshot": "2026-12-31",
+    "summary_path": "data/normalized/tourism-release-v1/summary.json",
+    "statistics_path": "data/normalized/tourism-release-v1/statistics.json",
+    "note": "Additive factual initial directory projection. Candidate peers, mixed catalogues and unresolved license metadata remain in review. No legal clearance, verified map coordinates, translation, photos or website publication."
   }
 }
