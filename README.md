@@ -2,9 +2,15 @@
 
 日本全国の観光資源を収集・保存し、英語圏向け観光サービスの基礎とするデータプロジェクト。
 
-## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）・直接原典解説の草稿完了（tourism-guide-v3）・観光庁多言語解説照合（tourism-tagengo-review-v1）
+## 現在の段階: 原本収集・正規化（v7）・名寄せ実体マスター第3版（entity-master-v3）・場所マスター初版（location-master-v1）・同住所・明示座標候補レビュー第2版（candidate-review-v2）・観光資源候補マスター初版（tourism-master-v1）・初期掲載用候補投影（tourism-release-v1）・出典・座標準備差分（tourism-readiness-v1）・座標・出典追加監査（tourism-readiness-audit-v2）・英語ガイド・写真準備差分（tourism-guide-v1）・英語ガイド第2制作バッチ（tourism-guide-v2）・直接原典解説の草稿完了（tourism-guide-v3）・観光庁多言語解説追加照合（tourism-tagengo-review-v2）
 
 累計（2026-12-30、`data/manifests/coverage.json`）：原本 15,605 ファイル、770,287,368 バイト、CSVデータ行 192,044 行。
+
+### 観光庁多言語解説追加照合 tourism-tagengo-review-v2（2026-12-31）
+
+住所・別名・異体字・本文冒頭等を手掛かりに、新規1,380参照を抽出し、500参照を個別スクリーニング。122参照の対象対応を支持、36参照は関連文脈、338参照は対象範囲追加確認、2参照は別対象、2参照は矛盾保留。住所のみの未精査880参照は別台帳。累計728参照を精査し、**282支持参照・247対象候補（優先182）**。前版から97候補増。単一支持参照・既存草稿/保留なし等の条件を満たす155候補（優先95）を原文利用の個別権利・現況確認へ送る。613草稿、保留3件、初期掲載20,751候補、優先13,980候補は変更しない。
+
+関連住所の一致だけでは同一性や地点を確定せず、原典本文・座標の転記、権利最終判定、ウェブ公開は行わない。前版レビューと利用条件確認を継承。成果物：[summary.json](data/normalized/tourism-tagengo-review-v2/summary.json)、[個別レビュー入力](data/editorial/tourism-tagengo-review-v2/pair-review.tsv)、[再生成手順と判定基準](docs/TOURISM_TAGENGO_REVIEW_V2.md)。
 
 ### 観光庁多言語解説照合 tourism-tagengo-review-v1（2026-12-31）
 
