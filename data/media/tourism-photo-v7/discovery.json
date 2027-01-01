@@ -1,0 +1,972 @@
+{
+  "summary": {
+    "date": "2027-01-01",
+    "previous_photos": 592,
+    "new_photos": 15,
+    "total_photos": 607,
+    "total_guides": 653,
+    "coverage_pct": 93.0,
+    "new_bytes": 5383990,
+    "total_bytes": 148306709,
+    "prefectures": 41,
+    "remaining_guides": 46,
+    "organization_photo_optional": 15,
+    "remaining_photo_priority": 31,
+    "source_counts": {
+      "original": 2,
+      "thumbnail": 10,
+      "official_source_jpeg": 3
+    },
+    "license_counts": {
+      "CC BY-SA 3.0": 3,
+      "CC BY 3.0": 3,
+      "CC BY-SA 4.0": 3,
+      "CC0": 1,
+      "CC BY 4.0": 1,
+      "Public domain (Japan and US, per Commons)": 1,
+      "PDL 1.0": 3
+    },
+    "candidate_downloads": 26,
+    "candidate_reviews": 26,
+    "candidate_rejected": 11,
+    "ai_generated": 0,
+    "search_queries_attempted": 50,
+    "search_queries_planned": 132,
+    "search_query_errors": 36,
+    "preview_full_rebuilt": false,
+    "preview_new_detail_fixture_tests": 15
+  },
+  "aliases": {
+    "0": [
+      "百合ヶ浜",
+      "百合が浜",
+      "Yurigahama",
+      "Yoron Island sandbar"
+    ],
+    "1": [
+      "百之台",
+      "百之台公園",
+      "百之台展望台",
+      "Hyakunodai Kikai"
+    ],
+    "2": [
+      "ショチョガマ",
+      "ショチョガマと平瀬マンカイ",
+      "Shochogama"
+    ],
+    "7": [
+      "瀬戸内町観光案内所",
+      "せとうち海の駅",
+      "古仁屋港"
+    ],
+    "12": [
+      "足摺岬 椿",
+      "足摺岬 ツバキ",
+      "Cape Ashizuri camellia"
+    ],
+    "13": [
+      "スノーピーク土佐清水",
+      "爪白キャンプ場",
+      "Snow Peak Tosashimizu"
+    ],
+    "14": [
+      "万年荘 滑床",
+      "滑床渓谷 万年荘",
+      "Nametoko Mannenso"
+    ],
+    "15": [
+      "足摺テルメ",
+      "アシズリテルメ",
+      "Ashizuri Thermae"
+    ],
+    "16": [
+      "ベルリーフ大月",
+      "ホテルベルリーフ大月"
+    ],
+    "17": [
+      "水際のロッジ",
+      "森の国ホテル",
+      "Mizugiwa no Lodge"
+    ],
+    "18": [
+      "大月アウトドアフィールド",
+      "KASHINISHI 大月"
+    ],
+    "19": [
+      "成川温泉",
+      "成川渓谷 ネイチャーホテル"
+    ],
+    "20": [
+      "隠岐自然館",
+      "隠岐ジオゲートウェイ",
+      "Oki Nature Museum"
+    ],
+    "21": [
+      "クモイリンドウ",
+      "Gentiana nipponica var. robusta",
+      "Gentiana nipponica",
+      "Kumoi Gentian"
+    ],
+    "22": [
+      "ジオリア",
+      "伊豆半島ジオパークミュージアム",
+      "Georia Izu"
+    ],
+    "23": [
+      "八丈ビジターセンター",
+      "八丈植物公園 ビジターセンター",
+      "Hachijo Visitor Center"
+    ],
+    "24": [
+      "ジオノス",
+      "伊豆大島ミュージアム",
+      "Geonos Izu Oshima"
+    ],
+    "25": [
+      "鳥羽ビジターセンター",
+      "鳥羽マリンターミナル",
+      "Toba Visitor Center"
+    ],
+    "26": [
+      "浅間山北麓ビジターセンター",
+      "鬼押出し園 ビジターセンター",
+      "Asama Volcano Museum"
+    ],
+    "27": [
+      "志賀高原自然保護センター",
+      "志賀高原総合会館98",
+      "Shiga Kogen Nature Conservation Center"
+    ],
+    "28": [
+      "慶良間諸島 解説板",
+      "慶良間 国立公園 標識"
+    ],
+    "29": [
+      "稲崎展望台",
+      "稲崎 座間味",
+      "Inazaki Zamami"
+    ],
+    "30": [
+      "青のゆくる館",
+      "阿嘉島 青のゆくる館",
+      "Ao no Yukuru"
+    ],
+    "31": [
+      "白鳳渓谷",
+      "白鳳渓谷 南アルプス",
+      "野呂川渓谷",
+      "早川渓谷"
+    ],
+    "37": [
+      "宮之浜",
+      "宮之浜 父島",
+      "Miyanohama Chichijima"
+    ],
+    "38": [
+      "桑ノ木山",
+      "桑ノ木山 母島",
+      "Kuwanokiyama Hahajima"
+    ],
+    "39": [
+      "山陰海岸ジオパーク館",
+      "新温泉町山陰海岸ジオパーク館"
+    ],
+    "40": [
+      "玄武洞公園案内所",
+      "玄武洞公園",
+      "Genbudo Park"
+    ],
+    "41": [
+      "浦富海岸島めぐり遊覧船",
+      "浦富海岸 遊覧船",
+      "Uradome sightseeing boat"
+    ],
+    "42": [
+      "嵩山 周防大島",
+      "嵩山 山口県",
+      "Dakesan Suo Oshima"
+    ],
+    "43": [
+      "金比羅火口災害遺構",
+      "西山火口散策路",
+      "西山山麓火口散策路",
+      "Nishiyama crater trail"
+    ],
+    "44": [
+      "支笏湖ビジターセンター",
+      "Shikotsuko Visitor Center"
+    ],
+    "45": [
+      "有珠山 登山道",
+      "有珠山 山頂",
+      "Mount Usu hiking trail",
+      "Usu mountain trail"
+    ],
+    "46": [
+      "酸ヶ湯インフォメーションセンター",
+      "酸ヶ湯公共駐車場",
+      "Sukayu information center"
+    ],
+    "47": [
+      "宇樽部キャンプ場",
+      "宇樽部 十和田湖",
+      "Utarube campground"
+    ],
+    "48": [
+      "生出キャンプ場",
+      "生出 十和田湖",
+      "Oide campground Towada"
+    ],
+    "49": [
+      "乳頭キャンプ場",
+      "乳頭温泉郷 キャンプ場",
+      "Nyuto campground"
+    ],
+    "50": [
+      "玉川温泉ビジターセンター",
+      "玉川温泉 自然研究路",
+      "Tamagawa Visitor Center"
+    ],
+    "51": [
+      "松尾八幡平ビジターセンター",
+      "松尾八幡平",
+      "Matsuo Hachimantai Visitor Center"
+    ],
+    "54": [
+      "洛西竹林公園",
+      "京都市洛西竹林公園",
+      "Rakusai Bamboo Park",
+      "Bamboo Park Kyoto"
+    ],
+    "55": [
+      "竹の径",
+      "向日市 竹の径",
+      "Muko Bamboo Path",
+      "Takenomichi"
+    ],
+    "56": [
+      "石像寺",
+      "釘抜地蔵",
+      "Kuginuki Jizo",
+      "Shakuzoji Kyoto"
+    ],
+    "57": [
+      "大村家墓所",
+      "本経寺 大村",
+      "Honkyōji Omura",
+      "Honkyoji Omura"
+    ],
+    "58": [
+      "丸子船の館",
+      "丸子船",
+      "北淡海丸子船の館",
+      "Marukobune Museum"
+    ],
+    "59": [
+      "今重屋敷",
+      "能舞館 長浜",
+      "Imashige Nagahama"
+    ],
+    "60": [
+      "双葉の里",
+      "双葉山生家",
+      "Futabayama museum",
+      "Futaba no Sato"
+    ]
+  },
+  "search_attempts": [
+    {
+      "index": 0,
+      "query": "百合ヶ浜",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 0,
+      "query": "百合が浜",
+      "error": null,
+      "result_count": 8
+    },
+    {
+      "index": 0,
+      "query": "Yurigahama",
+      "error": null,
+      "result_count": 1
+    },
+    {
+      "index": 1,
+      "query": "百之台",
+      "error": null,
+      "result_count": 8
+    },
+    {
+      "index": 1,
+      "query": "百之台公園",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 1,
+      "query": "百之台展望台",
+      "error": null,
+      "result_count": 8
+    },
+    {
+      "index": 2,
+      "query": "ショチョガマ",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 2,
+      "query": "ショチョガマと平瀬マンカイ",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 2,
+      "query": "Shochogama",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 7,
+      "query": "瀬戸内町観光案内所",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 7,
+      "query": "せとうち海の駅",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 7,
+      "query": "古仁屋港",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 12,
+      "query": "足摺岬 椿",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 12,
+      "query": "足摺岬 ツバキ",
+      "error": null,
+      "result_count": 0
+    },
+    {
+      "index": 12,
+      "query": "Cape Ashizuri camellia",
+      "error": null,
+      "result_count": 1
+    },
+    {
+      "index": 13,
+      "query": "スノーピーク土佐清水",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 13,
+      "query": "爪白キャンプ場",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 13,
+      "query": "Snow Peak Tosashimizu",
+      "error": null,
+      "result_count": 0
+    },
+    {
+      "index": 14,
+      "query": "万年荘 滑床",
+      "error": null,
+      "result_count": 8
+    },
+    {
+      "index": 14,
+      "query": "滑床渓谷 万年荘",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 14,
+      "query": "Nametoko Mannenso",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 15,
+      "query": "足摺テルメ",
+      "error": null,
+      "result_count": 1
+    },
+    {
+      "index": 15,
+      "query": "アシズリテルメ",
+      "error": null,
+      "result_count": 0
+    },
+    {
+      "index": 15,
+      "query": "Ashizuri Thermae",
+      "error": null,
+      "result_count": 0
+    },
+    {
+      "index": 16,
+      "query": "ベルリーフ大月",
+      "error": null,
+      "result_count": 4
+    },
+    {
+      "index": 16,
+      "query": "ホテルベルリーフ大月",
+      "error": null,
+      "result_count": 1
+    },
+    {
+      "index": 17,
+      "query": "水際のロッジ",
+      "error": "{'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.'}",
+      "result_count": 0
+    },
+    {
+      "index": 17,
+      "query": "森の国ホテル",
+      "error": null,
+      "result_count": 8
+    },
+    {
+      "index": 17,
+      "query": "Mizugiwa no Lodge",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 18,
+      "query": "大月アウトドアフィールド",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 18,
+      "query": "KASHINISHI 大月",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 19,
+      "query": "成川温泉",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 19,
+      "query": "成川渓谷 ネイチャーホテル",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 20,
+      "query": "隠岐自然館",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 20,
+      "query": "隠岐ジオゲートウェイ",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 20,
+      "query": "Oki Nature Museum",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 21,
+      "query": "クモイリンドウ",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 21,
+      "query": "Gentiana nipponica var. robusta",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 21,
+      "query": "Gentiana nipponica",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 22,
+      "query": "ジオリア",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 22,
+      "query": "伊豆半島ジオパークミュージアム",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 22,
+      "query": "Georia Izu",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 23,
+      "query": "八丈ビジターセンター",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 23,
+      "query": "八丈植物公園 ビジターセンター",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 23,
+      "query": "Hachijo Visitor Center",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 24,
+      "query": "ジオノス",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 24,
+      "query": "伊豆大島ミュージアム",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 24,
+      "query": "Geonos Izu Oshima",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 25,
+      "query": "鳥羽ビジターセンター",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    },
+    {
+      "index": 25,
+      "query": "鳥羽マリンターミナル",
+      "error": "HTTP Error 429: Too Many Requests",
+      "result_count": 0
+    }
+  ],
+  "candidate_decisions": [
+    {
+      "resource_id": "national_park_spots:amami-gunto:PIN005",
+      "name_ja": "百合ヶ浜",
+      "index": 0,
+      "source_type": "commons",
+      "title": "File:Yurigahama.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Yurigahama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sha256": "5d6baffef7dd617957140fff236fd5c5e291e52343436a25d52f3930198354bc",
+      "width": 960,
+      "height": 720,
+      "byte_size": 82773,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Yurigahama sandbar, with small incidental beach visitors."
+    },
+    {
+      "resource_id": "national_park_spots:amami-gunto:PIN006",
+      "name_ja": "百之台のサンゴ礁段丘",
+      "index": 1,
+      "source_type": "commons",
+      "title": "File:Hyakunodai, Kikai.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Hyakunodai%2C_Kikai.jpg/960px-Hyakunodai%2C_Kikai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "18393078bc90a96ddbeb8b72c77958439ccec276ad8174a6e84a40e40eedffc3",
+      "width": 960,
+      "height": 540,
+      "byte_size": 118421,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "View from Hyakunodai Observatory on Kikai Island; view across the coral reef terrace."
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN030",
+      "name_ja": "アシズリテルメ",
+      "index": 15,
+      "source_type": "commons",
+      "title": "File:Asizuriterume20220628 1.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Asizuriterume20220628_1.jpg/960px-Asizuriterume20220628_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "2b7c4a2eef40d7d84bbb18d5211af0ae521ee8b47141f51882e7e9d1b8c2b724",
+      "width": 960,
+      "height": 595,
+      "byte_size": 123405,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "hold_candidate",
+      "reason": "Observatory building named Anemone, not established as the hotel exterior; artwork/venue scope unresolved."
+    },
+    {
+      "resource_id": "national_park_spots:ise-shima:PIN022",
+      "name_ja": "鳥羽ビジターセンター",
+      "index": 25,
+      "source_type": "commons",
+      "title": "File:Toba Marin Terminal ac (1).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Toba_Marin_Terminal_ac_%281%29.jpg/960px-Toba_Marin_Terminal_ac_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "a2aa834f5880409d5f3768798d932118f950f431412cd3062b348ac61c30a4eb",
+      "width": 960,
+      "height": 638,
+      "byte_size": 112222,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Exterior of Toba Marine Terminal, which houses the visitor center; not its interior."
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN036",
+      "name_ja": "桑ノ木山",
+      "index": 38,
+      "source_type": "commons",
+      "title": "File:Bischofia javanica inBonin Islands1.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Bischofia_javanica_inBonin_Islands1.jpg/960px-Bischofia_javanica_inBonin_Islands1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "7c39a018b9989115c881071bb9627ad47d6667e74d1e48e3779149a6490d420e",
+      "width": 960,
+      "height": 720,
+      "byte_size": 339962,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Invasive Bischofia javanica trees growing on Mount Kuwanokiyama, Hahajima; not a panorama of the mountain."
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN024",
+      "name_ja": "新温泉町山陰海岸ジオパーク館",
+      "index": 39,
+      "source_type": "commons",
+      "title": "File:San-in Kaigan Geopark Kan Hyogo Japan.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/San-in_Kaigan_Geopark_Kan_Hyogo_Japan.JPG/960px-San-in_Kaigan_Geopark_Kan_Hyogo_Japan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "af8db7897ec54cfa1912d07be7709f40a5a59096faaa8e5bc967717fc3cd026b",
+      "width": 960,
+      "height": 643,
+      "byte_size": 174567,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Exterior of the Shinonsen Town Sanin Kaigan Geopark Center; incidental parked cars, unreadable plates."
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN026",
+      "name_ja": "玄武洞（げんぶどう）公園案内所",
+      "index": 40,
+      "source_type": "commons",
+      "title": "File:Genbudo Park Entrance.JPG",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Genbudo_Park_Entrance.JPG/960px-Genbudo_Park_Entrance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "98f89889dd0fb61760ec64280549aea6d7065ef59fb0385104f2ef399af66efa",
+      "width": 960,
+      "height": 643,
+      "byte_size": 306782,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Entrance to Genbudo Park (2009), not the information office itself."
+    },
+    {
+      "resource_id": "national_park_spots:setonaikai:PIN033",
+      "name_ja": "嵩山（だけさん）",
+      "index": 42,
+      "source_type": "commons",
+      "title": "File:View of dakesan observatory terrace 2.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/View_of_dakesan_observatory_terrace_2.jpg/960px-View_of_dakesan_observatory_terrace_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "aa188997c45de9a133b467a681d6129e4adc3b7f2ba58cf2074f4532a6320e6f",
+      "width": 960,
+      "height": 720,
+      "byte_size": 156747,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "View from the Mount Dake observation terrace on Suo-Oshima."
+    },
+    {
+      "resource_id": "municipal_csv:0ae73f18de16bdebd0b62134:1569",
+      "name_ja": "京都市洛西竹林公園",
+      "index": 54,
+      "source_type": "commons",
+      "title": "File:Bamboo Park, Kyoto Japan; by Don Ramey Logan.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bamboo_Park%2C_Kyoto_Japan%3B_by_Don_Ramey_Logan.jpg/960px-Bamboo_Park%2C_Kyoto_Japan%3B_by_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "f0e77ba8f2130ada57fa98bad66ec073b5d7657e5152a3e2eeb5adf51b062972",
+      "width": 960,
+      "height": 720,
+      "byte_size": 381548,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "hold_candidate",
+      "reason": "Commons category is Sagano Bamboo forest; does not establish Rakusai Chikurin Park."
+    },
+    {
+      "resource_id": "municipal_csv:0ae73f18de16bdebd0b62134:912",
+      "name_ja": "釘抜地蔵（石像寺）",
+      "index": 56,
+      "source_type": "commons",
+      "title": "File:SyakuzouJi.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/SyakuzouJi.jpg/960px-SyakuzouJi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "d04449abae3f6af06ef75271d3078feafd36f9f53348ee56294b36f08a0cb76b",
+      "width": 960,
+      "height": 720,
+      "byte_size": 165432,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Shakuzo-ji (Kuginuki Jizo) temple courtyard; small incidental visitors."
+    },
+    {
+      "resource_id": "municipal_csv:654a459c1557f7ce7b394f9a:139",
+      "name_ja": "本経寺大村藩主大村家墓所（国指定史跡）",
+      "index": 57,
+      "source_type": "commons",
+      "title": "File:大村家墓所 - panoramio.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%E5%A4%A7%E6%9D%91%E5%AE%B6%E5%A2%93%E6%89%80_-_panoramio.jpg/960px-%E5%A4%A7%E6%9D%91%E5%AE%B6%E5%A2%93%E6%89%80_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "0d9a830e525fe36236aa548125d2f7500167f187321e4f4e691c5d4879670fd3",
+      "width": 960,
+      "height": 643,
+      "byte_size": 198706,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Historic Omura family graves at Honkyoji temple."
+    },
+    {
+      "resource_id": "municipal_csv:323cb40874ed03f2148ea83c:49",
+      "name_ja": "北淡海 丸子船の館",
+      "index": 58,
+      "source_type": "commons",
+      "title": "File:Marukonoho.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Marukonoho.jpg/960px-Marukonoho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "4ed87906c91616a11cf3b8b351a53e0e473ea1069fd1a4a29233be01294b21c0",
+      "width": 960,
+      "height": 1191,
+      "byte_size": 250537,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Traditional Edo-period sail photographed at Marukobune no Yakata; not a photograph of the museum building."
+    },
+    {
+      "resource_id": "municipal_csv:323cb40874ed03f2148ea83c:9",
+      "name_ja": "今重屋敷 能舞館",
+      "index": 59,
+      "source_type": "commons",
+      "title": "File:今重屋敷.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%E4%BB%8A%E9%87%8D%E5%B1%8B%E6%95%B7.jpg/960px-%E4%BB%8A%E9%87%8D%E5%B1%8B%E6%95%B7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha256": "6ca5c198ee1bf5033fda89994de356259fdb6a5d85260d69b80585f9105865b5",
+      "width": 960,
+      "height": 720,
+      "byte_size": 285866,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Street exterior of the Imashige residence, Nagahama."
+    },
+    {
+      "resource_id": "municipal_csv:5d4c9108e980a29c3d2f13da:3",
+      "name_ja": "双葉の里",
+      "index": 60,
+      "source_type": "commons",
+      "title": "File:FUTABAYAMA Sadaji.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/FUTABAYAMA_Sadaji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sha256": "805a6aef7093966a3ec7940b2642a4060dcc3099826e686eb64a2d57c92710ca",
+      "width": 762,
+      "height": 1406,
+      "byte_size": 813595,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Portrait published in 1939 of yokozuna Futabayama, the subject of the commentary; not the Futaba no Sato museum building."
+    },
+    {
+      "resource_id": "national_park_spots:joshinetsu-kogen:PIN027",
+      "name_ja": "志賀高原自然保護センター",
+      "index": 27,
+      "source_type": "official",
+      "title": "志賀高原自然保護センター",
+      "image_url": "https://www.env.go.jp/park/content/000103874.jpg",
+      "sha256": "8e5f4c6c8ff57e8e5470dbe428ca3e2188810700f34df65fa5e578eb04462922",
+      "width": 230,
+      "height": 173,
+      "byte_size": 38407,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "hold_candidate",
+      "reason": "Interior exhibit graphics and visitor; no independent display rights confirmation."
+    },
+    {
+      "resource_id": "national_park_spots:kerama-shoto:PIN020",
+      "name_ja": "青のゆくる館",
+      "index": 30,
+      "source_type": "official",
+      "title": "青のゆくる館",
+      "image_url": "https://kyushu.env.go.jp/okinawa/content/900176570.jpg",
+      "sha256": "0139f1dc5e98c8d15eecee1508d6449610444ae703e36153964c94b5ea2c042f",
+      "width": 3651,
+      "height": 2160,
+      "byte_size": 2252993,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Exterior of Ao no Yukuru Visitor Center."
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN021",
+      "name_ja": "支笏湖ビジターセンター",
+      "index": 44,
+      "source_type": "official",
+      "title": "支笏湖ビジターセンター",
+      "image_url": "https://hokkaido.env.go.jp/blog/assets_c/2020/09/%E6%94%AF%E7%AC%8F%E6%B9%96%E5%B1%95%E6%9C%9B%E3%83%87%E3%83%83%E3%82%AD%28%E5%A4%96%E8%A6%B3%29-thumb-400xauto-160031.jpg",
+      "sha256": "a7e5dd756bbc661b839ecfced01a28787f82a2fcc3d78ce6e2578934837f3ad3",
+      "width": 400,
+      "height": 299,
+      "byte_size": 57355,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Exterior observation deck at Lake Shikotsu Visitor Center, photographed in 2020; not a current-condition guarantee."
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN022",
+      "name_ja": "酸ヶ湯インフォメーションセンター",
+      "index": 46,
+      "source_type": "official",
+      "title": "酸ヶ湯インフォメーションセンター",
+      "image_url": "https://tohoku.env.go.jp/blog/assets_c/2021/04/IMG_52061-thumb-500xauto-169485.jpg",
+      "sha256": "4a1e5ef37e279a93880092757b7d925ac3280419d2ef3e350c7c4c7ca4919ca7",
+      "width": 500,
+      "height": 378,
+      "byte_size": 169018,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "hold_candidate",
+      "reason": "Interpretive panel (graphics/text), not the building exterior; separate rights unresolved."
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN008",
+      "name_ja": "ツバキのトンネル",
+      "index": 12,
+      "source_type": "official_recheck",
+      "title": "ツバキのトンネル",
+      "image_url": "https://www.env.go.jp/nature/nationalparks/list/ashizuri-uwakai/images/spot/spot_modal_008.jpg",
+      "sha256": "6e05afed0526d511770c895b03610e2485a8edf3e57d306824716400e5873bd0",
+      "width": 890,
+      "height": 500,
+      "byte_size": 437181,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "hold_candidate",
+      "reason": "Prominent visitor and small embedded attribution; maintain prior hold."
+    },
+    {
+      "resource_id": "national_park_spots:kerama-shoto:PIN019",
+      "name_ja": "稲崎展望台",
+      "index": 29,
+      "source_type": "official_recheck",
+      "title": "稲崎展望台",
+      "image_url": "https://www.env.go.jp/nature/nationalparks/list/kerama-shoto/images/spot/spot_modal_019.jpg",
+      "sha256": "e6c35adf74b6f44efa8558a2cf2fbc69de23c6e6b544c752da308b82865a6f4f",
+      "width": 890,
+      "height": 500,
+      "byte_size": 575518,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "hold_candidate",
+      "reason": "Two visitors in foreground; maintain previous conservative hold."
+    },
+    {
+      "resource_id": "national_park_spots:ogasawara:PIN032",
+      "name_ja": "宮之浜",
+      "index": 37,
+      "source_type": "official_recheck",
+      "title": "宮之浜",
+      "image_url": "https://www.env.go.jp/nature/nationalparks/list/ogasawara/images/spot/spot_modal_032.jpg",
+      "sha256": "8013bf0e50abb8ba2ab3d9171ab69e854914da5eef04c7b8001298668c6a0b0e",
+      "width": 890,
+      "height": 500,
+      "byte_size": 239847,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "hold_candidate",
+      "reason": "People foreground; maintain previous conservative hold."
+    },
+    {
+      "resource_id": "national_park_spots:sanin-kaigan:PIN026",
+      "name_ja": "玄武洞（げんぶどう）公園案内所",
+      "index": 40,
+      "source_type": "official_recheck",
+      "title": "玄武洞（げんぶどう）公園案内所",
+      "image_url": "https://www.env.go.jp/nature/nationalparks/list/sanin-kaigan/images/spot/spot_modal_026.jpg",
+      "sha256": "95075f2fe896cc95af72101d9495d605613ed94526653af499cbbeb71977980c",
+      "width": 890,
+      "height": 500,
+      "byte_size": 358716,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "hold_candidate",
+      "reason": "Visitors at building entrance; alternate Commons contextual photo selected."
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN009",
+      "name_ja": "金比羅災害遺構散策路・西山火口散策路",
+      "index": 43,
+      "source_type": "official_recheck",
+      "title": "金比羅災害遺構散策路・西山火口散策路",
+      "image_url": "https://www.env.go.jp/nature/nationalparks/list/shikotsu-toya/images/spot/spot_modal_009.jpg",
+      "sha256": "a137e5de1ddcdfa8b918f895cd1eb8518e3ae0befa01a8b405274b132a794077",
+      "width": 890,
+      "height": 500,
+      "byte_size": 203605,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "hold_candidate",
+      "reason": "Visitors prominently on trail; maintain hold."
+    },
+    {
+      "resource_id": "national_park_spots:shikotsu-toya:PIN025",
+      "name_ja": "有珠山登山道",
+      "index": 45,
+      "source_type": "official_recheck",
+      "title": "有珠山登山道",
+      "image_url": "https://www.env.go.jp/nature/nationalparks/list/shikotsu-toya/images/spot/spot_modal_025.jpg",
+      "sha256": "c8303c009f6a01be79ca6a3e0ee155dd1696535fe8c04a672dbbb1684b72f154",
+      "width": 890,
+      "height": 500,
+      "byte_size": 327001,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "hold_candidate",
+      "reason": "Hikers in mid-foreground; maintain conservative hold."
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN026",
+      "name_ja": "宇樽部キャンプ場",
+      "index": 47,
+      "source_type": "official_recheck",
+      "title": "宇樽部キャンプ場",
+      "image_url": "https://www.env.go.jp/nature/nationalparks/list/towada-hachimantai/images/spot/spot_modal_026.jpg",
+      "sha256": "d4ec4dff05a603e35fa30dd6896662573af1042e9dd862938660eb4caf599d66",
+      "width": 890,
+      "height": 500,
+      "byte_size": 63122,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "hold_candidate",
+      "reason": "Campers/tent scene; maintain conservative hold."
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN029",
+      "name_ja": "乳頭キャンプ場",
+      "index": 49,
+      "source_type": "official_recheck",
+      "title": "乳頭キャンプ場",
+      "image_url": "https://www.env.go.jp/nature/nationalparks/list/towada-hachimantai/images/spot/spot_modal_029.jpg",
+      "sha256": "135ca11ed3ac01a1ca67a1d7408ff37bc2e46b2b947f04ba2eac0b14eeceae3c",
+      "width": 890,
+      "height": 500,
+      "byte_size": 68032,
+      "visual_review": "checked downloaded JPEG",
+      "decision": "adopt",
+      "reason": "Nyuto Campground; incidental vehicle at edge, its number plate outside the frame."
+    }
+  ],
+  "search_limitation": "Commons search returned busy/HTTP 429; stopped rather than treat failures as no results. Direct file-title and official regional pages used as alternate routes."
+}
