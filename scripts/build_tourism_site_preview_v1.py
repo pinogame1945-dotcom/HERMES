@@ -85,7 +85,7 @@ def detail(g):
         if ph["requested_attribution"] and ph["requested_attribution"] != credit:
             credit += " / " + ph["requested_attribution"]
         scope = (" · " + ph["scope_note"]) if ph.get("scope_note") else ""
-        asset_label = {"original": "Wikimedia original", "official_source_jpeg": "Official national park website photograph"}.get(ph.get("rendered_asset_type"), "Wikimedia thumbnail")
+        asset_label = {"original": "Wikimedia original", "official_source_jpeg": "Official national park website photograph", "flickr_rendition": "Flickr source rendition"}.get(ph.get("rendered_asset_type"), "Wikimedia thumbnail")
         photo = (f'<figure class="place-photo"><img src="../photos/{esc(Path(ph["image_path"]).name)}" '
                  f'alt="{esc(g["title"])}" width="{ph["width"]}" height="{ph["height"]}">'
                  f'<figcaption>{esc(credit)} · {link(ph["file_page"], ph["file_title"])} · '
@@ -206,7 +206,7 @@ def build(out, include_photos=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True, help="new output directory outside the repository")
-    parser.add_argument("--photos", action="store_true", help="include the collected Wikimedia photo layer in local preview")
+    parser.add_argument("--photos", action="store_true", help="include the collected photo layers in local preview")
     args = parser.parse_args()
     out = args.out.resolve()
     require(not out.is_relative_to(ROOT), "output must be outside repository to avoid unintentional publication")

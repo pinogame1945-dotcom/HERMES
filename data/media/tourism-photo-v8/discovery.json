@@ -1,0 +1,996 @@
+{
+  "summary": {
+    "date": "2027-01-02",
+    "previous_photos": 607,
+    "new_photos": 9,
+    "total_photos": 616,
+    "total_guides": 653,
+    "coverage_pct": 94.3,
+    "new_bytes": 1613511,
+    "total_bytes": 149920220,
+    "prefectures": 41,
+    "remaining_guides": 37,
+    "organization_photo_optional": 15,
+    "remaining_photo_priority": 22,
+    "priority_coverage_pct": 96.6,
+    "source_counts": {
+      "flickr": 2,
+      "commons": 3,
+      "official": 4
+    },
+    "license_counts": {
+      "CC BY-SA 2.0": 1,
+      "CC BY-SA 3.0": 2,
+      "CC BY 2.0": 2,
+      "PDL 1.0": 4
+    },
+    "contextual_photos": 2,
+    "candidate_downloads": 20,
+    "candidate_reviews": 20,
+    "candidate_not_selected": 11,
+    "ai_generated": 0,
+    "openverse_attempts": 53,
+    "openverse_errors": 38,
+    "commons_category_attempts": 36,
+    "commons_category_errors": 26,
+    "preview_full_rebuilt": false,
+    "preview_new_actual_draft_detail_tests": 9,
+    "existing_rendering_regression_tests": 3
+  },
+  "openverse_searches": [
+    {
+      "index": 0,
+      "query": "ショチョガマ",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 5,
+      "query": "せとうち海の駅",
+      "result_count": 23,
+      "error": null
+    },
+    {
+      "index": 10,
+      "query": "足摺 ツバキのトンネル",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 11,
+      "query": "スノーピーク土佐清水",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 12,
+      "query": "滑床 万年荘",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 13,
+      "query": "足摺テルメ",
+      "result_count": 5,
+      "error": null
+    },
+    {
+      "index": 14,
+      "query": "ホテルベルリーフ大月",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 15,
+      "query": "水際のロッジ",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 16,
+      "query": "KASHINISHI キャンプ",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 17,
+      "query": "ネイチャーホテル ナルカワ",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 18,
+      "query": "隠岐自然館",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 19,
+      "query": "クモイリンドウ",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 20,
+      "query": "ジオリア",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 21,
+      "query": "八丈ビジターセンター",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 22,
+      "query": "ジオノス",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 23,
+      "query": "浅間山北麓ビジターセンター",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 24,
+      "query": "志賀高原自然保護センター",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 25,
+      "query": "慶良間諸島 多言語解説標識",
+      "result_count": 0,
+      "error": null
+    },
+    {
+      "index": 26,
+      "query": "稲崎展望台",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 27,
+      "query": "白鳳渓谷",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 33,
+      "query": "宮之浜",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 34,
+      "query": "浦富海岸 遊覧船",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 35,
+      "query": "西山火口散策路",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 36,
+      "query": "有珠山 登山道",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 37,
+      "query": "酸ヶ湯インフォメーションセンター",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 38,
+      "query": "宇樽部キャンプ場",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 39,
+      "query": "生出キャンプ場",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 40,
+      "query": "玉川温泉ビジターセンター",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 41,
+      "query": "松尾八幡平ビジターセンター",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 44,
+      "query": "洛西竹林公園",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 45,
+      "query": "竹の径",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 0,
+      "query": "Shochogama",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 5,
+      "query": "Koniya ferry terminal",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 10,
+      "query": "足摺岬 椿",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 11,
+      "query": "Snow Peak Tosashimizu",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 12,
+      "query": "Nametoko Mannenso",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 13,
+      "query": "Ashizuri Thermae",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 18,
+      "query": "Oki nature museum",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 19,
+      "query": "Gentiana algida igarashii",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 20,
+      "query": "Georia Izu",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 21,
+      "query": "Hachijo Visitor Center",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 22,
+      "query": "伊豆大島ミュージアム",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 23,
+      "query": "Asama Volcano Museum",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 26,
+      "query": "Inazaki observatory",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 27,
+      "query": "Hakuhou gorge",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 33,
+      "query": "Miyanohama",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 34,
+      "query": "Uradome boat",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 35,
+      "query": "金比羅火口",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 35,
+      "query": "Nishiyama crater",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 36,
+      "query": "Mount Usu trail",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 38,
+      "query": "Utarube campground",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 44,
+      "query": "Rakusai bamboo",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "index": 45,
+      "query": "Muko bamboo path",
+      "result_count": null,
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "commons_category_searches": [
+    {
+      "category": "Port of Koniya",
+      "count": 0,
+      "error": null
+    },
+    {
+      "category": "Koniya Port",
+      "count": 0,
+      "error": null
+    },
+    {
+      "category": "Setouchi, Kagoshima",
+      "count": 30,
+      "error": null
+    },
+    {
+      "category": "Cape Ashizuri",
+      "count": 66,
+      "error": null
+    },
+    {
+      "category": "Okinoshima, Shimane",
+      "count": 61,
+      "error": null
+    },
+    {
+      "category": "Oki Islands",
+      "count": 30,
+      "error": null
+    },
+    {
+      "category": "Hachijō Botanical Park",
+      "count": 0,
+      "error": null
+    },
+    {
+      "category": "Hachijojima",
+      "count": 103,
+      "error": null
+    },
+    {
+      "category": "Hachijō-jima",
+      "count": 0,
+      "error": null
+    },
+    {
+      "category": "Asama Volcano Museum",
+      "count": 0,
+      "error": null
+    },
+    {
+      "category": "Asamaen",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Mount Asama",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Shiga Highlands",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Shiga Kogen",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Zamami Island",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Zamamijima",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Hakuhō Gorge",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Hirogawara",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Minami Alps National Park",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Chichijima",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Miyanohama",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Uradome Coast",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Iwami, Tottori",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Mount Usu",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "2000 eruption of Mount Usu",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Nishiyama crater",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Sukayu Onsen",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Lake Towada",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Tamagawa Onsen (Akita)",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Hachimantai",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Rakusai Bamboo Park",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Rakusai Chikurin Park",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Nishikyo-ku, Kyoto",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Muko, Kyoto",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Mukō, Kyoto",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "category": "Bamboo path in Muko",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "candidate_decisions": [
+    {
+      "key": "13a",
+      "provider": "flickr",
+      "file_title": "足摺テルメ",
+      "file_page": "https://www.flickr.com/photos/17152247@N00/22591055250",
+      "license_id": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "download_url": "https://live.staticflickr.com/721/22591055250_7c5416d9bf_b.jpg",
+      "sha256": "820ed70111d2970f8c68c5260109ec64f26a3365242691f11ec0acc3696b29c9",
+      "width": 1024,
+      "height": 683,
+      "byte_size": 86198,
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN030",
+      "name_ja": "アシズリテルメ",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "not_selected",
+      "reason": "Same entrance photograph; adopted the source-linked 499px rendition because the incidental vehicle plate is unreadable at that size."
+    },
+    {
+      "key": "13b",
+      "provider": "flickr",
+      "file_title": "足摺テルメ",
+      "file_page": "https://www.flickr.com/photos/17152247@N00/22157897903",
+      "license_id": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "download_url": "https://live.staticflickr.com/5814/22157897903_f2709fa28d_b.jpg",
+      "sha256": "c3609d26ced6d4ca4c6a01ccbc8f472c203b89f3a63738478672320c42953915",
+      "width": 1024,
+      "height": 683,
+      "byte_size": 299352,
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN030",
+      "name_ja": "アシズリテルメ",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "not_selected",
+      "reason": "Source title matches hotel but photograph is a bridge; entrance image selected."
+    },
+    {
+      "key": "13c",
+      "provider": "flickr",
+      "file_title": "足摺テルメ",
+      "file_page": "https://www.flickr.com/photos/17152247@N00/22156266194",
+      "license_id": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "download_url": "https://live.staticflickr.com/5696/22156266194_25260d4273_b.jpg",
+      "sha256": "c7c71a9d5e0e5d91bc35e34d28628eac0f9149c05428105f0f8af1c94f3fedcc",
+      "width": 1024,
+      "height": 683,
+      "byte_size": 292700,
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN030",
+      "name_ja": "アシズリテルメ",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "not_selected",
+      "reason": "Source title matches hotel but photograph is a bridge; entrance image selected."
+    },
+    {
+      "key": "13d",
+      "provider": "flickr",
+      "file_title": "足摺テルメ",
+      "file_page": "https://www.flickr.com/photos/17152247@N00/22779025465",
+      "license_id": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "download_url": "https://live.staticflickr.com/5816/22779025465_7a33fcce81_b.jpg",
+      "sha256": "12655525189a9e6f894c24a5bf66f04b7de63c90a758faf182a367813c126fa2",
+      "width": 1024,
+      "height": 683,
+      "byte_size": 95012,
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN030",
+      "name_ja": "アシズリテルメ",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "not_selected",
+      "reason": "Parking area and vehicle prominent; entrance image selected."
+    },
+    {
+      "key": "45a",
+      "provider": "flickr",
+      "file_title": "竹の径",
+      "file_page": "https://www.flickr.com/photos/26613076@N07/8086385798",
+      "license_id": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "download_url": "https://live.staticflickr.com/8046/8086385798_2c756f0b1e_b.jpg",
+      "sha256": "e534160d7031d74ee423fa6813751e2f82cb36a7cb8cfeca64bfd1caa1885e41",
+      "width": 683,
+      "height": 1024,
+      "byte_size": 460470,
+      "resource_id": "municipal_csv:0ae73f18de16bdebd0b62134:551",
+      "name_ja": "竹の径",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "not_selected",
+      "reason": "Flickr title is exact but only an upward bamboo canopy photograph; no locality, tags or other independent evidence links it to Muko City. Retain hold."
+    },
+    {
+      "key": "33a",
+      "provider": "flickr",
+      "file_title": "B0003399",
+      "file_page": "https://www.flickr.com/photos/39358821@N03/15114538713",
+      "license_id": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+      "download_url": "https://live.staticflickr.com/3954/15114538713_3f655c921a_b.jpg",
+      "sha256": "ad244adfe9e1e23b87cf0128cd9c69c7f78daa1a340040f0b672133922cf9d4a",
+      "width": 1024,
+      "height": 681,
+      "byte_size": 217607,
+      "resource_id": "national_park_spots:ogasawara:PIN032",
+      "name_ja": "宮之浜",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "adopt",
+      "reason": "Miyanohama Beach and bay on Chichijima, seen toward the adjacent islands; historical photo, date metadata differs from caption."
+    },
+    {
+      "key": "33c",
+      "provider": "flickr",
+      "file_title": "B0003399-1",
+      "file_page": "https://www.flickr.com/photos/39358821@N03/21064218561",
+      "license_id": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+      "download_url": "https://live.staticflickr.com/763/21064218561_163d62099c_b.jpg",
+      "sha256": "cb647e5f8da9e5ae5282ad66e4047051d88f5b644d112fb750752ebeba0775db",
+      "width": 1024,
+      "height": 681,
+      "byte_size": 208857,
+      "resource_id": "national_park_spots:ogasawara:PIN032",
+      "name_ja": "宮之浜",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "not_selected",
+      "reason": "Same viewpoint and near-identical composition; selected 33a."
+    },
+    {
+      "key": "commons5",
+      "provider": "commons",
+      "file_title": "KONIYA ferry terminal Kagoshima,JAPAN.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:KONIYA_ferry_terminal_Kagoshima,JAPAN.jpg",
+      "license_id": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/KONIYA_ferry_terminal_Kagoshima%2CJAPAN.jpg/960px-KONIYA_ferry_terminal_Kagoshima%2CJAPAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "sha256": "3e6d11f7442dac6adea207da12d7a45ea8d4017657b49f032f64f27378609b5c",
+      "width": 960,
+      "height": 720,
+      "byte_size": 150302,
+      "resource_id": "national_park_spots:amami-gunto:PIN025",
+      "name_ja": "瀬戸内町観光案内所",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "not_selected",
+      "reason": "2005 waiting room predates 2007 Sea Station opening; identifiable visitors and signage; not the current host building."
+    },
+    {
+      "key": "commons34",
+      "provider": "commons",
+      "file_title": "Uradome kaigan07s2780.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Uradome_kaigan07s2780.jpg",
+      "license_id": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Uradome_kaigan07s2780.jpg/960px-Uradome_kaigan07s2780.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "sha256": "4e8f1910b670625a296bb4cbd441c3451a940d2c47c5ad1cdc725475537fd950",
+      "width": 960,
+      "height": 640,
+      "byte_size": 225500,
+      "resource_id": "national_park_spots:sanin-kaigan:PIN027",
+      "name_ja": "浦富海岸（うらどめかいがん）島めぐり遊覧船",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "adopt",
+      "reason": "Uradome Coast from the seaward side; local cruising scenery, not a photograph of the sightseeing vessel or proof of the cruise itinerary."
+    },
+    {
+      "key": "35h",
+      "provider": "commons",
+      "file_title": "Usu volcano201305 2.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Usu_volcano201305_2.jpg",
+      "license_id": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Usu_volcano201305_2.jpg/960px-Usu_volcano201305_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "sha256": "f6a22c34b32c8e5584a290c07d517b930d2aa2ce616499ffe5f4e2b6eef057c8",
+      "width": 960,
+      "height": 717,
+      "byte_size": 237229,
+      "resource_id": "national_park_spots:shikotsu-toya:PIN009",
+      "name_ja": "金比羅災害遺構散策路・西山火口散策路",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "adopt",
+      "reason": "The Konpira crater formed in the 2000 Mount Usu eruption, photographed in 2013; not the Nishiyama section of the combined trails."
+    },
+    {
+      "key": "35j",
+      "provider": "commons",
+      "file_title": "Usu vorcarno201305.JPG",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Usu_vorcarno201305.JPG",
+      "license_id": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Usu_vorcarno201305.JPG/960px-Usu_vorcarno201305.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "sha256": "4ad7821a61916755ce33d0423984c96a1e8846d04d82219e6b727b64c9575b0b",
+      "width": 960,
+      "height": 640,
+      "byte_size": 158560,
+      "resource_id": "national_park_spots:shikotsu-toya:PIN009",
+      "name_ja": "金比羅災害遺構散策路・西山火口散策路",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "not_selected",
+      "reason": "Alternative Konpira crater panorama; adopted clearer 35h."
+    },
+    {
+      "key": "36a",
+      "provider": "commons",
+      "file_title": "Mount Usu hiking (31596849837).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Mount_Usu_hiking_(31596849837).jpg",
+      "license_id": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mount_Usu_hiking_%2831596849837%29.jpg/960px-Mount_Usu_hiking_%2831596849837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "sha256": "c8cf025a3a1a0aef8c0578e20cd776d4409bb0f0a6c3c7cf9a71217cfaed3989",
+      "width": 960,
+      "height": 640,
+      "byte_size": 240223,
+      "resource_id": "national_park_spots:shikotsu-toya:PIN025",
+      "name_ja": "有珠山登山道",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "not_selected",
+      "reason": "Alternative Mount Usu hiking photo with wayfinding sign; selected clearer unobstructed trail view."
+    },
+    {
+      "key": "36b",
+      "provider": "commons",
+      "file_title": "Mount Usu hiking (45623632495).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Mount_Usu_hiking_(45623632495).jpg",
+      "license_id": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mount_Usu_hiking_%2845623632495%29.jpg/960px-Mount_Usu_hiking_%2845623632495%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "sha256": "a1fc926b05b910b7354dcfe96ce6d8f190792f77ee6677ced8d52aabce0c789d",
+      "width": 960,
+      "height": 640,
+      "byte_size": 201075,
+      "resource_id": "national_park_spots:shikotsu-toya:PIN025",
+      "name_ja": "有珠山登山道",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "adopt",
+      "reason": "Hiking trail on Mount Usu, showing the coastal view; the exact trail segment is not independently mapped."
+    },
+    {
+      "key": "36c",
+      "provider": "commons",
+      "file_title": "Mount Usu hiking (46537248801).jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Mount_Usu_hiking_(46537248801).jpg",
+      "license_id": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Mount_Usu_hiking_%2846537248801%29.jpg/960px-Mount_Usu_hiking_%2846537248801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "sha256": "5a14613f0442ecc8e4b975b2a63308aa3f09d39ad7e15e31961366d9276a09a8",
+      "width": 960,
+      "height": 640,
+      "byte_size": 299378,
+      "resource_id": "national_park_spots:shikotsu-toya:PIN025",
+      "name_ja": "有珠山登山道",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "not_selected",
+      "reason": "Alternate hiking viewpoint; selected 36b."
+    },
+    {
+      "key": "37a",
+      "provider": "official",
+      "file_title": "酸ヶ湯インフォメーションセンター入り口",
+      "file_page": "https://tohoku.env.go.jp/blog/2021/05/post_643.html",
+      "license_id": "PDL 1.0",
+      "license_url": "https://tohoku.env.go.jp/help.html",
+      "download_url": "https://tohoku.env.go.jp/blog/assets_c/2021/05/%E9%85%B8%E3%83%B6%E6%B9%AF%E5%85%A5%E3%82%8A%E5%8F%A3-thumb-500xauto-169855.jpg",
+      "sha256": "9b29d5e5704525552cc04f3e2611bdcec1f60b4c910756cc469f0757342427d2",
+      "width": 500,
+      "height": 333,
+      "byte_size": 129927,
+      "resource_id": "national_park_spots:towada-hachimantai:PIN022",
+      "name_ja": "酸ヶ湯インフォメーションセンター",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "adopt",
+      "reason": "Entrance doors of the Sukayu Information Center in 2021; not a full exterior view."
+    },
+    {
+      "key": "39a",
+      "provider": "official",
+      "file_title": "生出キャンプ場 春紅葉と桜",
+      "file_page": "https://tohoku.env.go.jp/blog/2021/05/post_643.html",
+      "license_id": "PDL 1.0",
+      "license_url": "https://tohoku.env.go.jp/help.html",
+      "download_url": "https://tohoku.env.go.jp/content/900187601.jpg",
+      "sha256": "904db9bc89f65abfb236d442249a4e229f9b998f20a4ea881680d7e63d82a8f5",
+      "width": 500,
+      "height": 333,
+      "byte_size": 223986,
+      "resource_id": "national_park_spots:towada-hachimantai:PIN027",
+      "name_ja": "生出キャンプ場",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "adopt",
+      "reason": "Oide Campground spring woodland and cherry blossoms, photographed in May 2021."
+    },
+    {
+      "key": "38b",
+      "provider": "official",
+      "file_title": "宇樽部キャンプ場付近の湖畔",
+      "file_page": "https://tohoku.env.go.jp/blog/2013/02/1721.html",
+      "license_id": "PDL 1.0",
+      "license_url": "https://tohoku.env.go.jp/help.html",
+      "download_url": "https://tohoku.env.go.jp/blog/resources/20130208091758-resize-.jpg",
+      "sha256": "0aa001396285ef757ce110b8b09bfec21d8a79ed314d7736d9b17f2f2e1e4f94",
+      "width": 300,
+      "height": 200,
+      "byte_size": 19600,
+      "resource_id": "national_park_spots:towada-hachimantai:PIN026",
+      "name_ja": "宇樽部キャンプ場",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "not_selected",
+      "reason": "Same source photo; selected linked larger source JPEG."
+    },
+    {
+      "key": "13a-alt",
+      "provider": "flickr",
+      "file_title": "足摺テルメ",
+      "file_page": "https://www.flickr.com/photos/17152247@N00/22591055250",
+      "license_id": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "download_url": "https://live.staticflickr.com/721/22591055250_7c5416d9bf.jpg",
+      "sha256": "a36cff427966a83fc5dcd54abc3946cf015784cf68174091edb663d24a89e4fe",
+      "width": 499,
+      "height": 333,
+      "byte_size": 29418,
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN030",
+      "name_ja": "アシズリテルメ",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "adopt",
+      "reason": "Ashizuri Thermae hotel entrance, photographed in October 2015; lower-resolution Flickr rendition selected so the incidental vehicle number is unreadable."
+    },
+    {
+      "key": "38b-alt",
+      "provider": "official",
+      "file_title": "宇樽部キャンプ場付近の湖畔",
+      "file_page": "https://tohoku.env.go.jp/blog/2013/02/1721.html",
+      "license_id": "PDL 1.0",
+      "license_url": "https://tohoku.env.go.jp/help.html",
+      "download_url": "https://tohoku.env.go.jp/blog/resources/20130208091758-.jpg",
+      "sha256": "4df7a9a3d7c33cddf72fa2d28fdd38b6fca77fa0c5cbbedc1d665c98aab04ba0",
+      "width": 778,
+      "height": 519,
+      "byte_size": 288934,
+      "resource_id": "national_park_spots:towada-hachimantai:PIN026",
+      "name_ja": "宇樽部キャンプ場",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "adopt",
+      "reason": "Winter lakeshore near Utarube Campground, not a tent pitch or facility view; campground is described as closed during the photographed winter outing."
+    },
+    {
+      "key": "26a",
+      "provider": "official",
+      "file_title": "座間味島の稲崎にある展望所",
+      "file_page": "https://kyushu.env.go.jp/blog/2016/02/post-154.html",
+      "license_id": "PDL 1.0",
+      "license_url": "https://kyushu.env.go.jp/help.html",
+      "download_url": "https://kyushu.env.go.jp/blog/%E7%A8%B2%E5%B4%8E.jpg",
+      "sha256": "b8e853234326fe66f108a16b57ba9b727538292b55f4279a4418e562b5ef282c",
+      "width": 404,
+      "height": 303,
+      "byte_size": 59835,
+      "resource_id": "national_park_spots:kerama-shoto:PIN019",
+      "name_ja": "稲崎展望台",
+      "visual_review": "downloaded JPEG visually inspected",
+      "decision": "adopt",
+      "reason": "Inazaki Observatory on Zamami Island, as shown in the 2016 ranger article."
+    }
+  ],
+  "additional_holds": [
+    {
+      "resource_id": "national_park_spots:amami-gunto:PIN012",
+      "note": "Kagoshima tourism photo-download exact candidate: https://www.kagoshima-kankou.com/houjin/photo/1213 ; web use requires application and source image retention/reuse restrictions, not suitable for public raw-image repository."
+    },
+    {
+      "resource_id": "national_park_spots:amami-gunto:PIN025",
+      "note": "Commons 2005 ferry waiting room predates the Sea Station building opening (municipal newsletter https://www.town.setouchi.lg.jp/joho/cho/chosei/koho/koho-setouchi/documents/1906kouhou_setouchi.pdf); visitors/signage prominent."
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN008",
+      "note": "Cape Ashizuri category reviewed; no exact identified camellia tunnel alternative. Prior person/embedded credit hold kept."
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN027",
+      "note": "Facility commercial image license not established. Exact Japanese Openverse search returned 0; other routes incomplete."
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN029",
+      "note": "Sliding valley photos do not establish Mannenso facility; exact alternative not established."
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN031",
+      "note": "Exact facility search, no commercial-use image confirmed."
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN032",
+      "note": "Morinokuni Hotel not assumed to equal waterside lodge. Exact alternative not established."
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN033",
+      "note": "Exact facility search, no commercial-use image confirmed."
+    },
+    {
+      "resource_id": "national_park_spots:ashizuri-uwakai:PIN034",
+      "note": "Narukawa Valley landscape does not establish hotel building. Exact alternative not established."
+    },
+    {
+      "resource_id": "national_park_spots:daisen-oki:PIN023",
+      "note": "Oki Islands museums/category reviewed; no exact Oki Nature Museum image license confirmed."
+    },
+    {
+      "resource_id": "national_park_spots:daisetsuzan:PIN024",
+      "note": "iNaturalist taxon common-name lookup returned Gentiana algida algida; no qualifying research-grade licensed image in coarse Hokkaido query. No substitution of other form."
+    },
+    {
+      "resource_id": "national_park_spots:fuji-hakone-izu:PIN027",
+      "note": "No exact Georia photo independently licensed; prior identifiable visitors/exhibits hold remains."
+    },
+    {
+      "resource_id": "national_park_spots:fuji-hakone-izu:PIN028",
+      "note": "Tokyo site identifies exterior image but separate commercial redistribution permission not established. Flickr candidate is Japanese muntjac, all rights reserved."
+    },
+    {
+      "resource_id": "national_park_spots:fuji-hakone-izu:PIN029",
+      "note": "No exact Geonos building photo with confirmed license."
+    },
+    {
+      "resource_id": "national_park_spots:joshinetsu-kogen:PIN023",
+      "note": "Former Asama Volcano Museum photograph is a different building: visitor center opened in renovated former Asama Memorial Hall (https://www.asamaen.tsumagoi.gunma.jp/kazan.html). Environment Ministry image credited to Naganohara town, not assumed reusable."
+    },
+    {
+      "resource_id": "national_park_spots:joshinetsu-kogen:PIN027",
+      "note": "Ranger blog photos show exhibition, maps or neighboring view; no suitable exact center exterior."
+    },
+    {
+      "resource_id": "national_park_spots:kerama-shoto:PIN010",
+      "note": "Interpretive signs/graphics separate rights; no suitable independent licensed photo."
+    },
+    {
+      "resource_id": "national_park_spots:minamialps:PIN001",
+      "note": "Hayakawa town exact photo found but reuse permission not established; Hirogawara hut photo is not gorge itself."
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN034",
+      "note": "Ranger article shows Tamagawa hot spring grounds/nature trail but visitor center not identified; hold."
+    },
+    {
+      "resource_id": "national_park_spots:towada-hachimantai:PIN035",
+      "note": "Ranger opening ceremony mentions facility but no independent labeled usable exterior image."
+    },
+    {
+      "resource_id": "municipal_csv:0ae73f18de16bdebd0b62134:1569",
+      "note": "Exact Flickr photo Bamboo Path at Kyoto City Rakusai Chikurin Park (https://www.flickr.com/photos/masakoishida_macononch/51585674045/) is All Rights Reserved; no reuse."
+    },
+    {
+      "resource_id": "municipal_csv:0ae73f18de16bdebd0b62134:551",
+      "note": "Exact title Flickr image only shows bamboo canopy, locality unverified; hold without evidence of Muko City."
+    }
+  ],
+  "search_limitations": "Commons text search busy (4 attempts); Commons category and Openverse partial HTTP 429; stopped API queries after rates became limiting. Public file pages and regional government articles reviewed separately. API errors are not no-hit results.",
+  "taxonomy_check": "iNaturalist common-name taxon lookup returned Gentiana algida algida; no qualifying research-grade licensed observations in coarse Hokkaido search; no exact substitute."
+}
